@@ -65,17 +65,15 @@ def fetch_arbeitsagentur(cfg: dict, health: Health) -> list[dict]:
                     break
             if data is None:
                 raise RuntimeError("; ".join(tried))
-            if items and q == cfg["queries"][0]:
-                print("[BA debug] first item:", json.dumps(items[0], ensure_ascii=False)[:1500])
             for it in items:
                 ref = it.get("refnr") or it.get("referenznummer") or it.get("stellenangebotsId") or it.get("id")
                 if not ref:
                     continue
-                ort = it.get("arbeitsort") or (it.get("arbeitsorte") or [{}])[0] or {}
-                ag = it.get("arbeitgeber") or it.get("arbeitgeberName") or ""
+                ort = it.get("arbeitsort") or ((it.get("stellenlokationen") or [{}])[0] or {}).get("adresse") or {}
+                ag = it.get("arbeitgeber") or it.get("firma") or ""
                 if isinstance(ag, dict):
                     ag = ag.get("name") or ag.get("bezeichnung") or ""
-                beruf = it.get("beruf") or " ".join(it.get("weitereBerufe") or [])
+                beruf = it.get("beruf") or " ".join(it.get("alleBerufe") or it.get("weitereBerufe") or [])
                 jobs.append({
                     "id": f"ba:{ref}",
                     "refnr": ref,
@@ -84,11 +82,13 @@ def fetch_arbeitsagentur(cfg: dict, health: Health) -> list[dict]:
                     "location": ", ".join(x for x in [ort.get("ort"), ort.get("region")] if x),
                     "url": it.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{ref}",
                     "description": (it.get("stellenangebotsBeschreibung") or it.get("stellenbeschreibung") or "") + " " + beruf,
-                    "posted": it.get("aktuelleVeroeffentlichungsdatum") or it.get("veroeffentlichungsdatum") or it.get("eintrittsdatum") or "",
+                    "posted": it.get("aktuelleVeroeffentlichungsdatum") or it.get("datumErsteVeroeffentlichung") or it.get("eintrittsdatum") or "",
                     "source": "Arbeitsagentur",
                     "query": q,
                 })
             health.add("Arbeitsagentur", q, len(items))
+            if not items and q == cfg["queries"][0]:
+                print(f"[BA debug] {tried} keys={list(data)[:8]}")
         except Exception as e:  # noqa: BLE001
             health.add("Arbeitsagentur", q, 0, str(e)[:120])
     return jobs

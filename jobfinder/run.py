@@ -79,7 +79,8 @@ def run(dry_run: bool = False, sample: bool = False) -> int:
     else:
         raw = []
         if cfg.get("arbeitsagentur", {}).get("enabled"):
-            raw += sources.fetch_arbeitsagentur(cfg["arbeitsagentur"], health)
+            raw += [j for j in sources.fetch_arbeitsagentur(cfg["arbeitsagentur"], health)
+                    if sources.recent(j, cfg["arbeitsagentur"].get("max_age_days", 14))]
         if cfg.get("arbeitnow", {}).get("enabled"):
             raw += [j for j in sources.fetch_arbeitnow(cfg["arbeitnow"], health) if sources.recent(j, 7)]
         if cfg.get("adzuna", {}).get("enabled"):
