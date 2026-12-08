@@ -221,13 +221,13 @@ function renderKw(){
 }
 
 // ---------- scoring a pasted job description (same rules as the daily run)
-function rx(t){const e=t.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return t.length<=4?new RegExp('(?<![a-zäöüß0-9])'+e+'(?![a-zäöüß0-9])'):new RegExp(e)}
+function rx(t){const e=t.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return t.trim().length<=4?new RegExp('(?<![a-zäöüß0-9])'+e.trim()+'(?![a-zäöüß0-9])'):new RegExp('(?<![a-zäöüß0-9])'+e.trim())}
 const hits=(s,terms)=>(terms||[]).filter(t=>rx(t).test(s));
 function scoreText(title,body){
  const P=DATA.profile;if(!P)return null;
  const ti=title.toLowerCase(),tx=(title+'\n'+body).toLowerCase(),reasons=[],flags=[];
  const ex=hits(ti,P.exclude_title);if(ex.length)return{score:0,excluded:'title: '+ex[0]};
- const en=hits(tx,P.energy_terms);if(!en.length)return{score:0,excluded:'no energy link'};
+ const en=hits(tx,P.energy_terms);if(!(hits(ti,P.energy_terms).length||new Set(en).size>=2))return{score:0,excluded:'no energy link'};
  let skill=0,core=false,matched=[];
  for(const[n,g]of Object.entries(P.skill_groups)){const h=hits(tx,g.terms);if(!h.length)continue;const p=g.points*(h.length>=2?1:.6);skill+=p;matched.push(...h);core=core||!!g.core;reasons.push(`${n.replace('_',' ')} +${p.toFixed(1)} (${h.slice(0,4).join(', ')})`)}
  skill=Math.min(skill,P.skill_cap||6);
@@ -236,7 +236,7 @@ function scoreText(title,body){
  const de=hits(tx,P.german_required);if(de.length)flags.push(`asks for German above B1 ('${de[0]}')`);
  let tot=skill+dom+sen+(de.length?0:.5);
  if(hits(ti,P.internship_terms).length){tot-=P.internship_penalty||1.5;flags.push('internship')}
- if(de.length)tot=Math.min(tot,P.german_cap||6);if(sen===0)tot=Math.min(tot,P.too_senior_cap||4.5);if(!core){tot=Math.min(tot,4);flags.push('no core skill match')}
+ if(de.length)tot=Math.min(tot,P.german_cap||6);if(sen===0)tot=Math.min(tot,P.too_senior_cap||4.5);if(sen===.4)tot=Math.min(tot,P.senior_cap||6.4);if(!core){tot=Math.min(tot,4);flags.push('no core skill match')}
  return{score:Math.round(Math.max(0,Math.min(10,tot))*10)/10,reasons,flags,matched:[...new Set(matched)]};
 }
 

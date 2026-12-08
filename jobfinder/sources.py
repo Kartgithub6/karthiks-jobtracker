@@ -52,14 +52,20 @@ def fetch_arbeitsagentur(cfg: dict, health: Health) -> list[dict]:
             "angebotsart": 1,  # Arbeit (employment), not Ausbildung
         }
         try:
-            data = None
-            for path in ("/pc/v6/jobs", "/pc/v4/jobs"):
+            data, items, tried = None, [], []
+            for path in ("/pc/v4/jobs", "/pc/v6/jobs", "/pc/v4/app/jobs"):
                 r = requests.get(BA_BASE + path, params=params, headers=BA_HEADERS, timeout=TIMEOUT)
-                if r.ok:
-                    data = r.json()
+                tried.append(f"{path} {r.status_code}")
+                if not r.ok:
+                    continue
+                data = r.json()
+                items = data.get("stellenangebote") or []
+                if items or data.get("maxErgebnisse") in (0, "0"):
                     break
             if data is None:
-                raise RuntimeError(f"HTTP {r.status_code}")
+                raise RuntimeError("; ".join(tried))
+            if not items and q == cfg["queries"][0]:
+                print(f"[BA debug] {tried} keys={list(data)[:8]} body={str(data)[:300]}")
             items = data.get("stellenangebote") or []
             for it in items:
                 ref = it.get("refnr")
@@ -240,6 +246,7 @@ def _smartrecruiters(c: dict) -> list[dict]:
             "company": c["name"],
             "location": ", ".join(x for x in [loc.get("city"), loc.get("country")] if x),
             "url": f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}",
+            "sr": [c["slug"], j["id"]],
             "description": " ".join(filter(None, [(j.get("department") or {}).get("label"),
                                                  (j.get("function") or {}).get("label")])),
             "posted": (j.get("releasedDate") or "")[:10],
@@ -313,3 +320,15 @@ def fetch_watch(watch: list[dict], health: Health) -> list[dict]:
         except Exception as e:  # noqa: BLE001
             health.add("Watchlist", w["name"], 0, str(e)[:120])
     return jobs
+
+
+def sr_details(job: dict) -> str:
+    """Full SmartRecruiters job ad. Returns '' on failure."""
+    slug, pid = job["sr"]
+    try:
+        r = requests.get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{pid}", headers=UA, timeout=TIMEOUT)
+        r.raise_for_status()
+        secs = ((r.json().get("jobAd") or {}).get("sections") or {})
+        return " ".join(strip_html((v or {}).get("text")) for v in secs.values())
+    except Exception:  # noqa: BLE001
+        return ""

@@ -104,10 +104,11 @@ def run(dry_run: bool = False, sample: bool = False) -> int:
     for j in new:
         if budget <= 0:
             break
-        if j["source"] == "Arbeitsagentur" and len(j.get("description", "")) < 80:
+        if len(j.get("description", "")) < 80 and (j["source"] == "Arbeitsagentur" or j.get("sr")):
             pre = score_job(j, profile)
             if not pre["excluded"]:
-                j["description"] = sources.ba_details(j) or j["description"]
+                fetch = sources.ba_details if j["source"] == "Arbeitsagentur" else sources.sr_details
+                j["description"] = fetch(j) or j["description"]
                 budget -= 1
 
     scored = []

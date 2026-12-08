@@ -16,10 +16,12 @@ from functools import lru_cache
 
 @lru_cache(maxsize=None)
 def _pattern(term: str) -> re.Pattern:
-    t = re.escape(term.lower())
-    if len(term) <= 4:
+    t = re.escape(term.lower().strip())
+    if term.startswith(" "):  # a leading space in the config means "plain substring"
+        return re.compile(re.escape(term.lower()))
+    if len(term.strip()) <= 4:
         return re.compile(rf"(?<![a-zäöüß0-9]){t}(?![a-zäöüß0-9])")
-    return re.compile(t)
+    return re.compile(rf"(?<![a-zäöüß0-9]){t}")
 
 
 def hits(text: str, terms: list[str]) -> list[str]:
@@ -37,8 +39,12 @@ def score_job(job: dict, profile: dict) -> dict:
     if excl:
         return {"score": 0.0, "excluded": f"title: {excl[0]}", "reasons": [], "flags": [], "matched": []}
 
+    need = profile.get("require_title_any")
+    if need and not hits(title, need) and not any(n in title for n in need):
+        return {"score": 0.0, "excluded": "not a technical title", "reasons": [], "flags": [], "matched": []}
+
     energy = hits(text, profile["energy_terms"])
-    if not energy and not job.get("energy_company"):
+    if not (hits(title, profile["energy_terms"]) or len(set(energy)) >= 2 or job.get("energy_company")):
         return {"score": 0.0, "excluded": "no energy link", "reasons": [], "flags": [], "matched": []}
 
     # Skill fit
@@ -92,8 +98,17 @@ def score_job(job: dict, profile: dict) -> dict:
         total -= profile.get("internship_penalty", 1.5)
         flags.append("internship")
 
+    loc = " " + (job.get("location") or "").lower()
+    abroad = [m for m in profile.get("abroad_markers", []) if m in loc]
+    sponsor = hits(text, profile.get("sponsorship_terms", []))
+    if abroad and not sponsor:
+        total -= profile.get("abroad_penalty", 1.0)
+        flags.append("outside Germany")
+
     if de:
         total = min(total, profile.get("german_cap", 6.0))
+    if sen == 0.4:
+        total = min(total, profile.get("senior_cap", 6.4))
     if sen == 0.0:
         total = min(total, profile.get("too_senior_cap", 4.5))
 
@@ -104,7 +119,7 @@ def score_job(job: dict, profile: dict) -> dict:
     if len(body) < 80:
         flags.append("scored on title only")
 
-    if hits(text, profile.get("sponsorship_terms", [])):
+    if sponsor:
         flags.append("mentions visa or relocation support")
 
     return {

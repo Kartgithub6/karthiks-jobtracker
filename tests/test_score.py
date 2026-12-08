@@ -41,3 +41,25 @@ def test_head_of_scores_below_junior():
 def test_short_terms_match_whole_words_only():
     job = {"title": "PVC pipe engineer energy", "description": "pvc"}
     assert "pv" not in score_job(job, PROFILE)["matched"]
+
+
+def test_energy_word_inside_another_word_does_not_count():
+    job = {"title": "Data Engineer", "description": "Great synergy and flexibility, python, sql"}
+    assert score_job(job, PROFILE)["excluded"] == "no energy link"
+
+
+def test_non_technical_title_at_energy_company_is_dropped():
+    job = {"title": "Supply & Demand Planner (m/w/d)", "description": "energy python", "energy_company": True}
+    assert score_job(job, PROFILE)["excluded"] == "not a technical title"
+
+
+def test_senior_cannot_reach_apply():
+    job = {"title": "Senior Optimisation Engineer Energy", "description": "MILP Pyomo Gurobi dispatch battery python forecasting day-ahead"}
+    assert score_job(job, PROFILE)["score"] <= 6.4
+
+
+def test_abroad_without_sponsorship_loses_a_point():
+    base = {"title": "Energy Optimisation Engineer", "description": "MILP Pyomo dispatch battery"}
+    de = score_job({**base, "location": "Munich"}, PROFILE)["score"]
+    uk = score_job({**base, "location": "London, UK"}, PROFILE)["score"]
+    assert round(de - uk, 1) == 1.0

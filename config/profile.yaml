@@ -1,14 +1,15 @@
 # Karthik's job-fit profile. Edit freely: the daily run reads this file every morning.
-# Terms are matched case-insensitively. Terms of 4 letters or fewer match whole words only
-# (so "pv" won't match "pvc"); longer terms match anywhere, which catches German compounds
-# like "Energiemanagementsystem".
+# Terms are matched case-insensitively and must start a word: "energie" matches
+# "Energiemanagement" but "energy" does not match "synergy". Terms of 4 letters or fewer
+# must be the whole word, so "pv" won't match "pvc".
 
 # Thresholds for the email
 recommend_at: 6.5     # "Apply" in the email
 consider_at: 5.0      # "Worth a look"
 
-# A job must mention at least one of these, or come from a company in sources.yaml,
-# otherwise it is dropped. This is what stops "every Python job" from showing up.
+# A job counts as energy when one of these is in the title, two different ones are in the
+# text, or it comes from a company in sources.yaml. Otherwise it is dropped. This is what
+# stops "every Python job" from showing up.
 energy_terms:
   - energy
   - energie
@@ -25,12 +26,17 @@ energy_terms:
   - erneuerbar
   - solar
   - photovolta
-  - wind
+  - wind energy
+  - wind power
+  - windenergie
+  - windkraft
+  - wind farm
+  - offshore wind
+  - onshore wind
   - hydrogen
   - wasserstoff
   - heat pump
   - wärmepumpe
-  - utility
   - stadtwerk
   - kraftwerk
   - district heating
@@ -39,12 +45,16 @@ energy_terms:
   - chp
   - kwk
   - e-mobility
-  - charging
+  - ev charging
+  - power system
+  - energy system
+  - energiesystem
+  - virtual power plant
+  - smart grid
+  - pumped storage
   - ladeinfrastruktur
   - decarbon
   - dekarbon
-  - flexibility
-  - flexibilität
 
 # Skill groups: points are the maximum each group adds. One matching term earns 60% of the
 # points, two or more earn the full points. Skill points are capped at 6.
@@ -92,6 +102,21 @@ seniority:
   too_senior: [lead, principal, head of, staff, leiter, leitung, director, manager, teamlead,
                team lead, architect]
 
+# The title must contain one of these, so only technical roles get through. This drops the
+# HR, planning, trade and office roles that energy companies also post.
+require_title_any: [engineer, ingenieur, developer, entwickler, scientist, analyst, modeller, modeler, researcher, wissenschaft, data, software,
+                    simulation, optimi, programmer, quant, forecast,
+                    prognose, modell, systems, analytics, python, energy, energie]
+
+# Jobs outside Germany lose this much, unless the posting mentions visa or relocation help.
+abroad_penalty: 1.0
+abroad_markers: [london, united kingdom, " uk", zurich, zürich, switzerland, schweiz,
+                 netherlands, amsterdam, rotterdam, delft, utrecht, zwolle, eindhoven, france,
+                 paris, bordeaux, lyon, spain, madrid, barcelona, austria, wien, vienna,
+                 poland, warsaw, sweden, stockholm, denmark, copenhagen, norway, oslo,
+                 ireland, dublin, belgium, brussels, italy, milan, portugal, lisbon,
+                 finland, helsinki, czech, prague, usa, united states, new york, canada, india]
+
 # Titles containing any of these are dropped entirely. These are the structural mismatches
 # from the CV system: student-only roles, sales, trading desks, field and trade work.
 exclude_title:
@@ -124,6 +149,24 @@ exclude_title:
   - commissioning
   - field service
   - meister
+  - mechaniker
+  - recruiter
+  - generalist
+  - marketing
+  - account executive
+  - buchhalt
+  - kaufmann
+  - kauffrau
+  - customer success
+  - frontend
+  - payroll
+  - financial
+  - finance
+  - sachbearbeiter
+  - kaufmännisch
+  - product manag
+  - controlling
+  - front-end
 
 # Internships are kept but marked down, since you want full-time roles.
 internship_terms: [praktikum, praktikant, internship, intern]
@@ -133,6 +176,7 @@ internship_penalty: 1.5
 # and lead or manager titles stay out of the email.
 german_cap: 6.0
 too_senior_cap: 4.5
+senior_cap: 6.4   # senior titles can reach "Worth a look" but not "Apply"
 
 # A German level above B1 written in the posting costs the language point and gets flagged.
 german_required:
