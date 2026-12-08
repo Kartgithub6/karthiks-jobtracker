@@ -1,8 +1,1515 @@
 {
- "updated": null,
- "jobs": [],
- "keywords": {},
- "health": [],
+ "updated": "2026-12-08T21:34+00:00",
+ "jobs": [
+  {
+   "id": "ba:10001-1004091167-S",
+   "refnr": "10001-1004091167-S",
+   "title": "Versuchsingenieur (w/m/d) Hochvolt-Komponenten / Batteriemanagement Automotive (402)",
+   "company": "Brüggen Engineering GmbH",
+   "location": "Mannheim, BADEN_WUERTTEMBERG",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091167-S",
+   "description": "**Ihre Karriere in der Elektromobilität.**\n\nEntfalten Sie Ihr Potenzial als Versuchsingenieur (w/m/d): Mit BRÜGGEN ENGINEERING werden Sie zur Schlüsselfigur in der Welt der Hochvolt-Komponenten und des Batteriemanagements in der Automobilindustrie. Im Projekt-Team in Mannheim erwartet Sie eine Karriere, die technische Innovation mit präziser Validierung verbindet. Hier ist Ihre Expertise in der Testdurchführung und Optimierung von Hochvolt-Komponenten besonders gefragt, um zukunftsweisende Elektrofahrzeuge erfolgreich auf die Straße zu bringen. Werden Sie Teil eines Teams, das die Zukunft der Elektromobilität gestaltet.\n\n### **So tragen Sie zu unserem gemeinsamen Erfolg bei**\n\n- **Validierung von Energiemanagementsystemen:** Sie sind verantwortlich für die Durchführung von Tests zur Überprüfung der Batteriesysteme in eDrive-Fahrzeugen und sorgen für deren zuverlässige Funktion.\n- **Optimierung der Effizienz von Hochvolt-Komponenten:** Sie entwickeln Konfigurationen zur Maximierung der Reichweite von Hochvolt-Komponenten in Elektrofahrzeugen.\n- **Erprobungsfahrten:** Sie unterstützen die Planung und Durchführung von Testfahrten, um Elektrofahrzeuge unter realen Bedingungen zu erproben.\n- **Erstellung von Spezifikationsdokumenten:** Sie führen technische Anforderungen und Spezifikationen für funktionale und nichtfunktionale Komponenten in einem umfassenden Lastenheft zusammen.\n- **Qualitätssicherung:** Sie stellen die Entwicklungsqualität sicher, indem Sie moderne Prozesse, Methoden und Tools von der Entwurfsphase bis zur Freigabe anwenden.\n- **Protokollierung und Freigabe:** Sie übernehmen die vollständige Dokumentation und Freigabe des Endprodukts, um höchste Standards zu gewährleisten.\n\n### **Das bringen Sie mit**\n\n- **Akademischer Hintergrund:** Sie verfügen über ein erfolgreich abgeschlossenes Studium in Elektrotechnik, Elektronik oder einer vergleichbaren Fachrichtung. Eine zusätzliche handwerkliche Berufsausbildung ist von Vorteil.\n- **Erfahrung mit Hochvolt-Systemen:** Sie bringen fundierte Kenntnisse in der Entwicklung und Anwendung von elektronischen Komponenten, insbesondere in der Elektronikentwicklung für Hochvolt-Systeme, mit.\n- **Versuchskompetenz:** Sie besitzen umfassendes Know-how in der Planung, Durchführung und Auswertung von Versuchen und Testreihen.\n- **Anforderungsmanagement:** Sie sind versiert in der Erfassung, Organisation und Verwaltung von Spezifikationen für Energiesysteme und kennen sich mit Softwaresystemen aus.\n- **Projektmanagementkompetenz:** Sie haben Erfahrung in der Steuerung und Leitung von Projekten in der Fahrzeugentwicklung.\n- **CAN- und LIN-Bus-Protokolle:** Sie beherrschen die Kommunikationsprotokolle und verstehen ihre wesentliche Rolle in der Vernetzung moderner Fahrzeugsysteme.\n- **Fehlersimulationsexpertise:** Sie sind vertraut mit der Simulation und Analyse von Fehlern in Elektronik- und Hochvolt-Systemen.\n- **Innovationsfreude:** Sie zeigen Offenheit für neue Themen und fortschrittliche technologische Ansätze.\n- **Sprachkenntnisse:** Sie verfügen über gute Englischkenntnisse in Wort und Schrift.\n- **Zusätzliche Qualifikation:** Ein LKW-Führerschein ist von Vorteil.\n\n### **Was wir bieten**\n\n- **Attraktive Konditionen:** Unbefristete Vollzeitstelle bei BRÜGGEN ENGINEERING in Mannheim mit einer wettbewerbsfähigen Vergütung.\n- **Innovationsführerschaft:** Arbeiten Sie in einem führenden Unternehmen im Bereich Hochvolt-Technologie und gestalten Sie die Zukunft der Elektromobilität aktiv mit.\n- **Dynamisches Team:** Werden Sie Teil eines Teams, das persönliche Weiterentwicklung und eine Kultur der Unterstützung und Innovation fördert.\n\n**Sie sind interessiert?**\n\nWir freuen uns auf Ihre aussagekräftigen Bewerbungsunterlagen mit Angabe Ihres frühesten Starttermins und Ihrer Gehaltsvorstellung an:\nbewerbung@brueggen-engineering.de\n\nIhr Ansprechpartner für Ihre Bewerbung ist:\nDipl.-Ing. (FH) Christian Bitz",
+   "posted": "2026-12-01",
+   "source": "Arbeitsagentur",
+   "query": "Optimierung Energiesysteme",
+   "score": 8.6,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimierung)",
+    "simulation +1.8 (simulation)",
+    "assets +1.5 (batterie, energiemanagement)",
+    "energy domain +2 (batterie, energie, energiesystem)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "batterie",
+    "energiemanagement",
+    "optimierung",
+    "simulation"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Arbeitsagentur: Optimierung Energiesysteme"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "energiemanagement",
+     "optimierung",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "smartrecruiters:statkraft1:744000163670230",
+   "title": "Asset Performance Analyst",
+   "company": "Statkraft",
+   "location": "London, gb",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000163670230",
+   "sr": [
+    "statkraft1",
+    "744000163670230"
+   ],
+   "description": "Statkraft is Europe's largest generator of renewable energy from hydro, wind and solar power. We have 6,000 employees in 20 countries. We have been making clean energy possible for over 130 years, with unrivalled expertise in supplying the world with what it needs most. We envision a world that runs entirely on renewable energy. \nThe Asset Performance Analyst is part of the Solar & BESS Performance Analysis team. The role will support the end-to-end design, development, and continuous improvement of advanced data analytics, and performance optimisation solutions that directly support asset performance, operational decision-making, engineering design, and revenue optimisation. \nThe role operates at the intersection of data science, renewable energy systems, and business strategy, supporting Asset Management, Operations & maintenance (O&M), Engineering, Procurement & Construction (EPC), Project development Unit, and external stakeholders through high‑quality insights, scalable data infrastructures, and innovative analytical tools. \nIt involves the scrutiny of information from multiple sources, the production of routine and monthly performance reports, and the assurance of data integrity and consistency across monitoring platforms and internal databases. In addition, the role is central to supporting the wider Performance Analysis team in day‑to‑day analytical activities, responding to technical and ad‑hoc requests from internal and external stakeholders, and supporting the development, conceptualisation, and evolution of advanced analytics tools, primarily through applied research and innovation (R&D) activities, to enhance existing methodologies and create new, scalable analytical capabilities. Support the development, improvement, and deployment of power‑based, statistical, and machine‑learning models for solar (and BESS where applicable) performance analysis. \nSupport and perform advanced time‑series analysis on large, multi‑dimensional datasets (power, meteorological, and sensor data) to identify performance drivers and underperformance. \nSupport the design, maintenance , and optimisation of scalable data pipelines (ETL/ELT) for automated data ingestion, quality control, and delivery across multiple platforms. \nSupport the team to continuously improve backend analytics infrastructure, ensuring robustness, efficiency, and adherence to coding best practices (Python, Git‑based workflows). \nSupport and follow team data quality standards across PV plant sensors and monitoring systems, understanding their impact on contractual performance and revenue. \nSupport root‑cause analysis and troubleshooting of data anomalies, system faults, and performance deviations. \nSupport the development and maintenance of automated KPI reporting and dashboards, translating analytical outputs into clear, actionable insights for internal and external stakeholders. \nSupport in the response to technical and ad‑hoc analytical requests from Asset Management, O&M, EPC, and external stakeholders. \nSupport TTDS team to engage with internal stakeholders (AM, O&M, EPC) to identify information gaps and deliver targeted analytics that improve efficiency and profitability. \nSupport TTDS team in the conceptualisation and development of new analytics tools and methodologies, for contractual and/or operational activities; primarily through internal and externally funded R&D activities. \nSupport TTDS team as a technical reference point for the team, contributing to standards, documentation, knowledge sharing, and continuous improvement of analytical practices. Essential \nExperience in data analyst role, or similar; preferably in renewable energy field. \nDegree in Data Science, Engineering, Applied Mathematics, Physics, or a related quantitative field. \nProfessional experience in renewable energy analytics, with a focus on solar PV and/or BESS and/or Wind performance. \nProficiency in Python for data science, modelling, and automation (Pandas, NumPy, ML libraries). \nProven experience working with large‑scale time‑series datasets and complex data architectures. \nProven experience with code versioning and collaborative development workflows using tools such as GitHub and/or GitLab. \nKnowledge PV monitoring standards, sensor technologies, and contractual performance testing \nKnowledge of SQL and time‑series databases (e.g. MySQL, InfluxDB). \nStrong problem‑solving, communication, and presentation skills. \nAbility to work in a fast-paced, technical, cross-functional team environment. \nDesired \nExperience with Grafana or similar visualisation platforms. \nExposure to applied research environments or innovation funding frameworks. \nExperience working in international, cross‑cultural teams. \nExperience working with R&D projects and their delivery \nKnowledge and understanding of renewable energy industry value chain (development, engineering, design, operations, energy markets, etc) A career with Statkraft is a career filled with purpose – meaning that every employee is not just making a living, they are making a real difference to the planet, our communities, and the future. With us, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. This includes: \nAn opportunity to work with renewable energy and contribute to a low emission society \nProfessional and personal development in an exciting global company \nA working environment characterized by competence, responsibility, innovation and a strong commercial culture \nA diverse workplace with regards to gender, age and cultural background \nCompetitive terms of employment and benefit schemes \nCareer and learning opportunities at various levels of the organisation \nThe chance to grow your career alongside a truly global network of experts, leaders, specialists and graduates from different countries and background \nHybrid working \nStatkraft manages critical infrastructure and services in several countries. The applicant must be eligible for security clearance and authorisation. \nStatkraft's vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability.",
+   "posted": "2026-11-25",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 8.5,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimisation)",
+    "simulation +1.8 (modelling)",
+    "energy data +2.0 (etl, sql)",
+    "software +1.5 (python, git, backend, numpy)",
+    "assets +1.5 (bess, pv)",
+    "energy domain +2 (bess, energy, energy system)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "outside Germany"
+   ],
+   "matched": [
+    "backend",
+    "bess",
+    "etl",
+    "git",
+    "modelling",
+    "numpy",
+    "optimisation",
+    "pandas",
+    "pv",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "bess",
+     "etl",
+     "git",
+     "modelling",
+     "numpy",
+     "optimisation",
+     "pandas"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "ba:12265-505027_JB5314575-S",
+   "refnr": "12265-505027_JB5314575-S",
+   "title": "Umweltingenieur Energiesysteme (m/w/d)",
+   "company": "FERCHAU GmbH Vertriebsstützpunkt Jena",
+   "location": "Erfurt, THUERINGEN",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-505027_JB5314575-S",
+   "description": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU und dafür suchen wir Sie: als ambitionierte:r Kolleg:in, der:die wie wir das Energielevel auf die nächste Stufe bringen möchten und übernehmen Verantwortung für komplexe Infrastrukturprojekte. Wir realisieren spannende Projekte für namhafte Kunden in allen Technologiebereichen und für alle Branchen und sichern die technische Basis für industrielle Revolutionen.\n\n## Umweltingenieur Energiesysteme (m/w/d)\n\n**Dein Aufgabengebiet**\n* Planung und Optimierung nachhaltiger Energiesysteme mit Tools wie HOMER, TRNSYS oder MATLAB\n* Analyse von Energieflüssen und Bewertung von Effizienzmaßnahmen nach DIN EN ISO 50001\n* Entwicklung von Konzepten für erneuerbare Energien wie Photovoltaik, Windkraft oder Biomasseanlagen\n* Durchführung von Energieaudits und Erstellung wirtschaftlicher Analysen mit z. B. Excel oder EnergyPro\n* Erarbeitung und Umsetzung von Klimaschutzkonzepten in Zusammenarbeit mit Projektteams\n* Unterstützung bei der Integration innovativer Technologien in Bestandsanlagen mittels Simulationstools\n* Erstellung technischer Dokumentationen sowie Präsentation der Ergebnisse vor Kund:innen und Partner:innen\n* Mitarbeit an interdisziplinären Projekten gemeinsam mit Technik, Planung und Kund:innen aus verschiedenen Branchen\n\n**Deine Vorteile bei uns**\n* Unbefristeter Arbeitsvertrag\n* Satte Rabatte mit Einkaufsvergünstigungen, z. B. bei Reisen, Elektronik oder Autos\n* Fachliche und persönliche Weiterentwicklungsmöglichkeiten\n* Networking und einfach Spaß haben bei Teamevents, Weihnachtsfeiern oder Sommerfesten\n* Kostenlose Parkplätze fußläufig vom Bürogebäude\n* Prämienprogramm für Empfehlungen neuer Kolleg:innen\n* Mehr als der GVP: Wir bieten Sonderurlaub, Kindergartenzuschuss, Jubiläumszuwendungen u. v. m.\n\n**Das bringst du mit**\n* Abgeschlossenes Studium im Bereich Umweltingenieurwissenschaften, Energietechnik oder vergleichbarer Studiengang\n* Vertiefte Kenntnisse im Bereich Energiesysteme wünschenswert durch Studienschwerpunkte oder Projekte\n* Erste praktische Erfahrungen durch Praktika, Werkstudierendentätigkeit oder Berufseinstieg im Energiesektor\n* Kenntnisse zu erneuerbaren Energien sowie nachhaltigen Technologien wie Solarthermie, Geothermie\n* Anwendungserfahrung mit Simulationssoftware (z.B. PVsyst, Polysun)\n* Vertrautheit mit gesetzlichen Rahmenbedingungen im Bereich Energieeffizienz (EEG, EnEV)\n* Erfahrung in der Projektarbeit innerhalb interdisziplinärer Teams\n* Kenntnisse in Wirtschaftlichkeitsberechnungen für Energieprojekte\n\nUnser Team lebt von Vielfalt, von Expert:innen, die ihre unterschiedlichen Stärken für die gemeinsamen Ziele einbringen möchten. Bewirb dich! Entweder online oder per E-Mail unter der Kennziffer VA30-67688-EF bei Frau Caroline Havenstein. Das nächste Level wartet auf dich!\n\nBewerbungsformular: [Zum Bewerbungsformular](https://recruiting.ferchau.com/de/de/umweltingenieur-energiesysteme-505027)\nStellenausschreibung auf unserer Homepage: [Zur Anzeige auf der Karriereseite](https://touch.ferchau.com/de/de/job/505027/umweltingenieur-energiesysteme)",
+   "posted": "2026-12-04",
+   "source": "Arbeitsagentur",
+   "query": "Optimierung Energiesysteme",
+   "score": 8.3,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimierung)",
+    "simulation +3.0 (simulation, trnsys)",
+    "energy domain +2 (energie, energiesystem, energy)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "optimierung",
+    "simulation",
+    "trnsys"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Arbeitsagentur: Optimierung Energiesysteme"
+   ],
+   "cv": {
+    "mirror": [
+     "optimierung",
+     "simulation",
+     "trnsys"
+    ],
+    "gaps": [
+     "matlab",
+     "trnsys"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "smartrecruiters:statkraft1:744000162296579",
+   "title": "Commercial Analyst for Hydro Power Optimisation",
+   "company": "Statkraft",
+   "location": "Oslo, no",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000162296579",
+   "sr": [
+    "statkraft1",
+    "744000162296579"
+   ],
+   "description": "Why Statkraft?  \nStatkraft has been making clean energy possible for over a century. That’s what we offer. 125 years of unrivalled expertise in supplying the world with what it needs most. We envision a world that runs entirely on renewable energy. Because in the fight against climate change, we don’t see renewable energy as part of the solution – we believe it must be the solution. With us, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. \n\n \n\nBut there’s more work to be done – that’s why we need you to join us. Your department:  \nThe business area Energy Management delivers hydrology-, climate-, and operational market analysis, production planning and optimization, and is responsible for value creation in the energy markets. This is for both own and 3rd party assets. The Hydro Process Optimization team is responsible for the planning and prioritization of digitalization initiatives across the Energy Management Value Chain and specifically design, implement and ensure quality of hydro optimization systems and models. The energy sector is undergoing a significant transition towards digitalization and automation, driven by increased market dynamics. To efficiently handle the resulting increased complexity, analytical minds are required to create solutions that optimize renewable energy production.  \n Your role:   \nWe are looking for a commercial analyst that will help shape Statkraft's digital future through introducing new technology and driving continuous improvement of tools and processes in close collaboration with our analytical, operative, and technical units. You will lay the foundation for optimizing production of the biggest fleet of hydro power plants in Europe.  \nYou will have responsibilities including, but not limited, to the following: \nIdentify commercial opportunities and suggest improvements for hydro power optimisation in Statkraft \nTranslate business needs into coded business logic \nCollaborate with internal IT and external vendors on finding new technologies and more optimal ways of meeting business needs \nCreate solutions that improves the way Statkraft do production optimization \nMaintain business logic in the products that have been established \nEnsure robust solutions and provide support where needed About you: \nThis role is well suited to an analytical professional who combines a strong commercial understanding of energy optimisation with hands-on software development experience. A significant part of the role involves developing, testing and maintaining business logic in Python.  \nThe profile we are looking for has: \nUniversity degree in engineering, natural sciences, or business \nExperience with energy management and optimization routines for complex systems \nExperience with SHOP is an advantage \nStrong Python software-development skills, including experience writing tested, maintainable and production-quality code \nStrong analytical and problem-solving skills, with a passion for making improvements \nStrong commercial mindset \nExcellent collaboration- and communication skills \nFluent in English is a must, Norwegian is an advantage What we offer: \nAn opportunity to influence the framework conditions for renewable energy and contributing to a greener society \nProfessional and personal development in an exciting global company \nCareer and learning opportunities at various levels of the organization \nThe chance to grow your career alongside a truly global network of experts, leaders, specialists and graduates from different countries and backgrounds \nA working environment characterised by competence, responsibility and innovation and a strong commercial culture \nA diverse workplace with regards to gender, age, and cultural background \nCompetitive terms of employment and excellent benefit schemes  \n Statkraft offers competitive terms of employment and benefits schemes, and we’re a trusted employer that puts the safety of our people first. We believe that a safe and healthy working environment is a matter of choice, not chance. \n Statkraft manages critical infrastructure and services in several countries. The applicant must be eligible for security clearance and authorization.   \n Statkraft's vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability.  \n We offer a purpose-driven role in one of Europe’s leading renewable energy companies, with direct exposure to senior decision-making and strategic topics that shape Statkraft’s future. You will join a collaborative, international environment with strong professional development opportunities, flexible working solutions and competitive terms of employment. \n Location:  Lilleaker, Oslo, Norway. \n\n Application deadline:  December 9th 2026.\n\n Contact person:  Elisabeth Klaveness Walker, Head of Hydro Process Optimization, Elisabeth.Klaveness.Walker@statkraft.com",
+   "posted": "2026-11-18",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 7.8,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +3.0 (optimization, optimisation)",
+    "software +0.9 (python)",
+    "assets +0.9 (energy management)",
+    "skill in title +0.5 (optimisation)",
+    "energy domain +2 (energy, power plant, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "outside Germany"
+   ],
+   "matched": [
+    "energy management",
+    "optimisation",
+    "optimization",
+    "python"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "energy management",
+     "optimisation",
+     "optimization",
+     "python"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:machine-learning-engineer-london-435739",
+   "title": "Machine Learning Engineer",
+   "company": "Physicsx",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/physicsx/machine-learning-engineer-london-435739",
+   "description": "<div class=\"content-intro\"><h2>About us</h2>\n<div><strong>Re-architecting Engineering for the Age of Intelligence<br></strong><br>PhysicsX is the physics AI company for industrials. The company’s mission is to accelerate hardware innovation by overhauling what industrial engineering and manufacturing look like today. PhysicsX is building a new simulation software stack to deliver deep physics AI enablement across the entire engineering lifecycle. The company partners with leading organisations in aerospace &amp; defence, automotive, semiconductors, materials, and energy &amp; renewables, supporting them on some of their most critical and complex challenges. PhysicsX is headquartered in the United Kingdom, with offices in London, New York, and Singapore and an expanding presence in the Bay Area.</div></div><h4>&nbsp;</h4>\n<h3><strong>Note: </strong>We are currently recruiting for multiple positions, however please only apply for the role that best aligns with your skillset and career goals.</h3>\n<h2><strong>Who We're Looking For</strong></h2>\n<p>As a Machine Learning Enginee<span class=\"discussion-id-26b4aca9-ecb3-80eb-96e7-001ccc66c681 suggestion-update notion-enable-hover\" data-token-index=\"1\">r </span><span class=\"discussion-id-26b4aca9-ecb3-8041-9b49-001cc83e32fd suggestion-update notion-enable-hover\" data-token-index=\"3\">in Field Engineering</span>, you are a problem solver and builder who is passionate about creating practical solutions that enable customers to make better engineering decisions. You are someone who can grasp advanced engineering concepts across multiple industries, and you excel at working directly with customers (and often side-by-side with them on-site) to build, deploy and maintain production-grade ML tools that are useful, and used.</p>\n<p>You design, build, and test reliable, scalable machine learning pipelines, and you know when to explore and manipulate 3D point-cloud and mesh data to enable geometry-aware modelling. You create analytics environments and resources in the cloud/on-prem that span data science, selecting the right libraries, frameworks and tools while making pragmatic product decisions that set Field Engineering up for success. You thrive at the intersection of data sicence and software engineering, translating project outputs into tooling and products.</p>\n<p>With at least 1 year industry experience (post Masters or PhD) in a commercial, non-research environment, you’re ready to hit the ground running. You’re truly excited about growing your technical expertise and are naturally inclined to take ownership of MLE pipelines, continuously improving the systems and solutions you work on to ensure they are practical, impactful and meet the evolving customer needs.</p>\n<p>&nbsp;</p>\n<h2>This Role&nbsp;</h2>\n<p>In this role, you’ll work closely with our customers, as well as our team of Simulation Engineers, Data Scientists, and Software Engineers, to understand and define the engineering and physics challenges we are solving.</p>\n<p>You’ll build the foundations for successful, impactful solutions by:</p>\n<ul>\n<li>Designing, building and testing data/ML pipelines, that are reliable, scalable and easily deployable in production environment.</li>\n<li>Productionising ML models and surrogates with clear validation, error analysis</li>\n<li>Exploring and manipulating 3D point-cloud and mesh data, applying graph/geometry-aware techniques where appropriate</li>\n<li>Working closely with simulation engineers to ensure seamless integration of data science models with simulations.</li>\n<li>Engaging in open communication and presentation with both technical teams and customers, helping onboard users and co-develop with customers.</li>\n<li>There is a requirement to travel to customer sites in North America, Europe, Asia, Oceania, an <strong>average of 3-4 weeks per quarter,</strong> where you’ll collaborate closely with customers to build solutions on site.</li>\n</ul>\n<p>As the role evolves, there are exciting opportunities for growth as a technical lead, perfect for someone who is driven by taking ownership of more complex projects and leading the direction of future solutions.</p>\n<p>&nbsp;</p>\n<h2><strong>Our Field Engineering teams drive innovation to turn AI models into practical solutions - <a href=\"https://www.physicsx.ai/newsroom/how-delivery-makes-physical-ai-work-in-the-real-world\">read our blog to learn more about how you’ll contribute to this exciting journey!</a></strong><a href=\"https://www.physicsx.ai/newsroom/how-delivery-makes-physical-ai-work-in-the-real-world\">&nbsp;</a></h2>\n<p>&nbsp;</p>\n<p>We operate on a hybrid model, with around three days per week based in our Shoreditch office.</p>\n<p>&nbsp;</p>\n<p><strong>What we offer</strong></p>\n<p><strong>Build what actually matters</strong></p>\n<p>Help shape an AI-native engineering company at a formative stage, tackling problems that genuinely matter for industry and society. This is work with real-world impact - and something you can be proud to stand behind.</p>\n<p><strong>Learn alongside exceptional people</strong></p>\n<p>Work with a high-caliber, collaborative team of engineers, scientists, and operators who care deeply about doing great work, and about helping each other get better. We come from diverse backgrounds, but we share a commitment to operating at the highest level and addressing some of the most complex challenges out there. If you’re ambitious, thoughtful, and driven by impact, you’ll feel at home.</p>\n<p><strong>Influence over hierarchy</strong></p>\n<p>We operate with a flat structure: good ideas win&nbsp;- wherever they come from. Questioning assumptions and challenging the status quo isn’t just welcomed, it’s expected.</p>\n<p><strong>Sustainable pace, long-term ambition</strong></p>\n<p>Building meaningful technology is a marathon, not a sprint. We believe in balancing focused, ambitious work with a life beyond it. Our hybrid model blends time together in our Shoreditch office with work-from-home days, giving you the flexibility to work sustainably while staying connected in person.</p>\n<p><strong>And it doesn’t stop there …</strong></p>\n<p>🚀&nbsp;<strong>Equity options</strong>&nbsp;- share meaningfully in the company you’re helping to build.</p>\n<p>🏦&nbsp;<strong>10% employer pension contribution</strong>&nbsp;- because investing in future matters.</p>\n<p>🍽️&nbsp;<strong>Free office lunches</strong>&nbsp;- to keep you energised and focused.</p>\n<p>👶&nbsp;<strong>Enhanced parental leave</strong>&nbsp;- 3 months full pay paternity and 6 months full pay maternity leave, to provide extra flexibility during the moments that matter most.</p>\n<p>🍼&nbsp;<strong>YellowNest nursery scheme</strong>&nbsp;- to help working parents manage childcare costs.</p>\n<p><strong>☀️&nbsp;25 days of Annual Leave (+ Public Holidays)</strong><span class=\"Apple-converted-space\">&nbsp;</span>- because taking time to rest matters.</p>\n<p>🏥&nbsp;<strong>Private medical insurance</strong>&nbsp;- 100% employee cover, giving you complete peace of mind.</p>\n<p>💪&nbsp;<strong>Wellhub Subscription</strong><span class=\"Apple-converted-space\">&nbsp;</span>- gain access to thousands of gyms, classes and wellness apps, supporting both physical and mental wellbeing.</p>\n<p>👀&nbsp;<strong>Eye tests</strong>&nbsp;- because good work depends on good health.</p>\n<p>📈&nbsp;<strong>Personal development</strong>&nbsp;- dedicated support for learning, development, and leveling up over time.</p>\n<p>💛&nbsp;<strong>Employee Assistance Programme (EAP)</strong>&nbsp;- confidential wellbeing support, available whenever you need it.</p>\n<p>🚲&nbsp;<strong>Bike2Work scheme and</strong><span class=\"Apple-converted-space\">&nbsp;</span>🚆&nbsp;<strong>Season ticket loan</strong>&nbsp;- to make getting to work easier and greener.</p>\n<p>🚗&nbsp;<strong>Octopus EV salary sacrifice</strong>&nbsp;- for a simpler, more sustainable way to drive electric.</p>\n<p><em>🔎&nbsp;Watch this space, we’re continuing to build this as we grow…</em></p><div class=\"content-conclusion\"><div>&nbsp;</div>\n<div>We value diversity and are committed to equal employment opportunity regardless of sex, race, religion, ethnicity, nationality, disability, age, sexual orientation or gender identity. We strongly encourage individuals from groups traditionally underrepresented in tech to apply. To help make a change, we sponsor bright women from disadvantaged backgrounds through their university degrees in science and mathematics.&nbsp;</div>\n<div>&nbsp;</div>\n<div>We collect diversity and inclusion data solely for the purpose of monitoring the effectiveness of our equal opportunities policies and ensuring compliance with employment and equality legislation. This information is confidential, used only in aggregate form, and will not influence the outcome of your application.&nbsp;</div>\n<div>\n<div class=\"body body__secondary\">\n<div id=\"question_7460024101-description\" class=\"question-description\"></div>\n</div>\n</div>\n<div>\n<div class=\"select\">&nbsp;</div>\n</div></div>\nFind more English Speaking Jobs in United Kingdom on Arbeitnow Field Engineering",
+   "posted": "2026-12-08",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.5,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +3.0 (simulation, modelling)",
+    "energy data +2.0 (data scientist, machine learning)",
+    "assets +0.9 (flexibility)",
+    "skill in title +0.5 (machine learning)",
+    "energy domain +1 (energy, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "outside Germany"
+   ],
+   "matched": [
+    "data scientist",
+    "flexibility",
+    "machine learning",
+    "modelling",
+    "simulation"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "data scientist",
+     "flexibility",
+     "machine learning",
+     "modelling",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "smartrecruiters:statkraft1:744000162549856",
+   "title": "Quantitative Risk Analyst (m/f/d) - Renewable Energy",
+   "company": "Statkraft",
+   "location": "Oslo, no",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000162549856",
+   "sr": [
+    "statkraft1",
+    "744000162549856"
+   ],
+   "description": "Statkraft has been making clean energy possible for over a century. Unrivaled pioneering spirit and a strong commitment towards a more sustainable future. That’s what we offer. Today, we are Europe’s largest renewable energy producer and employ more than 7.000 colleagues in 20+ countries around the world. Our vision is clear - to renew the way the world is powered. But there is more work to be done and that is why we need you to help us!  \n Why join us \nWe promise, that here with us, you will build a better way. You will take ownership for projects, you will collaborate across boundaries, you will embrace new skills, guide and be surrounded by some of the smartest people in the industry. Together we lead the energy transition to ensure a more sustainable future for our customers, society and future generations. Together, let’s renew the way the world is powered by building a better way. As a Quantitative Risk Analyst (m/f/d) , you will deliver high-quality risk modelling solutions to the Risk department and ensure that our risk measurement is aligned with Statkraft’s Market Operation's needs, as well as changes in the energy markets. You will:  \nLead the development of risk and valuation models for physical and financial energy assets, options trading, and non-standard long-term contracts such as PPAs or BESS contracts  \nCalibrate stochastic price simulation models and be at the forefront of combining fundamental analysis with quantitative risk modelling  \nProvide guidance and drive best practices in quantitative risk modelling and analytics to deliver robust risk tools  \nCollaborate closely with stakeholders in the Risk department and Front Office teams  \nActively support the conversion of model prototypes into usable daily risk tools through close collaboration with IT We look for a  Quantitative Risk Analyst (m/f/d)  with the skills required to strengthen our quantitative risk modelling capabilities for Market Operations. That includes:  \nMaster’s degree in a quantitative field such as mathematics, economics, physics, or engineering  \nRelevant experience in quantitative modelling of commodity markets, with a focus on valuation, risk modelling, stochastic processes, and/or fundamental models  \nStrong programming skills in Python or a comparable language \nA highly structured and solution-oriented work approach  \nA proactive team player with strong integrity and the ability to communicate complex topics clearly across the organization  \nFluency in English, both written and spoken At Statkraft, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. This includes (non-exclusive):  \nUnlimited learning opportunities at various levels of the organisation \nThe chance to grow your career alongside a truly global network of experts, leaders, specialists and graduates from different countries and backgrounds. \nThe opportunity to work somewhere with pride, and to be able to honestly say “My work is contributing to saving the planet”. \nA work culture that puts emphasis on the individual, offering flexible working solutions, and work life balance principles. \nOur vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability.  \nStatkraft offers competitive terms of employment and benefits schemes, and we’re a trusted employer that puts the safety of our people first. We believe that a safe and healthy working environment is a matter of choice, not chance. \n Statkraft manages critical infrastructure and services in several countries. We conduct background checks on qualified applicants before hire. This may include a conflicts of interest statement from candidates.",
+   "posted": "2026-11-19",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 7.3,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +3.0 (simulation, modelling)",
+    "software +0.9 (python)",
+    "assets +0.9 (bess)",
+    "energy domain +2 (bess, energy, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "outside Germany"
+   ],
+   "matched": [
+    "bess",
+    "modelling",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "bess",
+     "modelling",
+     "python",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:ot-applications-engineer-laufenburg-138343",
+   "title": "OT Applications Engineer",
+   "company": "FlexBase Service AG",
+   "location": "Laufenburg",
+   "url": "https://www.arbeitnow.ch/jobs/companies/flexbase-service-ag/ot-applications-engineer-laufenburg-138343",
+   "description": "Einleitung \n\nAls OT Applications Engineer bist du in unserem spannenden Projekt für die Konzeption, Spezifikation, Integration und Realisierung der OT-Applikationen der elektrischen Systeme verantwortlich. Dazu gehören insbesondere SCADA-, EMS-, Plant-Control- sowie weitere OT-Systeme zur Überwachung, Optimierung und Steuerung des Industrienetzes, der Batteriespeicher und der Energieversorgung des KI-Rechenzentrums. Du erarbeitest Lösungskonzepte, definierst funktionale und technische Anforderungen, koordinierst Lieferanten und Dienstleister und stellst die qualitätsgerechte Umsetzung sicher. Dabei verantwortest du die Gesamtarchitektur und Integration der OT-Systeme sowie deren Zusammenspiel mit den relevanten Umsystemen. Zudem verantwortest du die erfolgreiche Inbetriebnahme der Systeme sowie die Übergabe der erforderlichen Betriebsgrundlagen an den Betrieb. \n\nUnser Versprechen:\nEin Arbeitsplatz, der Technologie und Innovation vereint. Werde Teil der FlexBase und unterstütze uns in Laufenburg, dem zukünftigen Zuhause des weltweit grössten Redox-Flow-Batteriespeichers und eines hochmodernen KI-Rechenzentrums. Gemeinsam treiben wir Innovationen für eine saubere, verlässliche Energiezukunft voran! \n\nDeine Aufgaben \n \n\nVerantwortung für die OT-Applikationen der elektrischen Systeme, insbesondere SCADA-, EMS-, Plant-Control- sowie weiterer Betriebs-, Engineering- und Konfigurationssysteme \n\nAnsprechpartner gegenüber internen Stakeholdern, externen Planern, Lieferanten und Dienstleistern für sämtliche fachlichen, technischen und organisatorischen Belange der OT-Applikationen \n\nSpezifikation, technische Bewertung und Qualitätssicherung der OT-Applikationen in der Rolle als Bauherrenvertreter \n\nDefinition der funktionalen Anforderungen, Systemarchitekturen, Datenmodelle und Schnittstellen zwischen OT-Applikationen, elektrischen Anlagen sowie internen und externen Systemen \n\nVerantwortung für die Gesamtintegration der OT-Applikationen unter Berücksichtigung der Anforderungen aus Betrieb, Energieoptimierung, Netzbetrieb und Cybersicherheit \n\nMitwirkung beim Aufbau der Betriebs- und Instandhaltungsorganisation sowie Sicherstellung der geordneten Übergabe der OT-Applikationen an den Betrieb \n \n\nDein Profil \n \n\nStudium der Elektrotechnik (BSc/MSc) oder vergleichbare Qualifikation \n\nMehrjährige Erfahrung mit OT-Applikationen (SCADA, EMS, Plant Controller) im Umfeld von Energieversorgungsanlagen, Umspannwerken, Kraftwerken oder Batteriespeichern \n\nFundierte Kenntnisse in OT-Cybersicherheit, IT-/OT-Architekturen sowie relevanten Normen und Standards (ISO 27001, ISO 27019, IEC 62443) \n\nErfahrung in der Umsetzung technischer Sicherheitsmassnahmen wie Netzwerksegmentierung, Fernzugriffskonzepte, Zugriffskontrolle und Systemhärtung \n\nVertraut mit regulatorischen und normativen Anforderungen an kritische Infrastrukturen \n\nHohe Eigeninitiative sowie Freude am Aufbau neuer Organisationen, Prozesse und Systeme \n\nFliessende Deutsch- und gute Englischkenntnisse (mindestens B2) \n \n\nBenefits \n \n\nViel Verantwortung und Gestaltungsspielraum. \n\nSpannendes Umfeld im Technologie- und Energiesektor (Batteriespeicher & KI-Rechenzentrum). \n\nEnge Zusammenarbeit in einem kleinen, motivierten Team. \n\nFlexible Arbeitsbedingungen, moderne Tools und Unterstützung bei Weiterbildungen. \n\nAttraktive Zusatzleistungen. \n \nFind Jobs in Switzerland on Arbeitnow Automation Engineering",
+   "posted": "2026-12-06",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.8,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimierung)",
+    "assets +1.5 (batterie, ems)",
+    "energy domain +2 (batterie, energie, kraftwerk)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "batterie",
+    "ems",
+    "optimierung"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "ems",
+     "optimierung"
+    ],
+    "gaps": [
+     "scada"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "personio:1komma5grad:2645786",
+   "title": "(Senior) Product Engineer - Heartbeat (m/f/d)",
+   "company": "1KOMMA5°",
+   "location": "Hamburg",
+   "url": "https://1komma5grad.jobs.personio.de/job/2645786",
+   "description": "At  1KOMMA5° , we pursue a clear vision:  Living on wind and sunlight forever for free . To make this a reality, we are building the energy system of the future with Heartbeat AI. Want to be part of it? \n\n We bring together regional craftsmanship and scalable software: We don't think of solar, batteries, heat pumps, and e-mobility as isolated components, but control them as an intelligent, integrated overall system in our virtual power plant. Directly connected to the electricity market – in real time, fully automated. This way, energy is used when it is available from renewables and particularly cost-effective. By 2030, our goal is to transition 1.5 million households to renewable energies. Over 3,000 people are working towards this every day, at more than 80 locations worldwide, from Finland to Australia. \n\n Want to take responsibility and build solutions that truly matter? Apply now and help us shape the energy world of tomorrow. \n\n Learn  more  about our Product & Tech team! As part of one of our teams around Heartbeat AI, you will help building our virtual power plant leveraging our energy manager \"Heartbeat\", and continuously ship innovative energy market solutions to our customers.\nThis is a builder role at the intersection of engineering and product: you co-own the product, define what gets built together with your cross-functional team, ship it fast, and use AI as a force multiplier along the way. Cloud Architects and SREs will enable you to easily deliver and run software in a consistent, secure, and reliable way.\n \n Our Stack: \n \nTypeScript, NestJS, Next.js, Flutter \nAI-assisted development with Cursor and agentic coding workflows \nSQLMesh, BigQuery, Looker \nGCP, Vercel, GitHub Actions, Datadog \nLinear, Notion, Figma, Miro Key responsibilities include but are not limited to: \n \nOwn feature development end-to-end, from problem framing through production deployment to long-term maintenance \nDefine feature scope together with PMs and engage with the \"why\", not just the \"what\" \nDrive technical decisions and guide fellow engineers on architectural choices \nKeep feedback loops short: prototype, ship to real users, observe, adjust \nUse AI tools to amplify your impact and explore AI-powered product opportunities where they make sense \nPush back when something doesn't make sense and propose a better direction \nImprove developer experience by reducing tech debt, automating workflows, and documenting decisions and runbooks Solid backend engineering skills with a strong grasp of distributed systems; TypeScript experience is a plus but not required \nExperience with at least one frontend framework \nFamiliarity with cloud infrastructure, CI/CD pipelines, and observability tooling; you understand how your code runs in production \nProven ability to own features end-to-end, from rough problem statement to shipped, maintained product \nA product and customer mindset: you think about user problems, not just implementation elegance \nExperience working in cross-functional teams with product managers and designers \nYou actively seek input from your peers and create visibility where it's lacking \nComfortable with ambiguity and proactive about asking for what you need to get the job done \nExcited to leverage AI tools to enhance your impact, including agentic coding \nYou communicate ideas clearly and concisely in written and spoken English \n Ideally You Also Bring One of These \nYou check at least one of these boxes. It's how we match you to the right team:\n \nFlutter or mobile development experience \nData engineering fundamentals (BigQuery, data pipelines) \nHands-on experience with energy systems, IoT, or climate tech Bonus Points for  \n \nGerman language skills \nExperience building AI-powered product features (LLMs, agents) \nPrior experience in a startup or scale-up environment You are part of an international, dynamic, and highly motivated team of people who have proven to make things happen \nWith your work, you accelerate the \"energy transition\" and hence have a direct impact on our climate \nWork with and learn from other super-smart colleagues \nYou will enjoy direct contact with core decision-makers \nYou will enjoy the best chances of entering full-time in one of Europe’s most thriving scaleups \nYou work remotely (Germany-wide), with offices in Hamburg, Berlin or Munich \nCreate a healthy balance alongside your work and enjoy all the benefits of the EGYM Wellpass \nBenefits and discounts are yours with Futurebens \nWhether city bike or e-bike - be flexible with our job bike leasing and do something good for the environment at the same time Tech",
+   "posted": "2026-05-22",
+   "source": "1KOMMA5° careers",
+   "src_group": "Company",
+   "query": "1KOMMA5°",
+   "energy_company": true,
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +1.2 (data engineer)",
+    "software +1.5 (ci/cd, backend)",
+    "assets +1.5 (batterie, heat pump, virtual power plant)",
+    "energy domain +2 (batterie, e-mobility, energie)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "ci/cd",
+    "data engineer",
+    "heat pump",
+    "virtual power plant"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "ci/cd",
+     "data engineer",
+     "heat pump",
+     "virtual power plant"
+    ],
+    "gaps": [
+     "gcp"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "personio:1komma5grad:2544244",
+   "title": "Senior Backend VPP Software Engineer - TypeScript (m/f/d)",
+   "company": "1KOMMA5°",
+   "location": "Berlin",
+   "url": "https://1komma5grad.jobs.personio.de/job/2544244",
+   "description": "At  1KOMMA5° , we pursue a clear vision:  Living on wind and sunlight forever for free . To make this a reality, we are building the energy system of the future with Heartbeat AI. Want to be part of it?  \n\n We bring together regional craftsmanship and scalable software: We don't think of solar, batteries, heat pumps, and e-mobility as isolated components, but control them as an intelligent, integrated overall system in our virtual power plant. Directly connected to the electricity market – in real time, fully automated. This way, energy is used when it is available from renewables and particularly cost-effective. By 2030, our goal is to transition 1.5 million households to renewable energies. Over 3,000 people are working towards this every day, at more than 80 locations worldwide, from Finland to Australia. \n\n Want to take responsibility and build solutions that truly matter? Apply now and help us shape the energy world of tomorrow . Learn more about our Product & Tech team! As a member of the B2C domain, you will build a virtual power plant leveraging our energy manager \"Heartbeat\", and continuously ship innovative energy market solutions to our customers. \nYou will be responsible for developing scalable, robust backend services that enable seamless integration of our energy management solutions with various energy markets. \nKey responsibilities include: \n\nWork collaboratively with product managers, data engineers, and data scientists to understand problems, support discoveries, and create solutions our customers love \n\nBuild and optimize backend services for VPP operations and energy market integrations \n\nDesign and implement APIs and abstraction layers for seamless communication between different components of our energy market integration solutions \n\nOptimize backend services for scalability and support for a large number of connected users \n\nCreate, implement, evaluate, and deploy software solutions to solve complex problems in a simplified way \n\nFoster a culture of experiment-driven innovation within the team \n\nPromote teamwork and successful project execution \n\nContinuously improve developer satisfaction by avoiding/reducing tech debt, automating processes, and good documentation \n\nWork across your boundaries and interact in close collaboration with our stakeholders and other teams \nTechnologies you will work with include: \n\nTypeScript, NestJS \n\nGoogle Cloud Platform (Cloud Run, Cloud Functions, PubSub, CloudSQL, Firestore, BigQuery) \n\nDomain-driven design architecture \n\nDatadog \n\nTerraform \n\nGitHub Actions The successful candidate will have: \n\nProven experience in developing scalable backend solutions with TypeScript from several past projects \n\nCompetence in building virtual power plant infrastructure, including the integration into energy markets (day-ahead, intraday, balancing services, etc). \n\nHands-on experience working with interfaces in the context of energy services (e.g., smart meters, energy optimization, load balancing). \n\nBroad knowledge of various architectural patterns and experience implementing them with CI/CD using GitHub Actions and cloud infrastructure (ideally GCP) \n\nPassion for maintainable, documented, reusable, and testable code \n\nA finger on the pulse of software engineering trends and industry best practices \n\nAn agile and product-oriented mindset and you consider yourself a team player \n\nVery strong written and spoken English skills, German is a plus \nBonus points for: \n\nExperience with IaC (ideally Terraform) \n\nExperience Python in the context of Data Engineering or Machine Learning \n\nExperience with IoT applications for grid balancing and demand response \nWe are an ambitious and dynamic company with a talented team. We require our engineers to be imaginative, enthusiastic, and willing to tackle new challenges as we strive to provide everyone with renewable energy technologies. You are part of an international, dynamic, and highly motivated team of people who have proven to make things happen \nWith your work, you accelerate the \"energy transition\" and hence have a direct impact on our climate \nWork with and learn from other super-smart colleagues \nYou will enjoy direct contact with core decision-makers \nYou will enjoy the best chances of entering full-time in one of Europe’s most thriving scaleups \nYou work remotely (Germany-wide), with offices in Hamburg, Berlin or Munich \nCreate a healthy balance alongside your work and enjoy all the benefits of the EGYM Wellpass \nBenefits and discounts are yours with Futurebens \nWhether city bike or e-bike - be flexible with our job bike leasing and do something good for the environment at the same time Tech",
+   "posted": "2026-02-25",
+   "source": "1KOMMA5° careers",
+   "src_group": "Company",
+   "query": "1KOMMA5°",
+   "energy_company": true,
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "energy data +2.0 (day-ahead, intraday, data engineer, data scientist)",
+    "software +1.5 (python, ci/cd, backend)",
+    "assets +1.5 (batterie, heat pump, energy management, virtual power plant)",
+    "skill in title +0.5 (backend)",
+    "energy domain +2 (batterie, e-mobility, energie)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "ci/cd",
+    "data engineer",
+    "data scientist",
+    "day-ahead",
+    "energy management",
+    "heat pump",
+    "intraday",
+    "machine learning",
+    "optimization",
+    "python",
+    "virtual power plant",
+    "vpp"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "ci/cd",
+     "data engineer",
+     "data scientist",
+     "day-ahead",
+     "energy management",
+     "heat pump"
+    ],
+    "gaps": [
+     "gcp",
+     "terraform"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "personio:1komma5grad:2547705",
+   "title": "Senior Software Engineer - Energy Markets (m/f/d)",
+   "company": "1KOMMA5°",
+   "location": "Berlin",
+   "url": "https://1komma5grad.jobs.personio.de/job/2547705",
+   "description": "At 1KOMMA5° , we pursue a clear vision:  Living on wind and sunlight forever for free . To make this a reality, we are building the energy system of the future with Heartbeat AI. Want to be part of it?\n\nWe bring together regional craftsmanship and scalable software: We don't think of solar, batteries, heat pumps, and e-mobility as isolated components, but control them as an intelligent, integrated overall system in our virtual power plant. Directly connected to the electricity market – in real time, fully automated. This way, energy is used when it is available from renewables and particularly cost-effective. By 2030, our goal is to transition 1.5 million households to renewable energies. Over 3,000 people are working towards this every day, at more than 80 locations worldwide, from Finland to Australia.\n\n Want to take responsibility and build solutions that truly matter? Apply now and help us shape the energy world of tomorrow .\n\nBecome a part of our mission and learn  more about our Product & Tech team! We are looking for a  Senior Software Engineer - Energy Markets to drive the technical direction of our Energy Markets workstream, with the potential to grow into a lead role.\n\nKey responsibilities include:\n \nBuild and optimize backend services for VPP operations and energy market integrations \nDesign systems at the intersection of backend and data processing pipelines \nDrive technical decisions and guide fellow engineers on architectural choices \nNavigate between data engineering, backend engineering, and energy market domains \nCollaborate with product managers, data engineers, and data scientists across team boundaries The successful candidate will have: \n \nProven experience developing scalable backend solutions with TypeScript \nData engineering fundamentals — designing systems bridging backend and data processing \nHands-on experience with energy service interfaces (smart meters, optimization, load balancing) \nStrong knowledge of architectural patterns, CI/CD (GitHub Actions), and cloud infrastructure (GCP preferred) \nAbility to guide architectural decisions, mentor engineers, and coordinate across domains \nPassion for maintainable, documented, and testable code Bonus points for:\n \nExperience building virtual power plant infrastructure and energy market integrations \nPython and BigQuery experience in Data Engineering or Machine Learning contexts \nIoT experience for grid balancing and demand response \nInfrastructure as Code experience (Terraform) \nFamiliarity with energy market APIs (EPEX Spot, Montel) You are part of an international, dynamic, and highly motivated team of people who have proven to make things happen \nWith your work, you accelerate the \"energy transition\" and hence have a direct impact on our climate \nWork with and learn from other super-smart colleagues \nYou will enjoy direct contact with core decision-makers \nYou will enjoy the best chances of entering full-time in one of Europe's most thriving scaleups \nYou work remotely (Germany-wide), with offices in Hamburg, Berlin or Munich \nCreate a healthy balance alongside your work and enjoy all the benefits of the EGYM Wellpass \nBenefits and discounts are yours with Futurebens \nWhether city bike or e-bike - be flexible with our job bike leasing and do something good for the environment at the same time Tech",
+   "posted": "2026-02-27",
+   "source": "1KOMMA5° careers",
+   "src_group": "Company",
+   "query": "1KOMMA5°",
+   "energy_company": true,
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "energy data +2.0 (data engineer, data scientist, machine learning)",
+    "software +1.5 (python, ci/cd, backend)",
+    "assets +1.5 (batterie, heat pump, virtual power plant, vpp)",
+    "energy domain +2 (batterie, e-mobility, energie)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "ci/cd",
+    "data engineer",
+    "data scientist",
+    "heat pump",
+    "machine learning",
+    "optimization",
+    "python",
+    "virtual power plant",
+    "vpp"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "ci/cd",
+     "data engineer",
+     "data scientist",
+     "heat pump",
+     "machine learning",
+     "optimization"
+    ],
+    "gaps": [
+     "gcp",
+     "terraform"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "smartrecruiters:statkraft1:744000162296454",
+   "title": "Senior Quantitative Risk Analyst (m/f/d) - Renewable Energy",
+   "company": "Statkraft",
+   "location": "Düsseldorf, de",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000162296454",
+   "sr": [
+    "statkraft1",
+    "744000162296454"
+   ],
+   "description": "Statkraft has been making clean energy possible for over a century. Unrivaled pioneering spirit and a strong commitment towards a more sustainable future. That’s what we offer. Today, we are Europe’s largest renewable energy producer and employ more than 7.000 colleagues in 20+ countries around the world. Our vision is clear - to renew the way the world is powered. But there is more work to be done and that is why we need you to help us!  \n Why join us \nWe promise, that here with us, you will build a better way. You will take ownership for projects, you will collaborate across boundaries, you will embrace new skills, guide and be surrounded by some of the smartest people in the industry. Together we lead the energy transition to ensure a more sustainable future for our customers, society and future generations. Together, let’s renew the way the world is powered by building a better way. As a Senior Quantitative Risk Analyst (m/f/d) , you will deliver high-quality risk modelling solutions to the Risk department and ensure that our risk measurement is aligned with Statkraft’s Market Operation's needs, as well as changes in the energy markets. You will:  \nLead the development of risk and valuation models for physical and financial energy assets, options trading, and non-standard long-term contracts such as PPAs or BESS contracts  \nCalibrate stochastic price simulation models and be at the forefront of combining fundamental analysis with quantitative risk modelling  \nProvide guidance and drive best practices in quantitative risk modelling and analytics to deliver robust risk tools  \nCollaborate closely with stakeholders in the Risk department and Front Office teams  \nActively support the conversion of model prototypes into usable daily risk tools through close collaboration with IT We look for a Senior Quantitative Risk Analyst (m/f/d)  with the skills required to strengthen our quantitative risk modelling capabilities for Market Operations. That includes:  \nMaster’s degree in a quantitative field such as mathematics, economics, physics, or engineering  \nSeveral years of relevant experience in quantitative modelling of commodity markets, with a focus on valuation, risk modelling, stochastic processes, and/or fundamental models  \nStrong programming skills in Python or a comparable language \nA highly structured and solution-oriented work approach  \nA proactive team player with strong integrity and the ability to communicate complex topics clearly across the organization  \nFluency in English, both written and spoken At Statkraft, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. This includes (non-exclusive):  \nUnlimited learning opportunities at various levels of the organisation \nThe chance to grow your career alongside a truly global network of experts, leaders, specialists and graduates from different countries and backgrounds. \nThe opportunity to work somewhere with pride, and to be able to honestly say “My work is contributing to saving the planet”. \nA work culture that puts emphasis on the individual, offering flexible working solutions, and work life balance principles. \nOur vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability.  \nStatkraft offers competitive terms of employment and benefits schemes, and we’re a trusted employer that puts the safety of our people first. We believe that a safe and healthy working environment is a matter of choice, not chance. \n Statkraft manages critical infrastructure and services in several countries. We conduct background checks on qualified applicants before hire. This may include a conflicts of interest statement from candidates.",
+   "posted": "2026-11-18",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +3.0 (simulation, modelling)",
+    "software +0.9 (python)",
+    "assets +0.9 (bess)",
+    "energy domain +2 (bess, energy, renewable)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "bess",
+    "modelling",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "bess",
+     "modelling",
+     "python",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "smartrecruiters:statkraft1:744000146937757",
+   "title": "(Senior) Short-Term Flex Optimisation Analyst – Automated Flexibility Trading (m/f/d)",
+   "company": "Statkraft",
+   "location": "Paris, fr",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000146937757",
+   "sr": [
+    "statkraft1",
+    "744000146937757"
+   ],
+   "description": "If you thrive in fast-moving, data-driven environments and enjoy solving complex commercial problems, this could be your next step. This role offers the opportunity to shape how flexible assets are valued and monetised across Southern Europe.  \nWe are looking for professionals with backgrounds in Mathematics, Physics, Computer Science, Engineering or Business to join Statkraft’s Automated Flexibility Trading team.  \nStatkraft’s Automated Flexibility Trading team operates at the intersection of asset flexibility, market volatility and algorithmic decision‑making. Our systems make millions of real‑time decisions every day across intraday, balancing and ancillary services markets, directly shaping PnL. As we scale this capability across Spain, Italy and France, we are looking for a (Senior) Commercial Analyst to take commercial ownership of flexibility optimisation in the region.  \n Why Statkraft?  \nStatkraft has been making clean energy possible for over a century. That’s what we offer. 125 years of unrivalled expertise in supplying the world with what it needs most. Because in the fight against climate change, we don’t see renewable energy as part of the solution. We believe it must be the solution. With us, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match.  \nBut there’s more work to be done. That’s why we need you to join us. \nEnergy markets are becoming more complex, more volatile and more data‑driven. Success increasingly depends on real‑time optimisation and the smart use of flexibility from both, Renewable Assets and Battery Energy Storage Systems (BESS) to maximise value creation.   \nStatkraft is strengthening its end‑to‑end market capabilities across Europe, combining long‑term origination with sophisticated short‑term optimisation and trading. Southern Europe – and France in particular – is playing an increasingly important role in this journey, expanding into short-term trading and BESS optimisation, supported by strong collaboration across Statkraft’s European market organisation.   \nYou will help build the flexibility backbone of Southern Europe, being of a high‑performing, international environment where technology, analytics and commercial judgement come together to unlock value from renewable and flexible portfolios.   \nFor professionals who want responsibility, growth and the chance to make a real commercial impact in the energy transition, Statkraft in Paris is a compelling next step. Working in Automated Flexibility Trading team: \nThe leam is part of the Cross-functional Optimization department within Energy Management department. Energy Management is responsible for energy management of all Statkraft’s own and 3rd party assets and consumers in Europe, delivering production planning and access to physical energy markets. We also deliver weather, hydrology, climate and market analysis across Statkraft. \nThe Automated Flexibility Trading Team is responsible for developing and implementing algorithmic trading and virtual power plant solutions that automatically trade and steer asset flexibility in real-time and run proprietary trading activities in order to commercially optimize Statkraft’s portfolio in the relevant energy markets. The exciting and innovative projects the team works on together with the trading desks are revolutionizing Statkraft's energy management operations and helping to keep Statkraft as a leading market participant in the complex energy markets of the future.  \nThe energy sector is currently facing a strong transition towards digitalization and automation driven by decentralisation of generation and increased market dynamics. To handle the resulting increased complexity efficiently, Statkraft makes use of algorithmic trading and virtual power plant solutions that automatically balance renewable generation, steer asset flexibility in real-time and run trading activities. These algorithms make millions of decisions per day to send orders to the power exchange and steer the physical assets.  \n Key responsibilities:  \nThe (Senior) Short-Term Flex Optimisation Analyst in the Automated Flexibility Trading Team is a critical and multi-faceted role for the Southern European business.   \nThe role combines elements of commercial ownership, analytical leadership, and strategic thinking. You will be expected not only to build and extend models, but to actively shape how flexibility is deployed and monetized– always with a clear view on risk, optionality and PnL impact.  \nDevelop and improve automated trading and optimisation algorithms for flexible assets  \nExtend, adapt and localise optimisation and trading frameworks for Southern European wholesale power and ancillary services markets  \nCommunicate complex analytical outputs to stakeholders across the organisation \nContinuously challenge model assumptions, data quality and market representations based on observed fundamentals and market behaviour  \nAct as a sparring partner to traders, originators and portfolio managers  \nContribute to the improvement of our algorithmic trading and monitoring systems We are looking for professionals with backgrounds in Mathematics, Physics, Computer Science, Engineering or Business with the essential skills to future-proof our business and renewable energy solutions. That includes knowledge in:  \nExcellent university degree, e.g. in mathematics, physics, computer science or business with strong quantitative focus  \nProven experience developing analytical, optimisation or trading models in a commercial environment  \nStrong Python / modelling capability \nMinimum 3 years' hands-on experience in French short-term markets, including ancillary markets \nAbility to translate optimisation logic into actionable bidding and trading strategies \nAbility to challenge dispatching assumptions and ensure decisions aligh with PnL impact \nAbility to solve analytical problems under time pressure and navigate uncertainty  \nProactive and independent way of working, high reliability, strong communication skills  \nFluent in English, any other European languages are an advantage What we offer: \nA career with Statkraft is a career filled with purpose – meaning that every employee is not just making a living, they are making a real difference to the planet, our communities and the future. Together, we work on the front lines of changing the game for renewable energy. From hydrogen development to algorithmic trading and everything in between. We have 125 years of unrivalled expertise in creating the technologies that put ecosystems, communities and our environment first. With us, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. This includes:  \nUnlimited learning opportunities at various levels of the organisation including Linkedin Learning and our internal competence development system  \nThe chance to grow your career alongside a truly global network of experts, leaders, specialists and graduates from different countries and backgrounds  \nThe opportunity to work somewhere with pride, and to be able to honestly say “My work is contributing to saving the planet”  \nA work culture that puts emphasis on the individual, offering flexible working solutions, parental leave and work life balance principles  \nA focus on fun outside of work, supported by various activity groups Statkraft offers competitive terms of employment and benefits schemes, and we’re a trusted employer that puts the safety of our people first. We believe that a safe and healthy working environment is a matter of choice, not chance.  \nStatkraft manages critical infrastructure and services in several countries. The applicant must be eligible for security clearance and authorisation",
+   "posted": "2026-09-02",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +3.0 (dispatch, optimization, optimisation)",
+    "simulation +1.8 (modelling)",
+    "energy data +1.2 (intraday)",
+    "software +0.9 (python)",
+    "assets +1.5 (battery, bess, storage, energy management)",
+    "skill in title +0.5 (optimisation)",
+    "energy domain +2 (battery, bess, energy)"
+   ],
+   "flags": [
+    "senior title",
+    "outside Germany"
+   ],
+   "matched": [
+    "battery",
+    "bess",
+    "dispatch",
+    "energy management",
+    "flexibility",
+    "intraday",
+    "modelling",
+    "optimisation",
+    "optimization",
+    "python",
+    "storage",
+    "virtual power plant"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "battery",
+     "bess",
+     "dispatch",
+     "energy management",
+     "flexibility",
+     "intraday",
+     "modelling",
+     "optimisation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "smartrecruiters:statkraft1:744000163669845",
+   "title": "Senior Power Systems Engineer – Compliance",
+   "company": "Statkraft",
+   "location": "Glasgow, gb",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000163669845",
+   "sr": [
+    "statkraft1",
+    "744000163669845"
+   ],
+   "description": "Statkraft is Europe's largest generator of renewable energy from hydro, wind and solar power. We have around 6,000 employees in 20 countries. We have been making clean energy possible for over 130 years, with unrivalled expertise in supplying the world with what it needs most. We envision a world that runs entirely on renewable energy. \nAs a Senior Grid Engineer – Power Systems & Compliance, you will support the technical delivery, grid integration and compliance of Statkraft’s renewable energy and grid services portfolio, including Battery Energy Storage Systems (BESS), synchronous condensers, solar PV, wind and hybrid/co-located projects. \nReporting to the Technical Manager – Grid Services UK, you will act as the day-to-day technical lead for assigned grid, power systems and compliance workstreams, working closely with project teams, consultants, OEMs, contractors and network operators. Lead and manage Grid Code and G99 compliance activities, translating connection and regulatory requirements into clear technical deliverables, compliance strategies and project programmes. \nManage projects through power system studies, modelling, technical submissions, commissioning, compliance testing and final compliance acceptance, including EON, ION and FON processes where applicable. \nDefine, coordinate and review power system study programmes, including load flow, fault level, reactive power, harmonics, power quality, stability, RMS, EMT and control interaction studies. \nReview and challenge consultant and OEM study methodologies, assumptions, models and results, assessing their impact on plant design, controls, commissioning and compliance. \nManage technical engagement with NESO, Transmission Owners and DNOs, coordinating technical submissions, responses, evidence and compliance close-out activities. \nDefine and review plant control and integration requirements, including PPC/MPPC, EMS, BESS and grid-forming controls, AVR systems, synchronous condenser controls and network operator interfaces. \nSupport the wider technical ownership and integration of BESS and synchronous condenser projects, while leading grid connection, power system performance and compliance activities for wind and solar projects. \nWork closely with Project Managers and multidisciplinary engineering teams to identify and manage technical, programme and commercial risks, review designs and contractor submissions, and support procurement and tender evaluations. \nProvide technical leadership throughout design, construction and commissioning, assessing the compliance impact of design or equipment changes and supporting the resolution of complex technical issues. \nProvide clear, practical and commercially aware engineering recommendations, supporting project handover into operations and providing technical guidance and mentoring to other engineers. We are looking for an experienced power systems professional who combines strong technical knowledge with a pragmatic approach to project delivery and is confident challenging consultants, OEMs and contractors. \nDegree in Electrical Engineering, Power Systems Engineering or a related discipline, or equivalent relevant industry experience. \nStrong experience within transmission-connected generation, energy storage, grid support technologies or major distribution-connected projects, with experience of Grid Code, G99 and network compliance. \nStrong understanding of the GB Grid Code, with experience managing projects through power system studies, commissioning, compliance testing and final compliance acceptance. \nDemonstrable experience specifying, managing and reviewing power system studies and models, with the technical capability to challenge methodologies, assumptions, results and recommendations. \nStrong knowledge of voltage and reactive power control, frequency response, fault ride-through, fault levels, system stability, harmonics and power quality. \nExperience managing technical interfaces between consultants, OEMs, EPC contractors and network operators, alongside a good understanding of HV substations, transformers, protection, metering and control systems. \nExperience with one or more relevant technologies, including BESS, synchronous condensers, wind, solar PV or converter-based generation; hybrid/co-located and grid-forming BESS experience would be advantageous. \nExperience with RMS and EMT models and tools such as PowerFactory, PSCAD, PSS®E or equivalent is desirable, although hands-on modelling expertise is not essential. \nKnowledge or experience of NESO and DNO compliance processes, EON/ION/FON, UK standards and 132 kV, 275 kV and/or 400 kV connections would be advantageous. \nStrong technical communication, stakeholder management and decision-making skills, with the confidence to work independently, challenge technical assumptions and escalate significant issues when required; Chartered Engineer status or progress towards CEng would be advantageous. A career with Statkraft is a career filled with purpose – meaning that every employee is not just making a living, they are making a real difference to the planet, our communities, and the future. With us, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. This includes: \nAn opportunity to work with renewable energy and contribute to a low emission society \nProfessional and personal development in an exciting global company \nA working environment characterized by competence, responsibility, innovation and a strong commercial culture \nA diverse workplace with regards to gender, age and cultural background \nCompetitive terms of employment and benefit schemes \nCareer and learning opportunities at various levels of the organisation \nThe chance to grow your career alongside a truly global network of experts, leaders, specialists and graduates from different countries and background \nHybrid working \nStatkraft manages critical infrastructure and services in several countries. The applicant must be eligible for security clearance and authorisation. \nStatkraft's vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability.",
+   "posted": "2026-11-25",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 6.2,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "assets +1.5 (battery, bess, storage, pv)",
+    "energy domain +2 (battery, bess, energy)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "battery",
+    "bess",
+    "ems",
+    "modelling",
+    "pv",
+    "storage"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "battery",
+     "bess",
+     "ems",
+     "modelling",
+     "pv",
+     "storage"
+    ],
+    "gaps": [
+     "powerfactory"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "ba:12265-485428_JB5314350-S",
+   "refnr": "12265-485428_JB5314350-S",
+   "title": "Spezialist Energietechnik (m/w/d)",
+   "company": "FERCHAU GmbH Niederlassung Nürnberg City",
+   "location": "Nürnberg, Mittelfranken, BAYERN",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-485428_JB5314350-S",
+   "description": "Technologien auf das nächste Level zu heben, sich Herausforderungen zu stellen und an den Innovationen von morgen zu arbeiten - dafür benötigen wir bei FERCHAU Expert:innen wie dich. FERCHAU ist ein Familienunternehmen mit dem Schwerpunkt IT und Engineering. Wir unterstützen Unternehmen bei der Realisierung von Projekten und der Stellenbesetzung mit technischen Spezialist:innen. Werde ein Teil unserer Dynamik als Spezialist Energietechnik (m/w/d) in den Bereichen Energiewende, Energiesysteme & Speichertechnologien.\n\n## Spezialist Energietechnik (m/w/d)\n\n**Diese Herausforderungen übernimmst du**\n* Entwicklung, Planung und Optimierung von Energiesystemen unter Berücksichtigung aktueller Anforderungen der Energiewende\n* Integration und Steuerung erneuerbarer Energien in bestehende konventionelle Strukturen\n* Analyse und Management verschiedener Energieträger sowie deren effiziente Verteilung\n* Konzeption und Umsetzung von Steuerungs- und Regelungssystemen für komplexe Energienetze\n* Einbindung von Speichertechnologien zum Beispiel Batteriespeicher, Wasserstoff oder thermische Speicher, in Energieinfrastrukturen\n* Entwicklung von Strategien zur Energiegewinnung, Speicherung und bedarfsgerechten Bereitstellung\n* Mitarbeit an Projekten zur Digitalisierung und Automatisierung von Energie- und Speichersystemen\n\n**Das sind deine Perspektiven für die Zukunft**\n* Unbefristeter Arbeitsvertrag\n* Betriebliche Altersvorsorge\n* Flexible Arbeitszeitgestaltung durch Gleitzeitregelungen\n* Mehr als der GVP: Wir bieten Sonderurlaub, Kindergartenzuschuss, Jubiläumszuwendungen u. v. m.\n* Prämienprogramm für Empfehlungen von neuen Kolleg:innen\n* Fachliche und persönliche Weiterentwicklungsmöglichkeiten\n* Bei uns kannst du eigene Ideen einbringen und aktiv mitgestalten\n* Networking und einfach Spaß haben bei Teamevents, Weihnachtsfeiern oder Sommerfesten\n\n**Unsere Erwartungen an dich**\n* Abgeschlossenes Studium in Energietechnik, Elektrotechnik, Automatisierungstechnik oder einer vergleichbaren Fachrichtung\n* Gute Kenntnisse in Energieverteilung, Netzmanagement und Regelungstechnik\n* Erfahrung im Umgang mit konventionellen und erneuerbaren Energiesystemen sowie Speichertechnologien\n* Ausgeprägtes analytisches Denkvermögen, Teamorientierung und Innovationsbereitschaft\n* Sehr gute Deutsch- und gute Englischkenntnisse in Wort und Schrift\n\nNote: Please be aware that German is the working language in our project and good German language skills (level B2+) are a prerequisite for the position.\n\nUnser Angebot ist wie für dich gemacht? Dann freuen wir uns auf deine Bewerbung - ausschließlich online unter der Kennziffer VA94-58744-N bei Frau Julia Grams. Wir matchen: dein Potenzial und unsere Möglichkeiten. Challenge accepted? Starten wir gemeinsam das nächste Level und entwickeln die Zukunft!\n\nBewerbungsformular: [Zum Bewerbungsformular](https://recruiting.ferchau.com/de/de/spezialist-energietechnik-485428)\nStellenausschreibung auf unserer Homepage: [Zur Anzeige auf der Karriereseite](https://touch.ferchau.com/de/de/job/485428/spezialist-energietechnik)",
+   "posted": "2026-12-04",
+   "source": "Arbeitsagentur",
+   "query": "Optimierung Energiesysteme",
+   "score": 6.0,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimierung)",
+    "assets +1.5 (batterie, speicher)",
+    "energy domain +2 (batterie, energie, energiesystem)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "asks for German above B1 ('sehr gute deutsch')"
+   ],
+   "matched": [
+    "batterie",
+    "optimierung",
+    "speicher"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Arbeitsagentur: Optimierung Energiesysteme"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "optimierung",
+     "speicher"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "personio:1komma5grad:2884173",
+   "title": "Data / BI Analyst - Operations (m/w/d)",
+   "company": "1KOMMA5°",
+   "location": "Hamburg",
+   "url": "https://1komma5grad.jobs.personio.de/job/2884173",
+   "description": "Bei  1KOMMA5°  verfolgen wir eine Vision:  Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei?  \n Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien.  \n\n Du willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen. Du entwickelst und pflegst skalierbare Datenmodelle in unserem Data Warehouse und sorgst mit Tools wie BigQuery und SQLMesh für eine zuverlässige Datenbasis \nDu übersetzt operative KPIs und Geschäftsanforderungen in intuitive Google-Looker-Dashboards und treibst den Ausbau des Data Self-Service im Operations-Bereich voran \nDu verantwortest End-to-End-BI-Projekte – von Ad-hoc-Analysen und neuen KPI-Konzepten bis hin zu strategischen Data- und Analytics-Initiativen \nDu stellst eine hohe Datenqualität sicher, etablierst Best Practices im Bereich Data Governance und setzt automatisierte Datenchecks sowie Versionskontrolle ein \nDu arbeitest eng mit unseren Operations-Teams zusammen, berätst Stakeholder datengetrieben und übernimmst von Anfang an Verantwortung für die erfolgreiche Umsetzung deiner Projekte Erfolgreich abgeschlossenes Bachelorstudium, z. B. in Informatik, Wirtschaftsinformatik, Betriebswirtschaftslehre oder einem vergleichbaren Studiengang \nSehr gute SQL-Kenntnisse und praktische Erfahrung in der Analyse großer Datenmengen \nErfahrung mit BI- und Visualisierungstools, idealerweise Looker; Tableau oder vergleichbare Tools  \nFundierte Kenntnisse in Data Modelling, Datenarchitekturen und ETL-Prozessen \nErfahrung in einem Operations-/Operations-Analytics-Umfeld und in schnell wachsenden Unternehmen (Start-up, Scale-up oder Tech-Umfeld)  \nFähigkeit, komplexe Daten in verständliche Erkenntnisse und Handlungsempfehlungen zu übersetzen \nStrukturierte, analytische und lösungsorientierte Arbeitsweise \nHohe Eigenverantwortung sowie die Fähigkeit, mit verschiedenen Stakeholdern zusammenzuarbeiten \nSehr gute Deutsch- und Englischkenntnisse in Wort und Schrift Du hast die Möglichkeit in unseren brandneuen Büros in der Hamburger Innenstadt oder Berlin zu arbeiten und hybrid \nNutze dein technisches Equipment  auch abseits der Arbeit in deiner Freizeit   \nDu bist Teil eines schnell wachsenden Unternehmens mit viel Entwicklungspotenzi al , wo du eigenständig etwas aufbauen kannst und deinen Impact spürst \nBewege dich in flachen Hierarchien , übernimm schon während deiner Einarbeitung Verantwortung und arbeite direkt mit Teilen des Managements zusammen \nMit deiner Arbeit unterstützt du den Megatrend “Energie- und Mobilitätswende” und leistest einen konkreten Beitrag zum nachhaltigen Umbau unserer Energie-Infrastruktur \nSei aktiv und nutze das Angebot von über 7.600 Sportpartnern mit dem EGYM-Wellpass \nOb Citybike oder E-Bike – mit unserem Jobrad-Leasing bleibst du flexibel und bist umweltfreundlich unterwegs \n \nProfitiere von Benefits & Rabatten durch Futurebens Global Operations",
+   "posted": "2026-11-11",
+   "source": "1KOMMA5° careers",
+   "src_group": "Company",
+   "query": "1KOMMA5°",
+   "energy_company": true,
+   "score": 6.0,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "energy data +2.0 (etl, sql)",
+    "assets +1.5 (speicher, wärmepumpe)",
+    "energy domain +2 (energie, energiesystem, erneuerbar)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "asks for German above B1 ('sehr gute deutsch')"
+   ],
+   "matched": [
+    "etl",
+    "modelling",
+    "speicher",
+    "sql",
+    "wärmepumpe"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "etl",
+     "modelling",
+     "speicher",
+     "sql",
+     "wärmepumpe"
+    ],
+    "gaps": [
+     "tableau"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "personio:1komma5grad:2869700",
+   "title": "Software Engineer - Edge & Cloud (m/w/d)",
+   "company": "1KOMMA5°",
+   "location": "Remote",
+   "url": "https://1komma5grad.jobs.personio.de/job/2869700",
+   "description": "Bei  1KOMMA5°  verfolgen wir eine Vision:  Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei?  \n\n Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist.  \n\n Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien.  \n\n Du willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen. Full-Stack-Entwicklung (Edge to Cloud):  Du entwickelst die Kernkomponenten für unser Energiemanagementsystem  Heartbeat AI Enterprise  – sowohl lokal auf unseren IoT-Gateways (Edge) als auch skalierbar in unserer cloudnativen Backend-Architektur \n\n Gateway-Programmierung (Go & Lua):  Du schreibst hochperformanten Code für unsere Edge-Controller. Mit  Golang  baust du robuste Systemdienste und Kommunikationsschichten; mit  Lua  erstellst du leichtgewichtige, dynamisch anpassbare Steuerungsskripte und Protokoll-Treiber für Wechselrichter, BESS und HVAC-Systeme. \n\n Cloud Services & Microservices:  Du konzipierst und programmierst in Go skalierbare Microservices im Cloud-Backend zur Verarbeitung von Zeitreihendaten, Telemetrie und für das Flottenmanagement von hunderten Kundenstandorten \n\n Schnittstellen & Protokolle:  Du implementierst Kommunikationsprotokolle für das IoT-Umfeld (MQTT, REST/gRPC) sowie für die lokale Anlagenkommunikation (Modbus TCP/RTU) \n\n VPP & Trading Integration:  Du ermöglichst den nahtlosen Datenfluss zwischen lokalen Anlagen (Zählerwerte, Flexibilitäten) und unserem Virtuellen Kraftwerk zur automatisierten Steuerung nach Spotmarktpreisen \n\n Agile Zusammenarbeit:  Du arbeitest in einem cross-funktionalen Team eng mit Systemarchitekten, SPS-Entwicklern und dem Produktmanagement zusammen, um neue Features für das gewerbliche Energiemanagement zügig auf die Plattform zu bringen Abgeschlossenes Studium der Informatik, Software Engineering oder eine vergleichbare Qualifikation bzw. fundierte Berufserfahrung in der professionellen Softwareentwicklung \n\n Sehr gute Programmierkenntnisse in  Golang (Go)  (idealerweise im Cloud- und Microservice-Kontext) sowie praktische Erfahrung in der Skriptsprache  Lua  (z. B. für embedded / Edge-Anwendungen) \n\n Fundiertes Verständnis von Cloud-Technologien (AWS, GCP oder Azure), Containerisierung (Docker, Kubernetes) und CI/CD-Pipelines \n\n Erfahrung in der Entwicklung von IoT-Lösungen oder Edge-Computing-Applikationen, bevorzugt auf Linux-basierten Systemen (z. B. Raspberry Pi, Industrie-PCs) \n\n Sicherer Umgang mit gängigen Netzwerk- und IoT-Protokollen (wie MQTT, REST) sowie idealerweise Berührungspunkte mit industrieller Kommunikation (Modbus) \n\n Eine strukturierte, lösungsorientierte Arbeitsweise und die Motivation, aktiv am Aufbau des größten dezentralen Virtuellen Kraftwerks Europas mitzuwirken \n\n Verhandlungssichere Deutsch- und Englischkenntnisse in Wort und Schrift Du hast die Möglichkeit in unseren  brandneuen Büros in der  Hamburger Innenstadt,  Berlin &   München zu arbeiten und/oder  remote \nNutze dein  technisches Equipment  auch abseits der Arbeit in deiner  Freizeit   \nDu bist Teil eines  schnell wachsenden Unternehmens mit viel  Entwicklungspotenzi al , wo du  eigenständig etwas aufbauen kannst und deinen Impact spürst \nBewege dich in  flachen Hierarchien , übernimm schon während deiner Einarbeitung  Verantwortung und arbeite direkt mit Teilen des Managements zusammen \nMit deiner Arbeit unterstützt du den Megatrend  “Energie- und Mobilitätswende” und leistest einen  konkreten Beitrag zum  nachhaltigen Umbau unserer Energie-Infrastruktur \nSei aktiv und nutze das Angebot von über 7.600 Sportpartnern mit dem  EGYM-Wellpass \nOb Citybike oder E-Bike – mit unserem  Jobrad-Leasing bleibst du flexibel und bist umweltfreundlich unterwegs \n \nProfitiere von Benefits & Rabatten durch Futurebens Tech",
+   "posted": "2026-10-30",
+   "source": "1KOMMA5° careers",
+   "src_group": "Company",
+   "query": "1KOMMA5°",
+   "energy_company": true,
+   "score": 6.0,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +1.2 (zeitreihe)",
+    "software +1.5 (docker, kubernetes, ci/cd, backend)",
+    "assets +1.5 (bess, speicher, wärmepumpe, energiemanagement)",
+    "energy domain +2 (bess, energie, energiesystem)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "asks for German above B1 ('verhandlungssicher')"
+   ],
+   "matched": [
+    "backend",
+    "bess",
+    "ci/cd",
+    "docker",
+    "energiemanagement",
+    "hvac",
+    "kubernetes",
+    "speicher",
+    "vpp",
+    "wärmepumpe",
+    "zeitreihe"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "bess",
+     "ci/cd",
+     "docker",
+     "energiemanagement",
+     "hvac",
+     "kubernetes",
+     "speicher"
+    ],
+    "gaps": [
+     "kubernetes",
+     "aws",
+     "gcp",
+     "go"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "personio:1komma5grad:2634012",
+   "title": "(Senior) Product Engineer (m/f/d)",
+   "company": "1KOMMA5°",
+   "location": "Hamburg",
+   "url": "https://1komma5grad.jobs.personio.de/job/2634012",
+   "description": "At 1KOMMA5° , we pursue a clear vision:  Living on wind and sunlight forever for free . To make this a reality, we are building the energy system of the future with Heartbeat AI. Want to be part of it?We bring together regional craftsmanship and scalable software: We don't think of solar, batteries, heat pumps, and e-mobility as isolated components, but control them as an intelligent, integrated overall system in our virtual power plant. Directly connected to the electricity market – in real time, fully automated. This way, energy is used when it is available from renewables and particularly cost-effective. By 2030, our goal is to transition 1.5 million households to renewable energies. Over 3,000 people are working towards this every day, at more than 80 locations worldwide, from Finland to Australia.\n\n Want to take responsibility and build solutions that truly matter? Apply now and help us shape the energy world of tomorrow. \n\nLearn more about our Product & Tech team! You will help shape the virtual assembly line team - our intelligence workflow engine building solutions in Growth and Operations to scale our products globally with maximum efficiency and quality. This is a builder role at the intersection of engineering and product: you co-define what gets built, ship it fast, and use AI as a force multiplier at every step.\n\nAs a (Senior) Product Engineer at  1KOMMA5° , you will take end-to-end ownership of features and workflows, making key decisions on architecture, integration layer, and solution design. You'll collaborate closely with product managers, designers, and engineers across teams to ship things that genuinely move the needle for our customers - and you won't be shy about challenging assumptions or proposing a better direction.\n\n Our Stack: \n \nTypeScript, React / Next.js (frontend) and Node.js / NestJS (backend) \nAI-assisted development with Cursor and Claude Code \nGCP / Vercel, GitHub Actions (CI/CD) \nLinear, Notion, Figma, Miro \n Key responsibilities include but are not limited to: \n \nOwn feature development end-to-end, from problem framing to production deployment and long-term maintenance \nBuild and integrate AI-powered product experiences using LLMs, agents, and tool-use patterns \nDefine feature scope together with PMs - engage with the \"why\", not just the \"what\" \nContribute to architectural decisions, API design, and AI integration patterns across the teams \nKeep feedback loops short: prototype, ship to real users, observe, adjust \nPush back when something doesn't make sense and propose better approaches Strong fullstack proficiency in TypeScript, React / Next.js, and Node.js / NestJS \nReal, demonstrable experience building with LLMs, APIs, or MCPs - production use preferred \nA product and customer mindset: you think about user problems, not just implementation elegance \nProven ability to own features end-to-end, from rough problem statement to shipped, maintained product \nExperience working closely with PMs and designers in a cross-functional team \nExcellent written and spoken English; German is a plus \nResidency in Germany Bonus points for:\n \nExperience with agentic systems, tool-use patterns, or RAG pipelines \nFamiliarity with the energy market, construction, sales, or climate tech context \nPrior experience in a startup or scale-up You are part of an international, dynamic, and highly motivated team of people who have proven to make things happen \nWith your work, you accelerate the \"energy transition\" and hence have a direct impact on our climate \nWork with and learn from other super-smart colleagues \nYou will enjoy direct contact with core decision-makers \nYou will enjoy the best chances of entering full-time in one of Europe’s most thriving scaleups \nYou work remotely (Germany-wide), with offices in Hamburg, Berlin or Munich \nCreate a healthy balance alongside your work and enjoy all the benefits of the EGYM Wellpass \nBenefits and discounts are yours with Futurebens \nWhether city bike or e-bike - be flexible with our job bike leasing and do something good for the environment at the same time Tech",
+   "posted": "2026-05-13",
+   "source": "1KOMMA5° careers",
+   "src_group": "Company",
+   "query": "1KOMMA5°",
+   "energy_company": true,
+   "score": 5.9,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +1.5 (ci/cd, backend)",
+    "assets +1.5 (batterie, heat pump, virtual power plant)",
+    "energy domain +2 (batterie, e-mobility, energie)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "ci/cd",
+    "heat pump",
+    "virtual power plant"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "ci/cd",
+     "heat pump",
+     "virtual power plant"
+    ],
+    "gaps": [
+     "gcp",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-iot-software-engineer-ostelsheim-279748",
+   "title": "Senior IoT Software Engineer (m/w/d)",
+   "company": "Mandl. Executives & Experts",
+   "location": "Ostelsheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/mandl-executives-experts/senior-iot-software-engineer-ostelsheim-279748",
+   "description": "Du möchtest Software entwickeln, die nicht nur in der Cloud läuft, sondern direkt zur Energiewende beiträgt? In dieser Rolle verbindest du IoT-Geräte mit modernen Cloud-Plattformen und entwickelst Lösungen für Smart Energy und Industrie 4.0. Dabei arbeitest du eigenverantwortlich an technischen Herausforderungen, von der Geräteanbindung bis zur Systemarchitektur. \nDeine Aufgaben \nEntwicklung von IoT- und Cloud-Lösungen für Smart Energy und Industrie 4.0 \nIntegration von PV-Wechselrichtern, Batteriespeichern, Wallboxen, Wärmepumpen und Smart Metern \nUmsetzung von Lösungen über den gesamten Entwicklungsprozess hinweg, von Konzeption und Architektur bis Testing und Release \nAnalyse und Lösung anspruchsvoller technischer Probleme \nPerspektivisch technische Beratung von Kunden und Mitgestaltung von Systemarchitekturen \nDas bringst du mit \nErfahrung in der IoT-Entwicklung und Geräteintegration, idealerweise im Bereich Home Energy Management \nSicherer Umgang mit Linux und Docker \nKenntnisse in Go (Golang) oder Interesse, dich intensiv damit zu beschäftigen \nErfahrung mit Protokollen wie Modbus TCP, OCPP und MQTT \nAnalytisches Denken, Eigeninitiative und Spaß an technischem Troubleshooting \nSehr gutes Deutsch und Englisch sowie Interesse an erneuerbaren Energien \nDas erwartet dich \nFlexible Arbeitszeiten, mobiles Arbeiten und 30 Urlaubstage \nFirmenwagen oder Mobilitätspauschale \nModerne Projekte rund um Cloud, IoT und Smart Energy \nIndividuelle Weiterbildungen, Zertifizierungen und Konferenzbesuche \nRegelmäßiger fachlicher Austausch innerhalb des Teams \nGemeinsame Events und eine offene, technologiebegeisterte Unternehmenskultur \nFind more English Speaking Jobs in Germany on Arbeitnow Software Development",
+   "posted": "2026-12-08",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.3,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +0.9 (docker)",
+    "assets +1.5 (batterie, wärmepumpe, pv, energy management)",
+    "energy domain +2 (batterie, energie, energy)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "batterie",
+    "docker",
+    "energy management",
+    "pv",
+    "wärmepumpe"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "docker",
+     "energy management",
+     "pv",
+     "wärmepumpe"
+    ],
+    "gaps": [
+     "go"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "personio:1komma5grad:2909784",
+   "title": "(Senior) Product Engineer - App Growth (m/f/d)",
+   "company": "1KOMMA5°",
+   "location": "Remote",
+   "url": "https://1komma5grad.jobs.personio.de/job/2909784",
+   "description": "At 1KOMMA5° , we pursue a clear vision:  Living on wind and sunlight forever for free . To make this a reality, we are building the energy system of the future with Heartbeat AI. Want to be part of it?\n\nWe bring together regional craftsmanship and scalable software: We don't think of solar, batteries, heat pumps, and e-mobility as isolated components, but control them as an intelligent, integrated overall system in our virtual power plant. Directly connected to the electricity market – in real time, fully automated. This way, energy is used when it is available from renewables and particularly cost-effective. By 2030, our goal is to transition 1.5 million households to renewable energies. Over 3,000 people are working towards this every day, at more than 80 locations worldwide, from Finland to Australia.\n\n Want to take responsibility and build solutions that truly matter? Apply now and help us shape the energy world of tomorrow. \n\nLearn more about our Product & Tech team! You will join the Growth pod as a (Senior) Product Engineer. The role is open to mid-level and senior candidates. The pod drives revenue expansion from existing Heartbeat users by owning the upsell and referral experience end-to-end, from in-app touch points to conversion.\n\nYou will:\n \nContribute to the Heartbeat mobile app, especially referral and upsell \nContribute to the TypeScript and Node.js backend services behind those flows \nOwn features from problem framing through production and maintenance \nImplement in-app experiments aimed at conversion \nWork on the data pipelines and analytics behind those flows \nUse AI-assisted or agentic coding as part of how you work You will work with a Designer and Senior Software Engineer.\n\nTechnologies you will work with:\n \nHeartbeat App: Dart (Flutter) \nBackend for frontend and domain services: TypeScript, Node.js \nData pipelines and analytics: SQLMesh, BigQuery, Looker \nCoding tools like Cursor, Claude Code, or our internal coding agent Mobile development experience. Flutter is ideal. \nBackend service experience, in any language. \nYou have owned features from problem framing through production and maintenance. \nYou use AI-assisted or agentic coding as part of how you work. \nSpoken and written English. \nResidency in Germany. Bonus points for:\n \nPrior experience with TypeScript and Node.js \nExperience with data pipelines and analytics. We use SQLMesh, BigQuery, and Looker. \nBeing based near one of our offices in Berlin, Hamburg, or Munich. \nGerman You are part of an international, dynamic, and highly motivated team of people who have proven to make things happen \nWith your work, you accelerate the \"energy transition\" and hence have a direct impact on our climate \nWork with and learn from other super-smart colleagues \nYou will enjoy direct contact with core decision-makers \nYou will enjoy the best chances of entering full-time in one of Europe’s most thriving scaleups \nWork in one of our offices in Berlin, Hamburg, or Munich whenever you want \nCreate a healthy balance alongside your work and enjoy all the benefits of the EGYM Wellpass \nBenefits and discounts are yours with Futurebens \nWhether city bike or e-bike - be flexible with our job bike leasing and do something good for the environment at the same time Tech",
+   "posted": "2026-11-27",
+   "source": "1KOMMA5° careers",
+   "src_group": "Company",
+   "query": "1KOMMA5°",
+   "energy_company": true,
+   "score": 5.3,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +0.9 (backend)",
+    "assets +1.5 (batterie, heat pump, virtual power plant)",
+    "energy domain +2 (batterie, e-mobility, energie)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "heat pump",
+    "virtual power plant"
+   ],
+   "found": "2026-12-08",
+   "queries": [
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "heat pump",
+     "virtual power plant"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  }
+ ],
+ "keywords": {
+  "Arbeitsagentur: Energieoptimierung": {
+   "days": 1,
+   "fetched": 50,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Energy Optimization": {
+   "days": 1,
+   "fetched": 50,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Optimierung Energiesysteme": {
+   "days": 1,
+   "fetched": 50,
+   "good": 3,
+   "apply": 2,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Energiesystemmodellierung": {
+   "days": 1,
+   "fetched": 2,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Energy System Modelling": {
+   "days": 1,
+   "fetched": 6,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Modelica": {
+   "days": 1,
+   "fetched": 5,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Simulation Energie": {
+   "days": 1,
+   "fetched": 44,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Digital Twin Energie": {
+   "days": 1,
+   "fetched": 2,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Energiemanagement Python": {
+   "days": 1,
+   "fetched": 6,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Energy Data Engineer": {
+   "days": 1,
+   "fetched": 47,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Data Scientist Energie": {
+   "days": 1,
+   "fetched": 6,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Batteriespeicher Software": {
+   "days": 1,
+   "fetched": 22,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Prognose Energie": {
+   "days": 1,
+   "fetched": 3,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Operations Research": {
+   "days": 1,
+   "fetched": 50,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Energy Software Engineer": {
+   "days": 1,
+   "fetched": 50,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Junior Energie Ingenieur": {
+   "days": 1,
+   "fetched": 22,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitsagentur: Absolvent Energietechnik": {
+   "days": 1,
+   "fetched": 9,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Arbeitnow: latest jobs": {
+   "days": 1,
+   "fetched": 900,
+   "good": 3,
+   "apply": 2,
+   "last": "2026-12-08"
+  },
+  "Adzuna: skipped": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: 1KOMMA5°": {
+   "days": 1,
+   "fetched": 352,
+   "good": 7,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: gridX": {
+   "days": 1,
+   "fetched": 1,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: TWAICE": {
+   "days": 1,
+   "fetched": 3,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: Entrix": {
+   "days": 1,
+   "fetched": 11,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: Node Energy": {
+   "days": 1,
+   "fetched": 4,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: enspired": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: reLi Energy": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: Enpal": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: Tibber": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: Octopus Energy": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Company: Statkraft": {
+   "days": 1,
+   "fetched": 83,
+   "good": 6,
+   "apply": 3,
+   "last": "2026-12-08"
+  },
+  "Company: Modelon": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  },
+  "Watchlist: Salesforce AI Builder": {
+   "days": 1,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-08"
+  }
+ },
+ "health": [
+  {
+   "source": "Arbeitsagentur",
+   "label": "Energieoptimierung",
+   "count": 50,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Energy Optimization",
+   "count": 50,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Optimierung Energiesysteme",
+   "count": 50,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Energiesystemmodellierung",
+   "count": 2,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Energy System Modelling",
+   "count": 6,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Modelica",
+   "count": 5,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Simulation Energie",
+   "count": 44,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Digital Twin Energie",
+   "count": 2,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Energiemanagement Python",
+   "count": 6,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Energy Data Engineer",
+   "count": 47,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Data Scientist Energie",
+   "count": 6,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Batteriespeicher Software",
+   "count": 22,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Prognose Energie",
+   "count": 3,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Operations Research",
+   "count": 50,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Energy Software Engineer",
+   "count": 50,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Junior Energie Ingenieur",
+   "count": 22,
+   "error": null
+  },
+  {
+   "source": "Arbeitsagentur",
+   "label": "Absolvent Energietechnik",
+   "count": 9,
+   "error": null
+  },
+  {
+   "source": "Arbeitnow",
+   "label": "latest jobs",
+   "count": 900,
+   "error": null
+  },
+  {
+   "source": "Adzuna",
+   "label": "skipped",
+   "count": 0,
+   "error": "no ADZUNA_APP_ID / ADZUNA_APP_KEY secret (optional)"
+  },
+  {
+   "source": "Company",
+   "label": "1KOMMA5°",
+   "count": 352,
+   "error": null
+  },
+  {
+   "source": "Company",
+   "label": "gridX",
+   "count": 1,
+   "error": null
+  },
+  {
+   "source": "Company",
+   "label": "TWAICE",
+   "count": 3,
+   "error": null
+  },
+  {
+   "source": "Company",
+   "label": "Entrix",
+   "count": 11,
+   "error": null
+  },
+  {
+   "source": "Company",
+   "label": "Node Energy",
+   "count": 4,
+   "error": null
+  },
+  {
+   "source": "Company",
+   "label": "enspired",
+   "count": 0,
+   "error": "HTTP 404"
+  },
+  {
+   "source": "Company",
+   "label": "reLi Energy",
+   "count": 0,
+   "error": "HTTP 404"
+  },
+  {
+   "source": "Company",
+   "label": "Enpal",
+   "count": 0,
+   "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/enpal/jobs?content=true"
+  },
+  {
+   "source": "Company",
+   "label": "Tibber",
+   "count": 0,
+   "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/tibber/jobs?content=true"
+  },
+  {
+   "source": "Company",
+   "label": "Octopus Energy",
+   "count": 0,
+   "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/octopusenergy/jobs?content=true"
+  },
+  {
+   "source": "Company",
+   "label": "Statkraft",
+   "count": 83,
+   "error": null
+  },
+  {
+   "source": "Company",
+   "label": "Modelon",
+   "count": 0,
+   "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/modelon/jobs?content=true"
+  },
+  {
+   "source": "Watchlist",
+   "label": "Salesforce AI Builder",
+   "count": 0,
+   "error": null
+  }
+ ],
  "profile": {
   "recommend_at": 6.5,
   "consider_at": 5.0,
