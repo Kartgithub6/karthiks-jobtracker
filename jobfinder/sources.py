@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import base64
 import html
+import json
 import os
 import re
 import xml.etree.ElementTree as ET
@@ -53,34 +54,37 @@ def fetch_arbeitsagentur(cfg: dict, health: Health) -> list[dict]:
         }
         try:
             data, items, tried = None, [], []
-            for path in ("/pc/v4/jobs", "/pc/v6/jobs", "/pc/v4/app/jobs"):
+            for path in ("/pc/v6/jobs", "/pc/v4/jobs"):
                 r = requests.get(BA_BASE + path, params=params, headers=BA_HEADERS, timeout=TIMEOUT)
                 tried.append(f"{path} {r.status_code}")
                 if not r.ok:
                     continue
                 data = r.json()
-                items = data.get("stellenangebote") or []
+                items = data.get("stellenangebote") or data.get("ergebnisliste") or []
                 if items or data.get("maxErgebnisse") in (0, "0"):
                     break
             if data is None:
                 raise RuntimeError("; ".join(tried))
-            if not items and q == cfg["queries"][0]:
-                print(f"[BA debug] {tried} keys={list(data)[:8]} body={str(data)[:300]}")
-            items = data.get("stellenangebote") or []
+            if items and q == cfg["queries"][0]:
+                print("[BA debug] first item:", json.dumps(items[0], ensure_ascii=False)[:1500])
             for it in items:
-                ref = it.get("refnr")
+                ref = it.get("refnr") or it.get("referenznummer") or it.get("stellenangebotsId") or it.get("id")
                 if not ref:
                     continue
-                ort = it.get("arbeitsort") or {}
+                ort = it.get("arbeitsort") or (it.get("arbeitsorte") or [{}])[0] or {}
+                ag = it.get("arbeitgeber") or it.get("arbeitgeberName") or ""
+                if isinstance(ag, dict):
+                    ag = ag.get("name") or ag.get("bezeichnung") or ""
+                beruf = it.get("beruf") or " ".join(it.get("weitereBerufe") or [])
                 jobs.append({
                     "id": f"ba:{ref}",
                     "refnr": ref,
-                    "title": it.get("titel") or it.get("beruf") or "",
-                    "company": it.get("arbeitgeber") or "",
+                    "title": it.get("titel") or it.get("stellenangebotsTitel") or it.get("beruf") or "",
+                    "company": ag,
                     "location": ", ".join(x for x in [ort.get("ort"), ort.get("region")] if x),
                     "url": it.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{ref}",
-                    "description": it.get("beruf") or "",
-                    "posted": it.get("aktuelleVeroeffentlichungsdatum") or it.get("eintrittsdatum") or "",
+                    "description": (it.get("stellenangebotsBeschreibung") or it.get("stellenbeschreibung") or "") + " " + beruf,
+                    "posted": it.get("aktuelleVeroeffentlichungsdatum") or it.get("veroeffentlichungsdatum") or it.get("eintrittsdatum") or "",
                     "source": "Arbeitsagentur",
                     "query": q,
                 })
