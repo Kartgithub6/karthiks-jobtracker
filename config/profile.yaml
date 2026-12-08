@@ -1,0 +1,171 @@
+# Karthik's job-fit profile. Edit freely: the daily run reads this file every morning.
+# Terms are matched case-insensitively. Terms of 4 letters or fewer match whole words only
+# (so "pv" won't match "pvc"); longer terms match anywhere, which catches German compounds
+# like "Energiemanagementsystem".
+
+# Thresholds for the email
+recommend_at: 6.5     # "Apply" in the email
+consider_at: 5.0      # "Worth a look"
+
+# A job must mention at least one of these, or come from a company in sources.yaml,
+# otherwise it is dropped. This is what stops "every Python job" from showing up.
+energy_terms:
+  - energy
+  - energie
+  - strom
+  - power plant
+  - power system
+  - battery
+  - batterie
+  - bess
+  - stromnetz
+  - netzbetreiber
+  - grid
+  - renewable
+  - erneuerbar
+  - solar
+  - photovolta
+  - wind
+  - hydrogen
+  - wasserstoff
+  - heat pump
+  - wärmepumpe
+  - utility
+  - stadtwerk
+  - kraftwerk
+  - district heating
+  - fernwärme
+  - wärmenetz
+  - chp
+  - kwk
+  - e-mobility
+  - charging
+  - ladeinfrastruktur
+  - decarbon
+  - dekarbon
+  - flexibility
+  - flexibilität
+
+# Skill groups: points are the maximum each group adds. One matching term earns 60% of the
+# points, two or more earn the full points. Skill points are capped at 6.
+skill_groups:
+  optimisation:
+    points: 3.0
+    core: true
+    terms: [milp, mixed-integer, mixed integer, linear programming, lineare optimierung,
+            pyomo, gurobi, highs, cplex, operations research, dispatch, unit commitment,
+            einsatzoptimierung, einsatzplanung, fahrplan, optimization, optimisation,
+            optimierung, mathematical programming, linopy, pypsa, model predictive, mpc]
+  simulation:
+    points: 3.0
+    core: true
+    terms: [modelica, dymola, simulationx, fmu, fmi, digital twin, digitaler zwilling,
+            hardware-in-the-loop, hil, phil, simulation, simulink, energyplus, trnsys,
+            thermal model, systemsimulation, modellierung, modelling, modeling]
+  energy_data:
+    points: 2.0
+    core: true
+    terms: [forecast, prognose, time series, time-series, zeitreihe, day-ahead, intraday,
+            energy data, energiedaten, data engineer, data scientist, etl, postgresql, sql,
+            machine learning, conformal, quantile]
+  software:
+    points: 1.5
+    core: true
+    terms: [python, fastapi, flask, pytest, git, docker, kubernetes, ci/cd, rest api,
+            backend, numpy, pandas]
+  assets:
+    points: 1.5
+    core: false
+    terms: [battery, batterie, bess, speicher, storage, heat pump, wärmepumpe, chp, kwk,
+            blockheizkraftwerk, photovoltaic, pv, sector coupling, sektorkopplung,
+            energy management, energiemanagement, ems, microgrid, district heating,
+            fernwärme, hvac, building energy, gebäudeenergie, flexibility, virtual power plant,
+            vpp]
+
+skill_cap: 6.0
+
+# Seniority words looked for in the title. Best match wins.
+seniority:
+  entry: [junior, graduate, absolvent, berufseinsteiger, entry, trainee, einstieg, associate,
+          young professional, career starter]
+  senior: [senior, sr.]
+  too_senior: [lead, principal, head of, staff, leiter, leitung, director, manager, teamlead,
+               team lead, architect]
+
+# Titles containing any of these are dropped entirely. These are the structural mismatches
+# from the CV system: student-only roles, sales, trading desks, field and trade work.
+exclude_title:
+  - werkstudent
+  - working student
+  - studentische
+  - masterarbeit
+  - bachelorarbeit
+  - abschlussarbeit
+  - thesis
+  - ausbildung
+  - duales studium
+  - promotion
+  - phd
+  - doktorand
+  - sales
+  - vertrieb
+  - account manager
+  - key account
+  - business development
+  - trader
+  - händler
+  - elektriker
+  - elektroniker
+  - monteur
+  - techniker
+  - installateur
+  - servicetechniker
+  - inbetriebnahme
+  - commissioning
+  - field service
+  - meister
+
+# Internships are kept but marked down, since you want full-time roles.
+internship_terms: [praktikum, praktikant, internship, intern]
+internship_penalty: 1.5
+
+# Caps: German above B1 written in the posting keeps a job out of "Apply" (you decide),
+# and lead or manager titles stay out of the email.
+german_cap: 6.0
+too_senior_cap: 4.5
+
+# A German level above B1 written in the posting costs the language point and gets flagged.
+german_required:
+  - fließend deutsch
+  - fliessend deutsch
+  - verhandlungssicher
+  - sehr gute deutschkenntnisse
+  - sehr gute deutsch
+  - fluent german
+  - fluent in german
+  - german (c1
+  - german c1
+  - deutsch (c1
+  - deutsch c1
+  - business fluent german
+  - deutsch auf muttersprach
+  - native german
+
+sponsorship_terms: [visa sponsorship, visa support, relocation support, blue card, work permit]
+
+# Short profile used by the optional AI scorer and the CV checklist on the web page.
+summary: >
+  Power Engineering M.Sc. (TU Munich, 2026). Writes MILP dispatch models in Pyomo with
+  HiGHS and Gurobi for CHP, heat pumps, boilers, batteries and storage (HEXOS project,
+  Rudolf Hörmann working student, reLi Energy internship on day-ahead price forecasting).
+  Modelica and Dymola digital twin with FMI export on NI VeriStand PHiL (thesis). Python,
+  FastAPI, pytest, PostgreSQL, GitHub Actions data pipelines. Four years at Tata Consultancy
+  Services on Oracle PeopleSoft, integrations and DevOps. German B1. Indian citizen, Munich.
+
+# Optional AI second opinion (needs a paid ANTHROPIC_API_KEY secret, a few cents a day).
+ai_scoring: false
+ai_model: claude-haiku-5-5
+ai_max_jobs: 15
+
+# Send the email even on days with no new matches, so you know the run worked.
+email_when_empty: true

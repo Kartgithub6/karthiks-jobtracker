@@ -1,0 +1,77 @@
+# Where the daily run looks. Every source is free and allows automated access.
+# LinkedIn and Xing are not here on purpose: their terms forbid scraping and they block it.
+
+# Bundesagentur für Arbeit Jobsuche, the federal job board. Free, no sign-up.
+# Each query runs separately, so the email can tell you which ones find good jobs.
+arbeitsagentur:
+  enabled: true
+  days: 3            # look back this many days (overlap is fine, seen jobs are skipped)
+  per_query: 50
+  fetch_details: 60  # how many promising jobs to open for the full description
+  queries:
+    - Energieoptimierung
+    - Energy Optimization
+    - Optimierung Energiesysteme
+    - Energiesystemmodellierung
+    - Energy System Modelling
+    - Modelica
+    - Simulation Energie
+    - Digital Twin Energie
+    - Energiemanagement Python
+    - Energy Data Engineer
+    - Data Scientist Energie
+    - Batteriespeicher Software
+    - Prognose Energie
+    - Operations Research
+    - Energy Software Engineer
+    - Junior Energie Ingenieur
+    - Absolvent Energietechnik
+
+# Arbeitnow, an English-friendly German job board with an open API. No key.
+arbeitnow:
+  enabled: true
+  pages: 3
+
+# Adzuna. Free, but needs a key: sign up at developer.adzuna.com, then add ADZUNA_APP_ID
+# and ADZUNA_APP_KEY as GitHub secrets. Skipped quietly until you do.
+adzuna:
+  enabled: true
+  country: de
+  days: 3
+  queries:
+    - energy optimisation
+    - energy modelling python
+    - modelica
+    - battery storage software
+    - energy data engineer
+
+# Company career pages through their public job-board feeds.
+# "verified" means I saw a live posting on that board on 8 Dec 2026. The rest are my best
+# guess at the board name; the email footer reports any that fail so you can fix or delete them.
+companies:
+  - {name: 1KOMMA5°, ats: personio, slug: 1komma5grad, verified: true}
+  - {name: gridX, ats: personio, slug: gridx, verified: true}
+  - {name: TWAICE, ats: personio, slug: twaice, verified: true}
+  - {name: Entrix, ats: personio, slug: entrix, verified: false}
+  - {name: Node Energy, ats: personio, slug: node-energy, verified: false}
+  - {name: enspired, ats: personio, slug: enspired, verified: false}
+  - {name: reLi Energy, ats: personio, slug: reli-energy, verified: false}
+  - {name: Enpal, ats: greenhouse, slug: enpal, verified: false}
+  - {name: Tibber, ats: greenhouse, slug: tibber, verified: false}
+  - {name: Octopus Energy, ats: greenhouse, slug: octopusenergy, verified: false}
+  - {name: Statkraft, ats: smartrecruiters, slug: statkraft1, verified: false}
+  - {name: Modelon, ats: greenhouse, slug: modelon, verified: false}
+
+# Watchlist: roles outside energy you want to hear about the day they open. These skip the
+# energy filter and the score, and appear in their own section of the email.
+# Salesforce runs Workday. The address below is my best guess at their public board; the
+# email footer tells you if it fails.
+watch:
+  - name: Salesforce AI Builder
+    ats: workday
+    host: salesforce.wd12.myworkdayjobs.com
+    tenant: salesforce
+    site: External_Career_Site
+    search: AI Builder
+    title_must_include: [builder, futureforce, graduate, associate, early career]
+    location_must_include: [germany, munich, münchen, deutschland, remote]

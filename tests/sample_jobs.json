@@ -1,0 +1,16 @@
+[
+ {"id":"s1","title":"Optimization and Forecast Engineer Energy Systems (f/m/d)","company":"Sample Energy GmbH","location":"Berlin","url":"https://example.com/1","posted":"2026-12-07","source":"Sample","query":"demo",
+  "description":"Build MILP dispatch models in Python with Pyomo and HiGHS for battery storage (BESS) and PV. Day-ahead price forecasting with machine learning. English team. Visa sponsorship available."},
+ {"id":"s2","title":"Junior Simulation Engineer Modelica (m/w/d)","company":"Sample Thermo GmbH","location":"Braunschweig","url":"https://example.com/2","posted":"2026-12-06","source":"Sample","query":"demo",
+  "description":"Modelica and Dymola models of heat pump systems, FMU export, building energy simulation. Python scripting. Sehr gute Deutschkenntnisse erforderlich."},
+ {"id":"s3","title":"Data & Analytics Engineer Energy Solutions (m/w/d)","company":"Sample Rental","location":"Hamburg","url":"https://example.com/3","posted":"2026-12-05","source":"Sample","query":"demo",
+  "description":"ETL pipelines in SQL and Python, Power BI dashboards for energy solutions, Azure, dbt."},
+ {"id":"s4","title":"Senior Backend Engineer","company":"Sample Software AG","location":"Munich","url":"https://example.com/4","posted":"2026-12-05","source":"Sample","query":"demo",
+  "description":"Java, Kubernetes, AWS. E-commerce platform."},
+ {"id":"s5","title":"Werkstudent Energiemanagement","company":"Sample Green","location":"Köln","url":"https://example.com/5","posted":"2026-12-04","source":"Sample","query":"demo",
+  "description":"Energiemanagement, Python."},
+ {"id":"s6","title":"Key Account Manager Renewable Energy","company":"Sample Solar","location":"Munich","url":"https://example.com/6","posted":"2026-12-04","source":"Sample","query":"demo",
+  "description":"Sales of PV systems."},
+ {"id":"s7","title":"Head of Energy Optimisation","company":"Sample Utility","location":"Essen","url":"https://example.com/7","posted":"2026-12-03","source":"Sample","query":"demo",
+  "description":"Lead the dispatch optimisation team, MILP, Gurobi, Python, energy trading interface."}
+]

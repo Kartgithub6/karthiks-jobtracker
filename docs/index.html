@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Career Force · energy jobs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F2,#121a1c);--panel:light-dark(#fff,#1b2629);--ink:light-dark(#1d2426,#e9eeee);--mute:light-dark(#5f6b6e,#9fb0b3);--line:light-dark(#e4dfd8,#2c3a3e);--teal:#0F4C5C;--teal2:light-dark(#0F4C5C,#6fb3c2);--amber:#F4A259;--tint:light-dark(#eef4f5,#20343a);--red:light-dark(#a23b2a,#e98b78)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+header{background:var(--teal);color:#fff;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding:12px max(3vw,16px)}
+.logo{font-weight:700;font-size:20px;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:6px;background:var(--amber);display:inline-block;position:relative}
+.logo i::after{content:"";position:absolute;inset:7px 6px;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg) translate(1px,-2px)}
+.sub{opacity:.85;font-size:13px}
+nav{display:flex;background:rgba(255,255,255,.12);border-radius:8px;padding:3px;margin-left:auto;flex-wrap:wrap}
+nav button{border:0;background:none;color:#fff;padding:8px 14px;border-radius:6px;min-height:38px;font-weight:600}
+nav button.on{background:var(--amber);color:#1d2426}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;padding:20px max(3vw,16px) 40px;max-width:1600px;margin:auto}
+@media(max-width:1100px){.wrap{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:17px;margin:0 0 10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+h2 small{font-weight:500;color:var(--mute);font-size:13px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+.stat b{font-size:22px;display:block;line-height:1.1}.stat span{font-size:12px;color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.filters input,.filters select{border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:7px 10px;min-height:38px}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px}
+.sc{border-radius:8px;text-align:center;font-weight:700;font-size:19px;color:#fff;background:var(--teal);padding:10px 0;height:fit-content}
+.sc.mid{background:var(--amber);color:#1d2426}.sc.low{background:var(--line);color:var(--ink)}
+.sc small{display:block;font-size:10.5px;font-weight:600;opacity:.85}
+.job a.t{font-weight:700;color:var(--teal2);text-decoration:none;font-size:15.5px}
+.job .co{font-size:13.5px;color:var(--mute)}
+.why{font-size:13px;color:var(--mute);margin-top:4px}
+.meta{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.tag{font-size:11.5px;padding:1px 8px;border-radius:20px;background:var(--tint);color:var(--teal2);white-space:nowrap}
+.tag.amb{background:color-mix(in srgb,var(--amber) 25%,transparent);color:light-dark(#8a4b10,#f4c48f)}
+.tag.red{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.acts{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--teal2);background:none;color:var(--teal2);border-radius:6px;padding:5px 12px;min-height:34px;font-weight:600;font-size:13px}
+.btn.solid{background:var(--teal);border-color:var(--teal);color:#fff}
+.cvbox{background:var(--tint);border-radius:8px;padding:10px 12px;margin-top:8px;font-size:13.5px}
+.cvbox ul{margin:4px 0 0;padding-left:18px}
+.board{display:grid;grid-template-columns:repeat(5,minmax(180px,1fr));gap:10px;overflow-x:auto;padding-bottom:6px}
+.col{background:light-dark(#efebe5,#172124);border-radius:10px;padding:8px;min-height:220px}
+.col.over{outline:2px dashed var(--amber)}
+.col h3{margin:2px 4px 8px;font-size:13px;display:flex;justify-content:space-between;color:var(--mute);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 10px;margin-bottom:8px;cursor:grab}
+.card b{display:block;font-size:14px;line-height:1.3}
+.card .co{font-size:13px;color:var(--mute)}
+.card .x{float:right;border:0;background:none;color:var(--mute);font-size:16px;line-height:1;padding:0 2px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+@media(max-width:900px){.trio{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.box input,.box select,.box textarea{width:100%;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:7px 9px;margin-bottom:6px}
+.up{list-style:none;margin:0;padding:0}
+.up li{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.up li:first-child{border-top:0}
+.up .d{font-weight:700;color:var(--teal2);font-size:13px}
+.folder{border:1px solid var(--line);border-radius:8px;margin-bottom:6px}
+.folder>button{width:100%;text-align:left;background:none;border:0;padding:9px 10px;display:flex;justify-content:space-between;font-weight:600;min-height:40px}
+.folder>button::before{content:"";width:14px;height:11px;border-radius:2px;background:var(--amber);margin-right:8px;margin-top:5px;flex:none}
+.folder>button span:first-of-type{flex:1}
+.folder ul{list-style:none;margin:0;padding:0 10px 8px 32px;font-size:13px}
+.folder li{display:flex;justify-content:space-between;gap:8px;padding:3px 0}
+.folder li a{color:var(--teal2)}
+table.kw{width:100%;border-collapse:collapse;font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.kw th,table.kw td{text-align:left;padding:8px 10px;border-top:1px solid var(--line)}
+table.kw th{background:var(--tint);font-size:13px}
+table.kw td.n{text-align:right;font-variant-numeric:tabular-nums}
+.agent{background:var(--panel);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;height:calc(100vh - 110px);min-height:520px;position:sticky;top:16px}
+@media(max-width:1100px){.agent{position:static;height:640px}}
+.agent .top{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.agent .top p{margin:2px 0 0;font-size:12.5px;color:var(--mute)}
+.agent label{font-size:12.5px;color:var(--mute);display:flex;gap:4px;align-items:center;white-space:nowrap}
+.log{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:92%;padding:9px 12px;border-radius:10px;font-size:14px;white-space:pre-wrap}
+.msg.me{align-self:flex-end;background:var(--teal);color:#fff;border-bottom-right-radius:3px}
+.msg.bot{align-self:flex-start;background:var(--tint);border-bottom-left-radius:3px}
+.msg a{color:var(--teal2)}
+.msg .bar{height:8px;background:var(--line);border-radius:4px;margin:6px 0;overflow:hidden}
+.msg .bar i{display:block;height:100%;background:var(--amber)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 8px}
+.chips button{border:1px solid var(--line);background:var(--bg);border-radius:20px;padding:5px 10px;font-size:12.5px}
+.chips button:hover{border-color:var(--amber)}
+form.ask{display:flex;gap:6px;padding:10px 14px;border-top:1px solid var(--line)}
+form.ask textarea{flex:1;border:1px solid var(--line);border-radius:8px;padding:9px;resize:none;height:44px;background:var(--bg);font-size:15px}
+.mic{width:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center}
+.mic.live{background:var(--amber);border-color:var(--amber)}
+.mic svg{width:18px;height:18px}
+.send{width:64px;border:0;border-radius:8px;background:var(--teal);color:#fff;font-weight:600}
+.note{font-size:12px;color:var(--mute);padding:0 14px 8px}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:20px;color:var(--mute)}
+[hidden]{display:none!important}
+footer{font-size:12px;color:var(--mute);text-align:center;padding:0 16px 24px}
+@media(prefers-reduced-motion:no-preference){.msg{animation:in .2s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style></head><body>
+<header>
+  <div class="logo"><i></i>Career Force</div>
+  <div class="sub" id="upd">Energy jobs, scored against your profile</div>
+  <nav aria-label="Sections"><button data-v="jobs" class="on">New jobs</button><button data-v="board">My applications</button><button data-v="kw">Keywords</button></nav>
+</header>
+<div class="wrap">
+<main>
+ <section id="v-jobs">
+  <div class="stats" id="stats"></div>
+  <div class="filters">
+   <input id="fq" type="search" placeholder="Filter by title, company or skill" aria-label="Filter">
+   <select id="fmin" aria-label="Minimum score"><option value="6.5">Apply only (6.5+)</option><option value="5" selected>5 and above</option><option value="0">Everything</option></select>
+   <select id="fage" aria-label="Found within"><option value="1">Found today</option><option value="7" selected>Last 7 days</option><option value="30">Last 30 days</option></select>
+   <label class="sub" style="color:var(--mute);display:flex;gap:6px;align-items:center"><input type="checkbox" id="fhide" checked> Hide jobs on my board</label>
+  </div>
+  <div id="jobs"></div>
+ </section>
+ <section id="v-board" hidden>
+  <h2>Application pipeline <small>Drag cards between stages. Saved in this browser.</small></h2>
+  <div class="board" id="board"></div>
+  <div class="trio">
+   <section class="box"><h2>Next 7 days</h2><ul class="up" id="up"></ul></section>
+   <section class="box"><h2>Documents <small>links to your files</small></h2><div id="docs"></div></section>
+   <section class="box"><h2>Add an application</h2>
+    <form id="addf"><input name="t" placeholder="Role" required><input name="co" placeholder="Company" required><input name="url" placeholder="Link (optional)">
+     <select name="s"><option>Saved</option><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option></select>
+     <input name="due" type="date" aria-label="Next date (interview or deadline)"><input name="dueWhat" placeholder="What is on that date (interview, deadline)">
+     <button class="btn solid">Add</button></form>
+    <div class="acts"><button class="btn" id="exp">Back up</button><label class="btn" style="display:inline-grid;place-items:center">Restore<input type="file" id="imp" accept=".json" hidden></label></div>
+   </section>
+  </div>
+ </section>
+ <section id="v-kw" hidden>
+  <h2>Which searches find good jobs <small>totals since the first run</small></h2>
+  <p class="sub" style="color:var(--mute);margin-top:0">A search earns its place when it brings in jobs scoring 5 or more. Remove searches that stay at zero for two weeks in <code>config/sources.yaml</code>, and try new ones.</p>
+  <div id="kw"></div>
+ </section>
+</main>
+<aside class="agent">
+ <div class="top"><div><h2 style="margin:0">Career Force agent</h2><p>Runs in this page. Tap the mic and speak.</p></div><label><input type="checkbox" id="speak"> Read replies aloud</label></div>
+ <div class="log" id="log" aria-live="polite"></div>
+ <div class="chips" id="chips"></div>
+ <form class="ask" id="f"><textarea id="q" placeholder="Ask, or paste a job description to score it"></textarea>
+  <button type="button" class="mic" id="mic" aria-label="Voice input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+  <button class="send">Send</button></form>
+ <div class="note" id="vnote"></div>
+</aside>
+</div>
+<footer>Jobs refresh every morning from the Bundesagentur für Arbeit, Arbeitnow, Adzuna and company career boards. Your board and documents stay in this browser; use Back up to move them.</footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DAY=864e5,today=new Date();today.setHours(0,0,0,0);
+const fd=d=>new Date(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+const STAGES=['Saved','Applied','Interview','Offer','Rejected'];
+const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem('cf.'+k))??d}catch{return d}},set:(k,v)=>localStorage.setItem('cf.'+k,JSON.stringify(v))};
+let DATA={jobs:[],keywords:{},health:[],profile:null};
+let B=store.get('board',[]);
+let DOCS=store.get('docs',{'CV':[],'Cover Letter':[],'Recommendation Letter':[],'Other Documents':[]});
+let openF={},cvOpen={};
+const saveB=()=>store.set('board',B),saveD=()=>store.set('docs',DOCS);
+const onBoard=j=>B.some(b=>b.jid===j.id);
+
+// ---------- views
+document.querySelector('nav').onclick=e=>{const b=e.target.closest('button');if(!b)return;show(b.dataset.v)};
+function show(v){document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));['jobs','board','kw'].forEach(x=>$('v-'+x).hidden=x!==v)}
+
+// ---------- jobs
+function age(j){return Math.round((today-new Date(j.found+'T00:00'))/DAY)}
+function filtered(){
+ const q=$('fq').value.toLowerCase(),min=+$('fmin').value,ag=+$('fage').value,hide=$('fhide').checked;
+ return DATA.jobs.filter(j=>j.score>=min&&(ag===1?age(j)<1:age(j)<=ag))
+  .filter(j=>!hide||!onBoard(j)).filter(j=>!q||(j.title+' '+j.company+' '+(j.matched||[]).join(' ')).toLowerCase().includes(q));
+}
+function renderJobs(){
+ const all=DATA.jobs,t=all.filter(j=>age(j)<1);
+ $('stats').innerHTML=[[t.length,'New today'],[t.filter(j=>j.verdict==='Apply').length,'To apply today'],[all.filter(j=>j.verdict==='Apply').length,'Apply, last 30 days'],[B.filter(b=>b.s==='Applied'||b.s==='Interview').length,'In progress']].map(x=>`<div class="stat"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+ const v=filtered().sort((a,b)=>b.score-a.score);
+ $('jobs').innerHTML=v.length?v.map(jobCard).join(''):`<div class="empty">${all.length?'No jobs match these filters. Try a lower score or a longer time window.':'No job data yet. The first daily run fills this page.'}</div>`;
+}
+function jobCard(j){
+ const cls=j.verdict==='Apply'?'':j.verdict==='Worth a look'?'mid':'low';
+ const cv=cvOpen[j.id]?`<div class="cvbox"><b>Mirror these words from the posting:</b> ${esc((j.cv?.mirror||[]).join(', ')||'none found')}${j.cv?.gaps?.length?`<br><b>Asked for, not on your CV:</b> ${esc(j.cv.gaps.join(', '))}. Mention only what you can defend, as adjacent or in progress.`:''}<ul>${(j.cv?.checklist||[]).map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>`:'';
+ return `<article class="job"><div class="sc ${cls}">${j.score.toFixed(1)}<small>${j.verdict==='Apply'?'APPLY':j.verdict==='Worth a look'?'LOOK':'SKIP'}</small></div><div>
+ <a class="t" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+ <div class="co">${esc(j.company)} · ${esc(j.location)} · ${esc(j.source)}${j.posted?' · posted '+esc(j.posted.slice(0,10)):''}</div>
+ <div class="why">${esc((j.reasons||[]).join('; '))}</div>
+ <div class="meta">${(j.flags||[]).map(f=>`<span class="tag ${/German|lead|internship|title only/.test(f)?'amb':''}">${esc(f)}</span>`).join('')}</div>
+ <div class="acts">${onBoard(j)?'<span class="tag">On your board</span>':`<button class="btn solid" data-save="${esc(j.id)}">Save to board</button>`}<button class="btn" data-cv="${esc(j.id)}">${cvOpen[j.id]?'Hide CV help':'CV help'}</button></div>${cv}</div></article>`;
+}
+$('jobs').onclick=e=>{const s=e.target.closest('[data-save]'),c=e.target.closest('[data-cv]');
+ if(s){saveJob(DATA.jobs.find(j=>j.id===s.dataset.save))}
+ if(c){cvOpen[c.dataset.cv]=!cvOpen[c.dataset.cv];renderJobs()}};
+['fq','fmin','fage','fhide'].forEach(id=>$(id).addEventListener('input',renderJobs));
+function saveJob(j,stage='Saved'){if(!j||onBoard(j))return false;B.push({id:Date.now()+Math.random(),jid:j.id,t:j.title,co:j.company,url:j.url,score:j.score,s:stage,d:new Date().toISOString()});saveB();renderAll();return true}
+
+// ---------- board
+function renderBoard(){
+ const cnt=s=>B.filter(b=>b.s===s).length;
+ $('board').innerHTML=STAGES.map(s=>`<div class="col" data-s="${s}"><h3>${s}<span>${cnt(s)}</span></h3>${B.filter(b=>b.s===s).map(b=>`<div class="card" draggable="true" data-id="${b.id}"><button class="x" data-del="${b.id}" aria-label="Remove">×</button><b>${b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(b.t)}</a>`:esc(b.t)}</b><div class="co">${esc(b.co)}</div><div class="meta">${b.score!=null?`<span class="tag">${b.score.toFixed(1)}/10</span>`:''}${b.due?`<span class="tag amb">${esc(b.dueWhat||'Due')} ${fd(b.due)}</span>`:''}</div></div>`).join('')}</div>`).join('');
+ const up=B.filter(b=>b.due&&new Date(b.due)>=today&&new Date(b.due)<=new Date(+today+7*DAY)).sort((a,b)=>new Date(a.due)-new Date(b.due));
+ $('up').innerHTML=up.length?up.map(b=>`<li><div class="d">${fd(b.due)}</div><div>${esc(b.dueWhat||'Due')}: ${esc(b.t)} · ${esc(b.co)}</div></li>`).join(''):'<li style="display:block;color:var(--mute)">Nothing in the next 7 days. Add a date when you save an application.</li>';
+ $('docs').innerHTML=Object.entries(DOCS).map(([f,l])=>`<div class="folder"><button data-f="${esc(f)}" aria-expanded="${!!openF[f]}"><span>${esc(f)}</span><span class="sub" style="color:var(--mute)">${l.length}</span></button>${openF[f]?`<ul>${l.map((x,i)=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a><button class="x" style="border:0;background:none;color:var(--mute)" data-rm="${esc(f)}|${i}" aria-label="Remove">×</button></li>`).join('')||'<li style="color:var(--mute)">Empty</li>'}<li><button class="btn" data-add="${esc(f)}">Add a link</button></li></ul>`:''}</div>`).join('');
+}
+let dragId=null;
+$('board').addEventListener('dragstart',e=>{const c=e.target.closest('.card');if(c){dragId=+c.dataset.id;e.dataTransfer.setData('text/plain',dragId)}});
+$('board').addEventListener('dragover',e=>{const col=e.target.closest('.col');if(!col)return;e.preventDefault();document.querySelectorAll('.col.over').forEach(x=>x!==col&&x.classList.remove('over'));col.classList.add('over')});
+$('board').addEventListener('drop',e=>{const col=e.target.closest('.col');if(!col)return;e.preventDefault();col.classList.remove('over');const b=B.find(x=>x.id===dragId);if(b&&b.s!==col.dataset.s){const from=b.s;b.s=col.dataset.s;saveB();renderAll();bot(`Moved ${b.t} at ${b.co} from ${from} to ${b.s}.`)}});
+$('board').addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){B=B.filter(b=>b.id!==+d.dataset.del);saveB();renderAll()}});
+$('docs').onclick=e=>{const f=e.target.closest('[data-f]');if(f){openF[f.dataset.f]=!openF[f.dataset.f];renderBoard();return}
+ const a=e.target.closest('[data-add]');if(a){const name=prompt('File name, for example CV_Energy_v5.pdf');if(!name)return;const url=prompt('Link to the file (Google Drive, OneDrive, GitHub)')||'#';DOCS[a.dataset.add].unshift({name,url});saveD();renderBoard();return}
+ const r=e.target.closest('[data-rm]');if(r){const [k,i]=r.dataset.rm.split('|');DOCS[k].splice(+i,1);saveD();renderBoard()}};
+$('addf').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);B.push({id:Date.now(),t:f.get('t'),co:f.get('co'),url:f.get('url'),s:f.get('s'),due:f.get('due')||null,dueWhat:f.get('dueWhat'),d:new Date().toISOString()});saveB();e.target.reset();renderAll()};
+$('exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({board:B,docs:DOCS},null,1)],{type:'application/json'}));a.download='career-force-backup.json';a.click()};
+$('imp').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());B=d.board||B;DOCS=d.docs||DOCS;saveB();saveD();renderAll();bot('Backup restored.')}catch{bot('That file is not a Career Force backup.')}};
+
+// ---------- keywords
+function renderKw(){
+ const rows=Object.entries(DATA.keywords||{}).sort((a,b)=>b[1].apply-a[1].apply||b[1].good-a[1].good||b[1].fetched-a[1].fetched);
+ const bad=new Set((DATA.health||[]).filter(h=>h.error).map(h=>h.source+': '+h.label));
+ $('kw').innerHTML=rows.length?`<table class="kw"><thead><tr><th>Search</th><th>Days</th><th>Fetched</th><th>Scored 5+</th><th>Apply</th></tr></thead><tbody>${rows.map(([q,d])=>`<tr><td>${esc(q)}${bad.has(q)?' <span class="tag red">failed today</span>':''}</td><td class="n">${d.days||1}</td><td class="n">${d.fetched}</td><td class="n">${d.good}</td><td class="n">${d.apply}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">Keyword results appear after the first daily run.</div>';
+}
+
+// ---------- scoring a pasted job description (same rules as the daily run)
+function rx(t){const e=t.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return t.length<=4?new RegExp('(?<![a-zäöüß0-9])'+e+'(?![a-zäöüß0-9])'):new RegExp(e)}
+const hits=(s,terms)=>(terms||[]).filter(t=>rx(t).test(s));
+function scoreText(title,body){
+ const P=DATA.profile;if(!P)return null;
+ const ti=title.toLowerCase(),tx=(title+'\n'+body).toLowerCase(),reasons=[],flags=[];
+ const ex=hits(ti,P.exclude_title);if(ex.length)return{score:0,excluded:'title: '+ex[0]};
+ const en=hits(tx,P.energy_terms);if(!en.length)return{score:0,excluded:'no energy link'};
+ let skill=0,core=false,matched=[];
+ for(const[n,g]of Object.entries(P.skill_groups)){const h=hits(tx,g.terms);if(!h.length)continue;const p=g.points*(h.length>=2?1:.6);skill+=p;matched.push(...h);core=core||!!g.core;reasons.push(`${n.replace('_',' ')} +${p.toFixed(1)} (${h.slice(0,4).join(', ')})`)}
+ skill=Math.min(skill,P.skill_cap||6);
+ const dom=new Set(en).size>=3?2:1;
+ const S=P.seniority;let sen=1;if(hits(ti,S.too_senior).length){sen=0;flags.push('lead or manager level')}else if(hits(ti,S.senior).length){sen=.4;flags.push('senior title')}else if(hits(ti,S.entry).length)sen=1.5;
+ const de=hits(tx,P.german_required);if(de.length)flags.push(`asks for German above B1 ('${de[0]}')`);
+ let tot=skill+dom+sen+(de.length?0:.5);
+ if(hits(ti,P.internship_terms).length){tot-=P.internship_penalty||1.5;flags.push('internship')}
+ if(de.length)tot=Math.min(tot,P.german_cap||6);if(sen===0)tot=Math.min(tot,P.too_senior_cap||4.5);if(!core){tot=Math.min(tot,4);flags.push('no core skill match')}
+ return{score:Math.round(Math.max(0,Math.min(10,tot))*10)/10,reasons,flags,matched:[...new Set(matched)]};
+}
+
+// ---------- agent
+const log=$('log');
+function say(html,who){const d=document.createElement('div');d.className='msg '+who;d.innerHTML=html;log.appendChild(d);log.scrollTop=log.scrollHeight}
+function bot(html){say(html,'bot');if($('speak').checked&&'speechSynthesis'in window){const u=new SpeechSynthesisUtterance(html.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,600));u.lang='en-GB';speechSynthesis.cancel();speechSynthesis.speak(u)}}
+const list=js=>js.map((j,i)=>`${i+1}. <a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>, ${esc(j.company)} (${j.score.toFixed(1)})`).join('\n');
+let lastList=[];
+function ask(q){
+ q=q.trim();if(!q)return;say(esc(q),'me');const t=q.toLowerCase();
+ setTimeout(()=>{
+  let m;
+  if(q.length>200){const r=scoreText(q.split('\n')[0].slice(0,120),q);if(!r)return bot('Scoring rules load with the first daily run.');
+   if(r.excluded)return bot(`Score 0: ${r.excluded==='no energy link'?'this posting has no link to energy, so the finder would drop it.':'the title marks it as '+esc(r.excluded.replace('title: ',''))+', which your profile excludes.'}`);
+   return bot(`<b>Fit ${r.score}/10</b><div class="bar"><i style="width:${r.score*10}%"></i></div>${esc(r.reasons.join('\n'))}${r.flags.length?'\n\nWatch: '+esc(r.flags.join(', ')):''}\n\n${r.score>=6.5?'Apply. Mirror these in your first bullets: '+esc(r.matched.slice(0,5).join(', ')):r.score>=5?'Worth a look. Check the requirements list before you spend time on a cover letter.':'Low fit for your profile.'}`)}
+  if((m=t.match(/(?:save|add)\s+(?:number\s+|job\s+)?(\d+)/))){const j=lastList[+m[1]-1];return bot(j?(saveJob(j)?`Saved ${esc(j.title)} at ${esc(j.company)} to your board.`:'That one is already on your board.'):'Ask for a list first, for example "top jobs today".')}
+  if((m=t.match(/cv (?:help|tips) (?:for )?(?:number )?(\d+)/))){const j=lastList[+m[1]-1];if(!j)return bot('Ask for a list first.');return bot(`<b>${esc(j.title)}</b>\nMirror: ${esc((j.cv?.mirror||[]).join(', '))}\n${j.cv?.gaps?.length?'Gaps: '+esc(j.cv.gaps.join(', '))+'\n':''}\n${esc((j.cv?.checklist||[]).join('\n'))}`)}
+  if((m=t.match(/move (.+?) to (saved|applied|interview|offer|rejected)/))){const b=B.find(x=>(x.co+' '+x.t).toLowerCase().includes(m[1].trim()));if(!b)return bot(`I could not find "${esc(m[1])}" on your board.`);b.s=m[2][0].toUpperCase()+m[2].slice(1);saveB();renderAll();return bot(`Moved ${esc(b.t)} at ${esc(b.co)} to ${b.s}.`)}
+  if((m=t.match(/(?:above|over|at least|more than)\s+(\d+(?:\.\d)?)/))){lastList=DATA.jobs.filter(j=>j.score>=+m[1]&&age(j)<=7).sort((a,b)=>b.score-a.score).slice(0,10);return bot(lastList.length?`Jobs at ${m[1]} or more this week:\n\n${list(lastList)}\n\nSay "save 1" to add one to your board.`:'None this week.')}
+  if(/top|best|today|new jobs|recommend|what should i apply/.test(t)){lastList=DATA.jobs.filter(j=>age(j)<=(/today/.test(t)?0:7)).sort((a,b)=>b.score-a.score).slice(0,7);return bot(lastList.length?`Best matches${/today/.test(t)?' today':' this week'}:\n\n${list(lastList)}\n\nSay "save 2" or "CV help for 1".`:'Nothing new yet. The next run is tomorrow morning.')}
+  if(/upcoming|this week|deadline|interview/.test(t)){const u=B.filter(b=>b.due&&new Date(b.due)>=today).sort((a,b)=>new Date(a.due)-new Date(b.due)).slice(0,6);return bot(u.length?u.map(b=>`• ${fd(b.due)}: ${esc(b.dueWhat||'due')}, ${esc(b.t)} at ${esc(b.co)}`).join('\n'):'No dates on your board yet. Add one with the form under My applications.')}
+  if(/keyword|search/.test(t)){const r=Object.entries(DATA.keywords||{}).sort((a,b)=>b[1].apply-a[1].apply||b[1].good-a[1].good).slice(0,5);return bot(r.length?'Searches finding the best jobs:\n\n'+r.map(([q,d])=>`• ${esc(q)}: ${d.good} scored 5+, ${d.apply} to apply`).join('\n'):'No keyword data yet.')}
+  if((m=t.match(/(?:jobs? )?at ([a-z0-9äöü&°. -]{2,})$/))){lastList=DATA.jobs.filter(j=>j.company.toLowerCase().includes(m[1].trim())).sort((a,b)=>b.score-a.score);return bot(lastList.length?list(lastList):`No jobs from ${esc(m[1])} in the last 30 days.`)}
+  bot('Try "top jobs today", "jobs above 7", "save 1", "CV help for 2", "move Siemens to interview", "what is coming up" or "which keywords work". Or paste a full job description and I will score it.');
+ },250);
+}
+$('chips').innerHTML=['Top jobs today','Jobs above 7','What is coming up','Which keywords work'].map(x=>`<button>${x}</button>`).join('');
+$('chips').onclick=e=>{const b=e.target.closest('button');b&&ask(b.textContent)};
+$('f').onsubmit=e=>{e.preventDefault();ask($('q').value);$('q').value=''};
+$('q').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('f').requestSubmit()}};
+$('speak').checked=store.get('speak',false);$('speak').onchange=e=>store.set('speak',e.target.checked);
+
+// voice input (Chrome, Edge, Safari)
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null,live=false;
+$('mic').onclick=()=>{
+ if(!SR){$('vnote').textContent='Voice input needs Chrome, Edge or Safari.';return}
+ if(live){rec&&rec.stop();return}
+ rec=new SR();rec.lang='en-GB';rec.interimResults=true;
+ rec.onresult=e=>{$('q').value=[...e.results].map(r=>r[0].transcript).join('');if(e.results[e.results.length-1].isFinal){const v=$('q').value;$('q').value='';ask(v)}};
+ rec.onerror=e=>{$('vnote').textContent=e.error==='not-allowed'?'Microphone blocked. Allow it in the address bar and try again.':'Voice error: '+e.error};
+ rec.onend=()=>{live=false;$('mic').classList.remove('live');$('vnote').textContent=''};
+ rec.start();live=true;$('mic').classList.add('live');$('vnote').textContent='Listening…';
+};
+
+function renderAll(){renderJobs();renderBoard();renderKw()}
+fetch('data/jobs.json',{cache:'no-store'}).then(r=>r.ok?r.json():DATA).catch(()=>DATA).then(d=>{
+ DATA=d;if(d.updated)$('upd').textContent='Updated '+new Date(d.updated).toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+ renderAll();
+ const n=DATA.jobs.filter(j=>age(j)<1&&j.verdict==='Apply').length;
+ bot(DATA.jobs.length?`Morning Karthik. ${n?`${n} new job${n>1?'s':''} scored 6.5 or more today.`:'Nothing new to apply for today.'} Ask me for the top jobs, or paste a job description to score it.`:'Hi Karthik. The first daily run has not happened yet. Paste a job description and I will score it once the profile loads.');
+});
+}
+</script></body></html>
