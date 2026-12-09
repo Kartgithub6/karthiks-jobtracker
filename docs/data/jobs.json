@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-08T21:54+00:00",
+ "updated": "2026-12-09T19:13+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:data-engineer-aberdeen-455893",
+   "title": "Data Engineer",
+   "company": "Peterson",
+   "location": "Aberdeen, Aberdeen, Verenigd Koninkrijk",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/peterson/data-engineer-aberdeen-455893",
+   "description": "Data Engineer \n \n Core29 | Supporting Peterson Energies \n Location: Aberdeen, Scotland (Office Based)\n Type: Full-Time\n Eligibility: UK Resident with unrestricted right to work in the UK \n \n About the Role \nCore29 is seeking a Data Engineer to support the development of enterprise data and analytics solutions for Peterson Energy Logistics. \nWorking within a growing data team, you will help design, build and maintain modern data platforms using Microsoft Fabric, Power BI and Azure technologies. You will work directly with business stakeholders to turn operational data into trusted insights that support decision-making across a global organisation. \nThis role offers an excellent opportunity to develop both technical and business-facing skills while working on large-scale data transformation initiatives. \n Key Responsibilities \n \n\n      Data Engineering \n\nDevelop and maintain data pipelines using Microsoft Fabric and Azure technologies. \n\nBuild and optimise ETL/ELT processes. \n\nSupport data lakehouse, warehouse and semantic model environments. \n\nMonitor, troubleshoot and improve data workflows. \n\nContribute to data quality, governance and platform standards. \n \n 2.      Business & Analytics Support \n\nWork with stakeholders to understand reporting and analytics requirements. \n\nSupport the development of Power BI datasets and reporting solutions. \n\nDeliver trusted data products that support operational and strategic decisions. \n\nParticipate in project delivery, workshops and solution design activities. \n   \n Skills & Experience \n\n      Essential \n\n5+ years' experience in Data Engineering, Business Intelligence, Analytics or a related field. \n\nMicrosoft Fabric \n\nStrong SQL skills. \n\nExperience developing ETL/ELT processes. \n\nUnderstanding of data modelling and relational databases. \n\nExperience working with Power BI. \n\nKnowledge of cloud-based data platforms. \n\nStrong analytical, problem-solving and communication skills. \n \n 2.      Desirable \n\nAzure Data Factory, Synapse Analytics or Databricks. \n\nPython for data processing and automation. \n\nData governance and data quality experience. \n\nExperience within logistics, supply chain, energy or industrial sectors. \n   \n Education & Certifications \n\n      Preferred \nBachelor's degree in: \n\nComputer Science \n\nData Science \n\nSoftware Engineering \n\nInformation Systems \n\nEngineering \n\nMathematics \n\nStatistics \n\nBusiness Analytics \n \n 2.      Desirable \n\nMaster's degree in a relevant discipline. \n·         Microsoft certifications, including PL-300 (Power BI Data Analyst); DP-900 (Azure Data Fundamentals); DP-203 (Azure Data Engineer Associate); DP-700 (Fabric Data Engineer) \n   \n What We're Looking For \nWe're seeking an ambitious and commercially minded individual with approximately 5-8 years' experience who: \n\nEnjoys solving real business problems. \n\nCommunicates effectively with technical and non-technical stakeholders. \n\nTakes ownership and delivers high-quality outcomes. \n\nIs keen to develop expertise across Microsoft Data & AI technologies. \n\nWants to progress towards senior engineering, consulting or solution architecture roles. \n   \n Why Join Core29? \nYou'll work with modern Microsoft technologies, experienced consultants and a globally recognised logistics organisation. This role offers exposure to Microsoft Fabric, Azure, Power BI and enterprise-scale data platforms, with clear opportunities for professional development and career progression. \n\n \n \n \nFind Jobs in United Kingdom on Arbeitnow ",
+   "posted": "2026-12-09",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.7,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "energy data +2.0 (data engineer, etl, sql)",
+    "software +0.9 (python)",
+    "skill in title +0.5 (data engineer)",
+    "energy domain +1 (energie, energy)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "data engineer",
+    "etl",
+    "modelling",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-09",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "data engineer",
+     "etl",
+     "modelling",
+     "python",
+     "sql"
+    ],
+    "gaps": [
+     "databricks"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "ba:10001-1004091167-S",
    "refnr": "10001-1004091167-S",
@@ -1092,228 +1145,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 2,
-   "fetched": 100,
+   "days": 3,
+   "fetched": 150,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 2,
-   "fetched": 100,
+   "days": 3,
+   "fetched": 149,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 2,
-   "fetched": 100,
+   "days": 3,
+   "fetched": 150,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 2,
-   "fetched": 4,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Energy System Modelling": {
-   "days": 2,
-   "fetched": 12,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Modelica": {
-   "days": 2,
-   "fetched": 10,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Simulation Energie": {
-   "days": 2,
-   "fetched": 88,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Digital Twin Energie": {
-   "days": 2,
-   "fetched": 4,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Energiemanagement Python": {
-   "days": 2,
-   "fetched": 12,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Energy Data Engineer": {
-   "days": 2,
-   "fetched": 94,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Data Scientist Energie": {
-   "days": 2,
-   "fetched": 12,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 2,
-   "fetched": 44,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-08"
-  },
-  "Arbeitsagentur: Prognose Energie": {
-   "days": 2,
+   "days": 3,
    "fetched": 6,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
-  "Arbeitsagentur: Operations Research": {
-   "days": 2,
-   "fetched": 100,
+  "Arbeitsagentur: Energy System Modelling": {
+   "days": 3,
+   "fetched": 19,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
-  "Arbeitsagentur: Energy Software Engineer": {
-   "days": 2,
-   "fetched": 100,
+  "Arbeitsagentur: Modelica": {
+   "days": 3,
+   "fetched": 14,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
-  "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 2,
-   "fetched": 44,
+  "Arbeitsagentur: Simulation Energie": {
+   "days": 3,
+   "fetched": 132,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
-  "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 2,
+  "Arbeitsagentur: Digital Twin Energie": {
+   "days": 3,
+   "fetched": 6,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Energiemanagement Python": {
+   "days": 3,
    "fetched": 18,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Energy Data Engineer": {
+   "days": 3,
+   "fetched": 143,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Data Scientist Energie": {
+   "days": 3,
+   "fetched": 18,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Batteriespeicher Software": {
+   "days": 3,
+   "fetched": 64,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Prognose Energie": {
+   "days": 3,
+   "fetched": 9,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Operations Research": {
+   "days": 3,
+   "fetched": 150,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Energy Software Engineer": {
+   "days": 3,
+   "fetched": 150,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Junior Energie Ingenieur": {
+   "days": 3,
+   "fetched": 64,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
+  },
+  "Arbeitsagentur: Absolvent Energietechnik": {
+   "days": 3,
+   "fetched": 27,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-09"
   },
   "Arbeitnow: latest jobs": {
-   "days": 2,
-   "fetched": 1800,
-   "good": 3,
-   "apply": 2,
-   "last": "2026-12-08"
+   "days": 3,
+   "fetched": 2700,
+   "good": 4,
+   "apply": 3,
+   "last": "2026-12-09"
   },
   "Adzuna: skipped": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: 1KOMMA5°": {
-   "days": 2,
-   "fetched": 704,
+   "days": 3,
+   "fetched": 1054,
    "good": 7,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: gridX": {
-   "days": 2,
-   "fetched": 2,
+   "days": 3,
+   "fetched": 3,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: TWAICE": {
-   "days": 2,
-   "fetched": 6,
+   "days": 3,
+   "fetched": 9,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: Entrix": {
-   "days": 2,
-   "fetched": 22,
+   "days": 3,
+   "fetched": 32,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: Node Energy": {
-   "days": 2,
-   "fetched": 8,
+   "days": 3,
+   "fetched": 12,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: enspired": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: reLi Energy": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: Enpal": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: Tibber": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: Octopus Energy": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: Statkraft": {
-   "days": 2,
-   "fetched": 166,
+   "days": 3,
+   "fetched": 249,
    "good": 6,
    "apply": 3,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Company: Modelon": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 2,
+   "days": 3,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   }
  },
  "health": [
@@ -1326,7 +1379,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 50,
+   "count": 49,
    "error": null
   },
   {
@@ -1344,13 +1397,13 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy System Modelling",
-   "count": 6,
+   "count": 7,
    "error": null
   },
   {
    "source": "Arbeitsagentur",
    "label": "Modelica",
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -1374,7 +1427,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Data Engineer",
-   "count": 47,
+   "count": 49,
    "error": null
   },
   {
@@ -1386,7 +1439,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Batteriespeicher Software",
-   "count": 22,
+   "count": 20,
    "error": null
   },
   {
@@ -1410,7 +1463,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 22,
+   "count": 20,
    "error": null
   },
   {
@@ -1434,7 +1487,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 352,
+   "count": 350,
    "error": null
   },
   {
@@ -1452,7 +1505,7 @@
   {
    "source": "Company",
    "label": "Entrix",
-   "count": 11,
+   "count": 10,
    "error": null
   },
   {
