@@ -36,7 +36,11 @@ arbeitnow:
 # and ADZUNA_APP_KEY as GitHub secrets. Skipped quietly until you do.
 adzuna:
   enabled: true
-  country: de
+  # One Adzuna key covers every country below (same free key from developer.adzuna.com).
+  # de/at are Central Europe (best score), the rest of Europe plus gb score a little lower,
+  # "in" is India. Add or remove codes freely; a country Adzuna doesn't support just fails
+  # quietly and shows up in the email footer.
+  countries: [de, at, nl, fr, pl, it, es, gb, in]
   days: 3
   queries:
     - energy optimisation

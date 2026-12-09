@@ -28,6 +28,23 @@ def hits(text: str, terms: list[str]) -> list[str]:
     return [t for t in terms if _pattern(t).search(text)]
 
 
+def region_check(job: dict, profile: dict) -> tuple[float, str]:
+    """Returns (penalty, flag). flag is 'excluded', 'central', 'other_europe_uk', 'india' or
+    'check' (location present but not recognised, kept rather than dropped)."""
+    loc = " " + (job.get("location") or "").lower() + " "
+    if not loc.strip():
+        return 0.0, "central"
+    if any(m in loc for m in profile.get("excluded_markers", [])):
+        return 0.0, "excluded"
+    if any(m in loc for m in profile.get("central_europe_markers", [])):
+        return 0.0, "central"
+    if any(m in loc for m in profile.get("india_markers", [])):
+        return profile.get("india_penalty", 0.4), "india"
+    if any(m in loc for m in profile.get("other_europe_uk_markers", [])):
+        return profile.get("other_europe_uk_penalty", 0.4), "other_europe_uk"
+    return profile.get("other_europe_uk_penalty", 0.4), "check"
+
+
 def score_job(job: dict, profile: dict) -> dict:
     title = (job.get("title") or "").lower()
     body = (job.get("description") or "").lower()
@@ -46,6 +63,10 @@ def score_job(job: dict, profile: dict) -> dict:
     energy = hits(text, profile["energy_terms"])
     if not (hits(title, profile["energy_terms"]) or len(set(energy)) >= 2 or job.get("energy_company")):
         return {"score": 0.0, "excluded": "no energy link", "reasons": [], "flags": [], "matched": []}
+
+    region_penalty, region_flag = region_check(job, profile)
+    if region_flag == "excluded":
+        return {"score": 0.0, "excluded": "outside wanted regions", "reasons": [], "flags": [], "matched": []}
 
     # Skill fit
     skill = 0.0
@@ -98,12 +119,16 @@ def score_job(job: dict, profile: dict) -> dict:
         total -= profile.get("internship_penalty", 1.5)
         flags.append("internship")
 
-    loc = " " + (job.get("location") or "").lower()
-    abroad = [m for m in profile.get("abroad_markers", []) if m in loc]
+    if region_penalty:
+        total -= region_penalty
+    if region_flag == "check":
+        flags.append("check location, not recognised")
+    elif region_flag == "other_europe_uk":
+        flags.append("UK/Europe, not Central Europe")
+    elif region_flag == "india":
+        flags.append("India")
+
     sponsor = hits(text, profile.get("sponsorship_terms", []))
-    if abroad and not sponsor:
-        total -= profile.get("abroad_penalty", 1.0)
-        flags.append("outside Germany")
 
     if de:
         total = min(total, profile.get("german_cap", 6.0))

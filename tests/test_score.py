@@ -58,8 +58,28 @@ def test_senior_cannot_reach_apply():
     assert score_job(job, PROFILE)["score"] <= 6.4
 
 
-def test_abroad_without_sponsorship_loses_a_point():
+def test_other_europe_uk_loses_a_small_amount_not_a_full_point():
     base = {"title": "Energy Optimisation Engineer", "description": "MILP Pyomo dispatch battery"}
     de = score_job({**base, "location": "Munich"}, PROFILE)["score"]
     uk = score_job({**base, "location": "London, UK"}, PROFILE)["score"]
-    assert round(de - uk, 1) == 1.0
+    assert round(de - uk, 1) == 0.4
+    assert "UK/Europe, not Central Europe" in score_job({**base, "location": "London, UK"}, PROFILE)["flags"]
+
+
+def test_india_is_a_wanted_region():
+    base = {"title": "Energy Optimisation Engineer", "description": "MILP Pyomo dispatch battery"}
+    r = score_job({**base, "location": "Bangalore, India"}, PROFILE)
+    assert r["excluded"] is None
+    assert "India" in r["flags"]
+
+
+def test_outside_wanted_regions_is_dropped():
+    base = {"title": "Energy Optimisation Engineer", "description": "MILP Pyomo dispatch battery"}
+    assert score_job({**base, "location": "New York, USA"}, PROFILE)["excluded"] == "outside wanted regions"
+
+
+def test_unrecognised_location_is_kept_and_flagged_not_dropped():
+    base = {"title": "Energy Optimisation Engineer", "description": "MILP Pyomo dispatch battery"}
+    r = score_job({**base, "location": "Valletta, Malta"}, PROFILE)
+    assert r["excluded"] is None
+    assert "check location, not recognised" in r["flags"]

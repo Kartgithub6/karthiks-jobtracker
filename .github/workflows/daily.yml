@@ -1,8 +1,13 @@
-name: Daily energy jobs
+name: Energy job finder
 
 on:
   schedule:
-    - cron: "30 5 * * *"   # 05:30 UTC = 06:30 in Munich in winter, 07:30 in summer
+    # Every 30 minutes, on the 5s and 35s rather than the hour mark, since GitHub's own
+    # scheduler gets busiest right at :00 and delays jobs more there. Most runs only email
+    # you when they find a genuinely new posting. The first run past 05:00 Berlin time each
+    # day also sends one guaranteed "here's what's new" message even if nothing matched, so
+    # you always get a daily digest regardless of how early or late that first run lands.
+    - cron: "5,35 * * * *"
   workflow_dispatch:        # "Run workflow" button for a manual run
 
 permissions:
@@ -39,5 +44,6 @@ jobs:
           git config user.name "job-finder-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data docs/data
-          git diff --cached --quiet || git commit -m "Daily jobs $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "Job finder run $(date -u +'%F %H:%M')"
+          git pull --rebase --autostash -q
           git push

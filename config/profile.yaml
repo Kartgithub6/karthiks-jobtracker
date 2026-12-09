@@ -108,14 +108,42 @@ require_title_any: [engineer, ingenieur, developer, entwickler, scientist, analy
                     simulation, optimi, programmer, quant, forecast,
                     prognose, modell, systems, analytics, python, energy, energie]
 
-# Jobs outside Germany lose this much, unless the posting mentions visa or relocation help.
-abroad_penalty: 1.0
-abroad_markers: [london, united kingdom, " uk", zurich, zürich, switzerland, schweiz,
-                 netherlands, amsterdam, rotterdam, delft, utrecht, zwolle, eindhoven, france,
-                 paris, bordeaux, lyon, spain, madrid, barcelona, austria, wien, vienna,
-                 poland, warsaw, sweden, stockholm, denmark, copenhagen, norway, oslo,
-                 ireland, dublin, belgium, brussels, italy, milan, portugal, lisbon,
-                 finland, helsinki, czech, prague, usa, united states, new york, canada, india]
+# Where you'll actually work. Wanted regions: all of Europe plus the UK, and India.
+# Germany and its neighbours are listed first and score best; the rest of Europe/UK and
+# India are still wanted but lose a small amount, since Germany is the preferred base.
+# Anything that matches none of these three lists and isn't blank is dropped outright,
+# as are the handful of countries listed under excluded_markers.
+central_europe_markers: [germany, deutschland, münchen, munich, berlin, hamburg, frankfurt,
+                 stuttgart, cologne, köln, düsseldorf, leipzig, dresden, nuremberg, nürnberg,
+                 hannover, bremen, essen, dortmund, bayern, baden_wuerttemberg, baden-württemberg,
+                 hessen, sachsen, niedersachsen, nordrhein, rheinland, saarland, brandenburg,
+                 thueringen, thüringen, mecklenburg, schleswig, austria, österreich, vienna, wien,
+                 graz, linz, salzburg, switzerland, schweiz, suisse, zurich, zürich, geneva, genève,
+                 basel, bern, poland, polska, warsaw, warszawa, krakow, kraków, wroclaw,
+                 czech, praha, prague, brno]
+other_europe_uk_markers: [united kingdom, " uk,", " uk", england, scotland, wales, london,
+                 manchester, edinburgh, bristol, birmingham uk, ireland, dublin, netherlands,
+                 nederland, amsterdam, rotterdam, the hague, utrecht, eindhoven, delft, zwolle,
+                 belgium, brussels, antwerp, france, paris, lyon, bordeaux, toulouse, marseille,
+                 spain, madrid, barcelona, valencia, italy, milan, milano, rome, roma, turin,
+                 portugal, lisbon, lisboa, porto, sweden, stockholm, gothenburg, denmark,
+                 copenhagen, norway, oslo, bergen, finland, helsinki, hungary, budapest,
+                 slovakia, bratislava, slovenia, ljubljana, croatia, zagreb, romania, bucharest,
+                 bulgaria, sofia, greece, athens, luxembourg, estonia, tallinn, latvia, riga,
+                 lithuania, vilnius, iceland, reykjavik]
+india_markers: [india, bangalore, bengaluru, mumbai, delhi, gurgaon, gurugram, noida, hyderabad,
+                 pune, chennai, kolkata, ahmedabad]
+other_europe_uk_penalty: 0.4
+india_penalty: 0.4
+# Known countries outside the wanted set. A job with one of these in the location is
+# dropped. A location that matches none of the lists above (unrecognised, not blank) is
+# kept but flagged "check location", rather than silently dropped, since a parsing gap
+# should not hide a possibly good match.
+excluded_markers: [usa, united states, " us,", new york, san francisco, california, texas,
+                 canada, toronto, vancouver, mexico, brazil, são paulo, sao paulo, china,
+                 beijing, shanghai, japan, tokyo, singapore, australia, sydney, melbourne,
+                 united arab emirates, dubai, abu dhabi, saudi arabia, south africa,
+                 south korea, seoul, indonesia, jakarta, vietnam, philippines, nigeria, kenya]
 
 # Titles containing any of these are dropped entirely. These are the structural mismatches
 # from the CV system: student-only roles, sales, trading desks, field and trade work.

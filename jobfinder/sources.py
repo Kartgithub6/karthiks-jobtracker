@@ -79,7 +79,7 @@ def fetch_arbeitsagentur(cfg: dict, health: Health) -> list[dict]:
                     "refnr": ref,
                     "title": it.get("titel") or it.get("stellenangebotsTitel") or it.get("beruf") or "",
                     "company": ag,
-                    "location": ", ".join(x for x in [ort.get("ort"), ort.get("region")] if x),
+                    "location": ", ".join(x for x in [ort.get("ort"), ort.get("region"), ort.get("land")] if x),
                     "url": it.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{ref}",
                     "description": (it.get("stellenangebotsBeschreibung") or it.get("stellenbeschreibung") or "") + " " + beruf,
                     "posted": it.get("aktuelleVeroeffentlichungsdatum") or it.get("datumErsteVeroeffentlichung") or it.get("eintrittsdatum") or "",
@@ -146,31 +146,33 @@ def fetch_adzuna(cfg: dict, health: Health) -> list[dict]:
         health.add("Adzuna", "skipped", 0, "no ADZUNA_APP_ID / ADZUNA_APP_KEY secret (optional)")
         return []
     jobs: list[dict] = []
-    country = cfg.get("country", "de")
-    for q in cfg.get("queries", []):
-        try:
-            r = requests.get(
-                f"https://api.adzuna.com/v1/api/jobs/{country}/search/1",
-                params={"app_id": app_id, "app_key": app_key, "what": q, "max_days_old": cfg.get("days", 3),
-                        "results_per_page": 50, "content-type": "application/json"},
-                headers=UA, timeout=TIMEOUT)
-            r.raise_for_status()
-            items = r.json().get("results") or []
-            for it in items:
-                jobs.append({
-                    "id": f"adzuna:{it.get('id')}",
-                    "title": strip_html(it.get("title")),
-                    "company": (it.get("company") or {}).get("display_name", ""),
-                    "location": (it.get("location") or {}).get("display_name", ""),
-                    "url": it.get("redirect_url") or "",
-                    "description": strip_html(it.get("description")),
-                    "posted": (it.get("created") or "")[:10],
-                    "source": "Adzuna",
-                    "query": q,
-                })
-            health.add("Adzuna", q, len(items))
-        except Exception as e:  # noqa: BLE001
-            health.add("Adzuna", q, 0, str(e)[:120])
+    countries = cfg.get("countries") or [cfg.get("country", "de")]
+    for country in countries:
+        for q in cfg.get("queries", []):
+            label = f"{q} ({country})"
+            try:
+                r = requests.get(
+                    f"https://api.adzuna.com/v1/api/jobs/{country}/search/1",
+                    params={"app_id": app_id, "app_key": app_key, "what": q, "max_days_old": cfg.get("days", 3),
+                            "results_per_page": 50, "content-type": "application/json"},
+                    headers=UA, timeout=TIMEOUT)
+                r.raise_for_status()
+                items = r.json().get("results") or []
+                for it in items:
+                    jobs.append({
+                        "id": f"adzuna:{country}:{it.get('id')}",
+                        "title": strip_html(it.get("title")),
+                        "company": (it.get("company") or {}).get("display_name", ""),
+                        "location": (it.get("location") or {}).get("display_name", ""),
+                        "url": it.get("redirect_url") or "",
+                        "description": strip_html(it.get("description")),
+                        "posted": (it.get("created") or "")[:10],
+                        "source": "Adzuna",
+                        "query": label,
+                    })
+                health.add("Adzuna", label, len(items))
+            except Exception as e:  # noqa: BLE001
+                health.add("Adzuna", label, 0, str(e)[:120])
     return jobs
 
 

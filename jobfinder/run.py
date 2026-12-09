@@ -19,11 +19,25 @@ from . import sources
 from .emailer import render_email, send_email
 from .score import score_job, verdict
 
+try:
+    from zoneinfo import ZoneInfo
+    BERLIN = ZoneInfo("Europe/Berlin")
+except Exception:  # noqa: BLE001
+    BERLIN = timezone.utc  # falls back to UTC if the runner has no tzdata
+
 ROOT = Path(__file__).resolve().parent.parent
 SEEN = ROOT / "data" / "seen.json"
 KW_STATS = ROOT / "data" / "keyword_stats.json"
+DIGEST_GUARD = ROOT / "data" / "last_digest_date.txt"
 OUT = ROOT / "docs" / "data" / "jobs.json"
 KEEP_DAYS = 30
+
+# The workflow runs every 30 minutes so new postings reach you quickly. Most of those runs
+# only email when they find a genuinely new match, so you are not sent an empty "nothing
+# new" message every half hour. But you asked for a guaranteed message once a day even on a
+# quiet day: the first run past 05:00 Berlin time that has not already sent one today does
+# that, whatever time it actually lands at if GitHub's scheduler is running late.
+DIGEST_HOUR_BERLIN = 5
 
 # Terms an energy posting might ask for. Anything here that is not in my_skills is shown
 # as a gap on the job card, so you can decide honestly whether to address it.
@@ -155,9 +169,23 @@ def run(dry_run: bool = False, sample: bool = False) -> int:
     _update_kw_stats(kw, now)
     _write_page_data(shown, kw, health.rows, now, merge=True, profile=profile)
 
-    if shown or watch_new or profile.get("email_when_empty", True):
+    is_digest, today_berlin = _due_for_daily_digest(now)
+    if shown or watch_new or is_digest:
         send_email(subject, body_html, body_text)
+        if is_digest:
+            DIGEST_GUARD.write_text(today_berlin)
     return 0
+
+
+def _due_for_daily_digest(now: datetime) -> tuple[bool, str]:
+    """True once per Berlin calendar day, on the first run from 05:00 Berlin onward, so one
+    email always goes out even with zero matches, whatever time GitHub's cron actually fires."""
+    now_berlin = now.astimezone(BERLIN)
+    today = now_berlin.date().isoformat()
+    if now_berlin.hour < DIGEST_HOUR_BERLIN:
+        return False, today
+    last = DIGEST_GUARD.read_text().strip() if DIGEST_GUARD.exists() else ""
+    return last != today, today
 
 
 def _update_kw_stats(kw: dict, now: datetime):
