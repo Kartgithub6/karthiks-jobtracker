@@ -1,6 +1,162 @@
 {
- "updated": "2026-12-11T03:07+00:00",
+ "updated": "2026-12-11T19:59+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:remote-senior-cloud-security-engineer-koln-137872",
+   "title": "Senior Cloud Security Engineer (m/f/d)",
+   "company": "epilot GmbH",
+   "location": "Remote job",
+   "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-cloud-security-engineer-koln-137872",
+   "description": "Are you ready to be a technology leader in the SaaS space? Join epilot!\n \nMore than 200 energy suppliers and grid operators in Germany and Austria run on epilot, the energy XRM. Many of them are critical infrastructure, and together they trust us with the data of millions of end customers. We're looking for a senior cloud security engineer to own detection and response across our AWS cloud, CI/CD and product, using AI agents to move faster than attackers. \n \n About the role \n At epilot, security is already AI-native. AI agents read our threat model, hunt for weaknesses, prove them and open fixes every day. You'll be our second dedicated security engineer and bring the missing piece: detection, response and platform hardening, built AI-first. You'll build detections, triage and response that run on AI agents, and you'll decide where a human needs to make the call. You'll be part of a small senior team covering Product, Cloud, Infra and AI. There's no SOC to hand alerts to: you and your agents own detection and response. \n \nCheck out our promise to you: promise.epilot.cloud \n \n What you will do \n\n Build AI-driven detection and response. Have agents triage, enrich and correlate alerts, investigate incidents, and draft containment steps, all with clear human approval points \n\n Build detection engineering on AWS. Turn GuardDuty, Security Hub, CloudTrail and WAF signals into low-noise alerts in Datadog Cloud SIEM \n\n Hunt real threats in our architecture: credential and token abuse, command & control, lateral movement, data exfiltration, abuse of our product's own features. Use LLMs to scale threat hunting and log analysis \n\n Automate response with playbooks for enrichment, containment and credential revocation. Lead incidents and post-incident reviews \n\n Secure our AI surface: our customer-facing AI agents and MCP servers, prompt injection, over-scoped tokens, and data leaving through AI \n\n Own edge protection: AWS WAF, Shield Advanced, rate limiting and bot protection \n\n Harden GitLab CI/CD and our supply chain: runner isolation, OIDC instead of long-lived keys, protected deploys \n\n Secure the cloud foundation as code: IAM and account boundaries, secrets rotation, identity (Cognito, Entra ID), and network exposure of our managed data platforms \n \nLearn more about our architecture and tech stack here: Introduction to epilot | epilot dev center \n\n \n What you bring \n\n 6+ years in security engineering , mostly in detection engineering, threat hunting or incident response in the cloud \n\n Hands-on with AI in your security work. You already use AI tools or agents day to day, for example for alert triage, investigations or hunting, and you're eager to build more with them. You have a healthy sense of where they fail: hallucinations, prompt injection, too much autonomy. Having built LLM- or agent-based security tooling yourself is a big plus \n\n Hands-on experience with AWS security services : GuardDuty, Security Hub, CloudTrail, IAM, WAF, Shield \n\n Experience writing and tuning detections in a SIEM (Datadog, Splunk, Elastic, Sentinel) and automating response \n\n Solid knowledge of MITRE ATT&CK, including C2, persistence and exfiltration in cloud and CI/CD environments \n\n You write code: Python, TypeScript or Go, plus Terraform or CDK \n\n You communicate clearly in English, especially during an incident. German is a plus\n\n Bonus points: OWASP Top 10 for LLM applications and MITRE ATLAS; MCP and agent tool permission models; multi-tenant SaaS or serverless (Lambda, API Gateway); ClickHouse or Elasticsearch; OAuth/OIDC at protocol level; familiarity with NIS2, ISO 27001 or BSI IT-Grundschutz; certifications like GCIH, GCDA, GCFA or AWS Security – Specialty \n Mindset \n\nOwnership. You care about production. \n\nProduct thinking, not ticket thinking. \n\nPragmatic problem solver. \n\nComfortable with ambiguity.\n \n Your first 90 days \n\n 30 days: Learn our architecture, threat model and security agents, review our detection coverage, and join on-call \n\n 60 days: Ship detections and agent-assisted triage for our highest-risk attack paths in AWS and GitLab \n\n 90 days: Own detection and response end to end, with agents doing first-line triage, and lead an incident simulation. Set out a roadmap for edge protection and CI/CD hardening \n \nWhy epilot? \n\n Impact: you protect the platform behind Germany's energy transition \n\n AI-native security: you get real leverage, a budget for agents and models, and time to experiment with new AI defense tooling \n\n Ownership: you secure it, you run it. Security here is engineering, not a gate \n\n Flexibility: remote within Germany or our office in central Cologne, with flexible hours \n\n Growth: a budget for training, conferences and certifications \n\n Team: flat hierarchies, open communication, and our yearly epilot summit \nOur promise to you: promise.epilot.cloud \n \nWe welcome applications from people of all backgrounds, regardless of gender, ethnicity, age, disability, or sexual orientation. We are looking forward to your application! \n \n \n \nFind more English Speaking Jobs in Germany on Arbeitnow Tech Remote",
+   "posted": "2026-12-11",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.7,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "software +1.5 (python, ci/cd)",
+    "assets +0.9 (flexibility)",
+    "energy domain +1 (energy, grid)"
+   ],
+   "flags": [
+    "senior title",
+    "check location, not recognised"
+   ],
+   "matched": [
+    "ci/cd",
+    "flexibility",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-11",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "ci/cd",
+     "flexibility",
+     "python",
+     "simulation"
+    ],
+    "gaps": [
+     "aws",
+     "terraform",
+     "go"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "smartrecruiters:statkraft1:744000166591789",
+   "title": "Full-Stack Developer (m/f/d)",
+   "company": "Statkraft",
+   "location": "Düsseldorf, de",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000166591789",
+   "sr": [
+    "statkraft1",
+    "744000166591789"
+   ],
+   "description": "Statkraft has been making clean energy possible for over a century. That's what we offer: 125 years of unrivalled expertise in supplying the world with what it needs most. Because in the fight against climate change, we don't see renewable energy as part of the solution, we believe it must be the solution.  \nWith us, you'll shape a career that is truly forward-facing, with many amazing opportunities and offerings to match. But there's more work to be done. That's why we need you to join us. The Global Software Development team is a specialist software development team in Statkraft that delivers leading software for all business areas in Statkraft, ranging from Energy management to robotic trading systems. Custom software development is essential for Statkraft to remain a market leader in renewable energy production and market access services.  \n What to expect \nAs a Full-Stack Developer in .NET, C#, and Angular, you will closely engage with the business by developing customized systems in energy management giving Statkraft a competitive edge in the power market. The following tasks are mainly part of your area of responsibility:  \nDevelop and maintain enterprise scale applications   \nWork closely with the business to understand the business process and needs; refine and design the technical concept.   \nDevelop high quality software in all its aspects. This includes design and code reviews, developing code, debugging and unit testing. Technical specifications, design documents, functional designs and requirements are required. Knowledge of estimation processes is required.   \nContribute to the further development of software development within Statkraft and our business in Europe What you bring along \n4+ years of software development experience and a passion for your craft. You care about building high quality software and growing your skills together with your peers.  \nExperience with working with financial & time series data and systems supporting business or industrial processes   \nExperience using AI assisted software development  \nSubstantial experience with .NET and C# and proficiency in front-end development using Angular  \nSolid understanding of web services and RESTful APIs and experience with PostgreSQL and Azure technology is beneficial \nSolid English language skills At Statkraft, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. This includes (non-exclusive):  \nThe chance to grow your career alongside a truly global network of experts, leaders, specialists and graduates from different countries and backgrounds \nThe opportunity to work somewhere with pride, and to be able to honestly say “My work is contributing to saving the planet” \nA work culture that puts emphasis on the individual, offering flexible working solutions, and work life balance principles \nA focus on fun outside of work, supported by various activity groups such as soccer, yoga, sailing, climbing, boxing, cabin rentals, and much more \nBeing part of a company proudly certified as a ‘Great Place to Work’ \nOur vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability. \nStatkraft offers competitive terms of employment and benefits schemes, and we’re a trusted employer that puts the safety of our people first. We believe that a safe and healthy working environment is a matter of choice, not chance. \nStatkraft manages critical infrastructure and services in several countries. We conduct background checks on qualified applicants before hire. The applicant must be eligible for security clearance and authorisation. \nApplication Deadline: 9th of January 2027",
+   "posted": "2026-12-11",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 5.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +2.0 (time series, postgresql)",
+    "assets +0.9 (energy management)",
+    "energy domain +1 (energy, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "energy management",
+    "postgresql",
+    "time series"
+   ],
+   "found": "2026-12-11",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "energy management",
+     "postgresql",
+     "time series"
+    ],
+    "gaps": [
+     "c#"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:remote-senior-sap-is-u-consultant-energiedatenmanagement-aufbau-eines-neuen-edm-teams-berlin-493973",
+   "title": "Senior SAP IS-U Consultant (m/w/d) Energiedatenmanagement – Aufbau eines neuen EDM Teams",
+   "company": "Natuvion GmbH",
+   "location": "Remote job",
+   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-consultant-energiedatenmanagement-aufbau-eines-neuen-edm-teams-berlin-493973",
+   "description": "Fühlst du dich in der Energiewirtschaft zu Hause und willst weiter an ihrer Digitalisierung arbeiten? Du hast in den letzten Jahren bereits viel Erfahrung als Berater gesammelt, hast aber jetzt  Lust auf neue Projekte und Kunden ? Dann passt du perfekt in unser Team!\n \nDie Umsetzung verschiedenster Themen in der Energiewirtschaft gehört seit der Gründung von Natuvion zu unseren  wesentlichen Kernkompetenzen . Unser Team verfügt über jahrelange Erfahrung in den Kernprozessen der Energiewirtschaft und kombiniert komplexes Prozesswissen mit tiefgreifendem technologischem Verständnis. Als  Special Expertise Partner von SAP  kennen wir uns bestens mit der neuesten Softwaregeneration SAP S/4HANA Utilities aus und entwickeln gemeinsam mit unseren Kunden Lösungen, die Energiedaten zuverlässig und effizient verarbeiten. \n\nDa der Bereich Energiedatenmanagement (EDM) weiter an Bedeutung gewinnt, bauen wir unser eigenes EDM Team komplett neu auf. Als (Senior) SAP IS-U Consultant (m/w/d) Energiedatenmanagement wirst du für unsere Kunden zur verlässlichen Ansprechperson in allen EDM‑Fragen – und spielst gleichzeitig eine zentrale Rolle beim strukturellen und fachlichen Aufbau des neuen Teams. Auf Wunsch auch mit Perspektive in eine spätere Teamlead-Rolle. \n Und das alles komplett remote – mit maximaler Flexibilität. \n \nDeine Aufgaben: \n\nBeratung für unsere deutschen und europäischen Kunden im Energiesektor bei allen Fragen rund um Energiedatenmanagement (EDM) in SAP IS‑U und SAP S/4HANA Utilities. \n\nDu analysierst, standardisierst und entwickelst EDM‑relevante Prozesse weiter – von Messwerten über Profile bis zur Bilanzierung. \n\nDu unterstützt unsere Kunden beim Umzug von SAP IS‑U auf SAP S/4HANA Utilities und begleitest sie durch alle Phasen der Transformation. \n\nMitarbeit an aktuellen Themen der Energiewirtschaft , inklusive regulatorischer Neuerungen (MaBiS/GaBi). \n\nDu erstellst Anforderungskonzepte, entwirfst Lösungen, leitest deren Umsetzung und organisierst Workshops und Schulungen. \n\nDu wirkst aktiv beim Aufbau des neuen EDM-Teams mit: Wissensaufbau, Strukturen definieren, Standards entwickeln. \n\nAls Mitglied unseres Teams bist du auch Teil der  SAP Utilities Enablement Community , in der du gemeinsam mit uns und anderen Partnern neue Lösungen für die Energiebranche entwickelst. \n\nDu übernimmst  Verantwortung für Fachthemen  und betreust deine Kollegen als  Mentor . \n \nDein Profil: \n\nDu hast dein Studium oder deine Ausbildung in einem kaufmännischen oder technischen Umfeld erfolgreich abgeschlossen. \n\nDurch deine Tätigkeit im Energiesektor bist du mit den  Prozessen von Energieversorgern  vertraut. \n\nIn den letzten 3-4 Jahren hast du bereits  Erfahrung und Fachwissen  in der  Konfiguration, Implementierung und Weiterentwicklung  von  SAP IS-U  Systemen gesammelt, mit  Fokus auf Energiedatenmanagement (EDM) . \n\nWünschenswert sind erste Erfahrungen mit SAP S/4HANA Utilities. \n\nZudem bringst du idealerweise Grundlagen im IT‑Projektmanagement sowie Kenntnisse in einer objektorientierten Programmiersprache wie ABAP oder Java mit. \n\nDu sprichst  Deutsch auf hohem oder muttersprachlichem Niveau  sowie fließend Englisch und kannst daher sicher mit unseren Kunden interagieren. \n \n Falls du denkst, dass du nicht alle Anforderungen erfüllst: Bei uns sind deiner Entwicklung „keine Grenzen gesetzt“! Geh mit uns gemeinsam deinen Weg – Wir unterstützen dich dabei! Zeige uns einfach wer du bist. \n \n Was dich bei uns erwartet: \nEin Umfeld, das jederzeit offen für Veränderungen und Optimierungen ist. Ein „das war schon immer so“ gibt es bei uns nicht. Du hast die Chance, dein Wissen einzubringen, Prozesse zu gestalten, vorhandene Themen zu standardisieren oder Abläufe zu optimieren. Sei Impulsgeber und bringe uns mit deiner Expertise noch weiter nach vorne! \n \nWir schaffen Rahmenbedingungen, in denen du dich wohlfühlst: \n\n Home-Office Verträge & absolute Flexibilität durch freie Gestaltung der Arbeitszeit  \n\n Unbefristete Festanstellung und 30 Tage Urlaub  \n\n FlexWork: Bis zu 3 Monate pro Jahr remote aus dem europäischen Ausland arbeiten  \n\n Monatliches Budget für individuell wählbare Benefits aus über 50 möglichen Angeboten über emplu, verschiedene Angebote über Corporate Benefits, sowie Fahrrad- und Autoleasing per Gehaltsumwandlung \n\n Mental Health Benefit 'Nilo' – 10 kostenlose Sessions mit Psycholog:innen jährlich sowie Zugang zu Meditationen und Kursen  \n\n Wir unterstützen dich gezielt bei deiner fachlichen und persönlichen Entwicklung bei Natuvion  \n\n Mentorenprogramm für eine strukturierte und persönliche Einarbeitung  \n\n Werde Teil des #teamgreen - Bei Natuvion arbeitest du an innovativen Projekten als Teil eines Teams, das füreinander einsteht. Wir setzen auf Zusammenarbeit, Offenheit und Vertrauen  \n\n Modernes Equipment und zentrale Büros in Walldorf, Berlin, München und Leipzig   \n\n Uns ist deine langfristige Perspektive wichtig, deshalb bezuschussen wir deine betriebliche Altersvorsorge sowie vermögenswirksame Leistungen   \n \n Join #teamgreen - Natuvion ist ein digitales Umzugsunternehmen. \nUnser Team bewegt keine Tische, Aktenschränke oder Stühle. Natuvion transportiert geschäftskritische Daten und Prozesse von einer Technologieplattform auf eine andere. Typische Natuvion „Umzugsdienstleistungen“ umfassen Datenmigration, Datentransformation, Datenintegration, Datenschutz, Datensicherheit und Datenqualität. \nUnsere >400 BeraterInnen und EntwicklerInnen in Deutschland, Österreich, Slowakei, USA und Australien verfügen über weitreichendes Knowhow bei (SAP®-)Projekten und ein profundes Prozessverständnis über Branchengrenzen hinweg. Mit viel Erfahrung, Engagement und Einsatz begleiten sie unsere Kunden mit Beratung, Dienstleistung und eigener Softwaretechnologie. So ermöglichen wir Unternehmen, ihre Daten und Prozesse immer auf den modernsten und innovativsten Plattformen zu nutzen.\n \nDu bist interessiert? Wir freuen uns auf deine Bewerbung und darauf, dich kennenzulernen! \n \nFind more English Speaking Jobs in Germany on Arbeitnow Utilities Remote",
+   "posted": "2026-12-11",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.0,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimierung)",
+    "energy data +1.2 (energiedaten)",
+    "skill in title +0.5 (energiedaten)",
+    "energy domain +1 (energie)"
+   ],
+   "flags": [
+    "senior title",
+    "check location, not recognised"
+   ],
+   "matched": [
+    "energiedaten",
+    "optimierung"
+   ],
+   "found": "2026-12-11",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "energiedaten",
+     "optimierung"
+    ],
+    "gaps": [
+     "java",
+     "sap"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "smartrecruiters:statkraft1:744000166464124",
    "title": "Hydrologist / Data Scientist",
@@ -1383,224 +1539,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 7,
-   "fetched": 350,
+   "days": 8,
+   "fetched": 400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 7,
-   "fetched": 346,
+   "days": 8,
+   "fetched": 396,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 7,
-   "fetched": 350,
+   "days": 8,
+   "fetched": 400,
    "good": 3,
    "apply": 2,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 7,
-   "fetched": 12,
+   "days": 8,
+   "fetched": 13,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 7,
-   "fetched": 45,
+   "days": 8,
+   "fetched": 51,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 7,
-   "fetched": 30,
+   "days": 8,
+   "fetched": 34,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 7,
-   "fetched": 306,
+   "days": 8,
+   "fetched": 350,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 7,
-   "fetched": 14,
+   "days": 8,
+   "fetched": 16,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 7,
-   "fetched": 42,
+   "days": 8,
+   "fetched": 48,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 7,
-   "fetched": 340,
+   "days": 8,
+   "fetched": 389,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 7,
-   "fetched": 41,
+   "days": 8,
+   "fetched": 46,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 7,
-   "fetched": 144,
+   "days": 8,
+   "fetched": 164,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 7,
-   "fetched": 21,
+   "days": 8,
+   "fetched": 24,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 7,
-   "fetched": 350,
+   "days": 8,
+   "fetched": 400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 7,
-   "fetched": 350,
+   "days": 8,
+   "fetched": 400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 7,
-   "fetched": 145,
+   "days": 8,
+   "fetched": 165,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 7,
-   "fetched": 60,
+   "days": 8,
+   "fetched": 69,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Arbeitnow: latest jobs": {
-   "days": 7,
-   "fetched": 6300,
-   "good": 7,
+   "days": 8,
+   "fetched": 7200,
+   "good": 9,
    "apply": 4,
    "last": "2026-12-11"
   },
   "Adzuna: skipped": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: 1KOMMA5°": {
-   "days": 7,
-   "fetched": 2459,
+   "days": 8,
+   "fetched": 2814,
    "good": 7,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: gridX": {
-   "days": 7,
-   "fetched": 7,
+   "days": 8,
+   "fetched": 8,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: TWAICE": {
-   "days": 7,
-   "fetched": 21,
+   "days": 8,
+   "fetched": 24,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: Entrix": {
-   "days": 7,
-   "fetched": 74,
+   "days": 8,
+   "fetched": 85,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: Node Energy": {
-   "days": 7,
-   "fetched": 28,
+   "days": 8,
+   "fetched": 32,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: enspired": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: reLi Energy": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: Enpal": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: Tibber": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: Octopus Energy": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Company: Statkraft": {
-   "days": 7,
-   "fetched": 581,
-   "good": 7,
+   "days": 8,
+   "fetched": 666,
+   "good": 8,
    "apply": 4,
    "last": "2026-12-11"
   },
   "Company: Modelon": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-11"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 7,
+   "days": 8,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -1647,7 +1803,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 43,
+   "count": 44,
    "error": null
   },
   {
@@ -1665,7 +1821,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Data Engineer",
-   "count": 50,
+   "count": 49,
    "error": null
   },
   {
@@ -1701,13 +1857,13 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 21,
+   "count": 20,
    "error": null
   },
   {
    "source": "Arbeitsagentur",
    "label": "Absolvent Energietechnik",
-   "count": 8,
+   "count": 9,
    "error": null
   },
   {
@@ -1743,7 +1899,7 @@
   {
    "source": "Company",
    "label": "Entrix",
-   "count": 12,
+   "count": 11,
    "error": null
   },
   {
