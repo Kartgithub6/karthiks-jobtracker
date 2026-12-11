@@ -1,6 +1,133 @@
 {
- "updated": "2026-12-10T09:55+00:00",
+ "updated": "2026-12-11T03:07+00:00",
  "jobs": [
+  {
+   "id": "smartrecruiters:statkraft1:744000166464124",
+   "title": "Hydrologist / Data Scientist",
+   "company": "Statkraft",
+   "location": "Trondheim, no",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000166464124",
+   "sr": [
+    "statkraft1",
+    "744000166464124"
+   ],
+   "description": "Statkraft has been making clean energy possible for over a century. That’s what we offer. 125 years of unrivalled expertise in supplying the world with what it needs most. We envision a world that runs entirely on renewable energy. Because in the fight against climate change, we don’t see renewable energy as part of the solution – we believe it must be the solution. With us, you’ll shape a career that is truly forward-facing with many amazing opportunities and offerings to match. The Energy Management business unit in Statkraft is responsible for the physical optimization of more than 11 000 MW of hydropower, 15 000 MW of wind power and a consumer portfolio of more than 65 TWh/year. The unit consist of more than 150 highly skilled employees located in Oslo, Trondheim, and Düsseldorf, who all work in an integrated energy management process consisting of water, weather- and climate, market analysis, production planning and physical power trading. \nThe Water, Weather and Climate team in Statkraft provides meteorological and hydrological analysis, data, and algorithms to a wide range of uses in Statkraft – from operational production planning to climate assessments, and valuations of power plants. To strengthen our capability, both with regards to competence and capacity, we are looking for a passionate Data Scientist to join the team. \nIn this role your responsibilities will include developing and delivering excellent analysis and data on meteorology and hydrology to our users around the world. \nYour work will primarily revolve around \nimproving our forecasting of the hydrological and meteorological resources available to our power plants, \nworking in the modelling framework Shyft, \nexploring machine learning applications for resource forecasts, \nand collaborating closely with colleagues and stakeholders to ensure that we provide everything our analysis teams and decision-makers need. \nYou will be part of a multidisciplinary team where hydrologists, data scientists, and IT developers work closely together, supported by roles such as Delivery Owner and Scrum Master. \n Location: The position will be located at the head office in Lilleaker, Oslo, or Sluppen, Trondheim. We are looking for someone with the essential skills to future-proof our business and renewable energy solutions, and believe that includes: \nMaster’s degree or higher within natural sciences or information sciences. \nExperience working with hydrological or meteorological modelling in Python or C++. \nExperience with machine learning for time series problems. \nExperience working with large amounts of time series data and common grid data formats. \nProven skills in communicating complex topics clearly and effectively, sharing competence with the team \nA flexible approach to the kinds of problems that need to be solved at any given time. \nExperience with agile methodologies and close, continuous teamwork is an advantage. \nExperience within software development is an advantage. \nExperience solving data assimilation problems is an advantage. \nEnglish fluency is required, both oral and written. Norwegian fluency is an advantage. Our vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability. \nStatkraft offers competitive terms of employment and benefits schemes, and we’re a trusted employer that puts the safety of our people first. We believe that a safe and healthy working environment is a matter of choice, not chance. \nStatkraft manages critical infrastructure and services in several countries. The applicant must be eligible for national security clearance and authorization. This may include a conflicts of interest statement from candidates.\n\n\n\n Application Deadline: 4th January 2027",
+   "posted": "2026-12-10",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 9.1,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +1.8 (modelling)",
+    "energy data +2.0 (forecast, time series, data scientist, machine learning)",
+    "software +0.9 (python)",
+    "assets +0.9 (energy management)",
+    "skill in title +0.5 (data scientist)",
+    "energy domain +2 (energy, grid, power plant)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "data scientist",
+    "energy management",
+    "forecast",
+    "machine learning",
+    "modelling",
+    "optimization",
+    "python",
+    "time series"
+   ],
+   "found": "2026-12-11",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "data scientist",
+     "energy management",
+     "forecast",
+     "machine learning",
+     "modelling",
+     "optimization",
+     "python",
+     "time series"
+    ],
+    "gaps": [
+     "c++"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:simulation-and-control-engineer-remote-maintenance-oxford-116291",
+   "title": "Simulation and Control Engineer, Remote Maintenance",
+   "company": "Proxima Fusion GmbH",
+   "location": "Oxford",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/proxima-fusion-gmbh/simulation-and-control-engineer-remote-maintenance-oxford-116291",
+   "description": "WHO WE ARE \nAt Proxima Fusion, we're driven by a bold mission – to redefine the future of sustainable energy. Our unique concept, built upon the groundbreaking W7-X stellarator and the latest advances in technology, paves the way for commercially viable fusion power plants. \nWhat's more, our work in stellarator optimization, powered by cutting-edge computation and machine learning, is propelling us into uncharted territories of fusion technology. New higher performance design points are unlocked by high temperature superconducting magnets. \nTo fully grasp this huge opportunity, we're building a team of extremely dedicated and passionate people who come together driving something extraordinary, radically transforming technology in the world. \n WHY JOIN PROXIMA FUSION \n\nYou will get to work on some of the most complex tech challenges to bring abundant, safe, clean energy to the world \n\nYou'll get to join and learn from an exceptional selection of accomplished and driven individuals \n\nDo your life's best work and enjoy the journey \n\nGet to show that big things are possible in Europe when you assemble the best talent \n YOUR IMPACT \nYou will develop the digital twin, control and teleoperation capability for Proxima Fusion's remote-maintenance robotics. Working with the maintenance lead, mechanical engineers and robotics engineer, you will help prove that manipulators, deployment systems and tools can access and maintain Alpha. You will turn simulation into practical engineering evidence through tests on our full-scale vessel mock-up and support the planned demonstration programme for Alpha, our net energy demonstrator. As the programme develops, your work will help shape maintainability and plant availability for our future powerplant Stellaris. \n WHAT YOU WILL DO \n\nDevelop and maintain a practical digital twin of the vessel, access ports, deployment system, manipulator and tooling, using mechanical design data and explicit model assumptions. \n\nSimulate maintenance tasks to assess reach, clearance, collisions, motion and task feasibility; feed findings into robot, tool, port and vessel design decisions. \n\nDevelop and integrate robot control and teleoperation software with the robotics engineer, including motion execution, operator feedback and recovery behaviour. \n\nCreate task-rehearsal and operator interfaces; evaluate where virtual reality or other visualisation tools add value. \n\nValidate models and control behaviour against physical tests, investigate differences and improve the simulation using measured results. \n\nSupport the planned full-scale demonstrations with repeatable test scenarios, clear acceptance criteria and evidence of performance and limitations. \n\nWork with mechanical, robotics, diagnostics and fuel-cycle colleagues on shared access constraints, inspection and calibration tasks, contamination constraints and recovery requirements. \n\nHelp select a proportionate software and simulation toolchain, maintain tested and documented code, and contribute technical evidence to make-or-buy decisions and potential collaborations. \n WHO YOU ARE \n\nYou have taken a simulation or robotics project through a complete development and validation iteration, and can explain your own contribution, trade-offs and lessons learned. \n\nYou understand robot kinematics, coordinate frames, motion planning and control, and can apply these to constrained manipulation tasks. \n\nYou can write maintainable software for simulation or robotics, with practical experience of relevant languages and tools, such as Python, C++, robotics middleware or a physics-based simulator. \n\nYou can connect a model to physical evidence, design useful tests and communicate model limitations and uncertainty. \n\nYou enjoy practical engineering, working closely with hardware colleagues and iterating quickly as requirements and designs develop. \n\nYou communicate clearly across disciplines and can take ownership of a defined technical workstream within a small team. \n\nExperience with teleoperation, operator interfaces, virtual reality, digital twins or software-/hardware-in-the-loop testing would be useful. \n\nExperience in remote handling, fusion or other constrained-access environments is welcome; comparable robotics experience is also relevant. We are targeting early-to-mid-career scope, with emphasis on demonstrated delivery. \n INTERVIEW PROCESS \n\nRecruiter Interview (30-60 min) \n\nTechnical Screening (30 min) \n\nTechnical Panel (3x60 min) \n\nCEO call (30 min) \n This role sits at L2/L3 of our framework, please inquire during the recruitment process for further information \nAt Proxima Fusion, our mission is bold: making limitless clean energy a reality. To get there, we need a high-performing, diverse team that brings different perspectives, challenges assumptions, and builds together with purpose. We know that diversity of thought and experience leads to better ideas, stronger execution, and a more resilient team. We don't look at how you identify, what you look like, who you choose to worship or what ethnicity you are. We care about what you can bring to the table. \n \nFind more English Speaking Jobs in United Kingdom on Arbeitnow Stellarator Engineering",
+   "posted": "2026-12-10",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 8.1,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +3.0 (digital twin, hardware-in-the-loop, simulation)",
+    "energy data +1.2 (machine learning)",
+    "software +0.9 (python)",
+    "skill in title +0.5 (simulation)",
+    "energy domain +1 (energy, power plant)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "digital twin",
+    "hardware-in-the-loop",
+    "machine learning",
+    "optimization",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-11",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "digital twin",
+     "hardware-in-the-loop",
+     "machine learning",
+     "optimization",
+     "python",
+     "simulation"
+    ],
+    "gaps": [
+     "c++"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:software-engineer-backend-python-electroverse-london-gb-306762",
    "title": "Software Engineer - (Backend, Python - Electroverse)",
@@ -1256,228 +1383,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 6,
-   "fetched": 300,
+   "days": 7,
+   "fetched": 350,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 6,
-   "fetched": 296,
+   "days": 7,
+   "fetched": 346,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 6,
-   "fetched": 300,
+   "days": 7,
+   "fetched": 350,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 6,
-   "fetched": 11,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-10"
-  },
-  "Arbeitsagentur: Energy System Modelling": {
-   "days": 6,
-   "fetched": 39,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-10"
-  },
-  "Arbeitsagentur: Modelica": {
-   "days": 6,
-   "fetched": 26,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-10"
-  },
-  "Arbeitsagentur: Simulation Energie": {
-   "days": 6,
-   "fetched": 263,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-10"
-  },
-  "Arbeitsagentur: Digital Twin Energie": {
-   "days": 6,
+   "days": 7,
    "fetched": 12,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
+  },
+  "Arbeitsagentur: Energy System Modelling": {
+   "days": 7,
+   "fetched": 45,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-11"
+  },
+  "Arbeitsagentur: Modelica": {
+   "days": 7,
+   "fetched": 30,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-11"
+  },
+  "Arbeitsagentur: Simulation Energie": {
+   "days": 7,
+   "fetched": 306,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-11"
+  },
+  "Arbeitsagentur: Digital Twin Energie": {
+   "days": 7,
+   "fetched": 14,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 6,
-   "fetched": 36,
+   "days": 7,
+   "fetched": 42,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 6,
-   "fetched": 290,
+   "days": 7,
+   "fetched": 340,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 6,
-   "fetched": 36,
+   "days": 7,
+   "fetched": 41,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 6,
-   "fetched": 124,
+   "days": 7,
+   "fetched": 144,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 6,
-   "fetched": 18,
+   "days": 7,
+   "fetched": 21,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 6,
-   "fetched": 300,
+   "days": 7,
+   "fetched": 350,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 6,
-   "fetched": 300,
+   "days": 7,
+   "fetched": 350,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 6,
-   "fetched": 124,
+   "days": 7,
+   "fetched": 145,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 6,
-   "fetched": 52,
+   "days": 7,
+   "fetched": 60,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Arbeitnow: latest jobs": {
-   "days": 6,
-   "fetched": 5400,
-   "good": 6,
-   "apply": 3,
-   "last": "2026-12-10"
+   "days": 7,
+   "fetched": 6300,
+   "good": 7,
+   "apply": 4,
+   "last": "2026-12-11"
   },
   "Adzuna: skipped": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: 1KOMMA5°": {
-   "days": 6,
-   "fetched": 2104,
+   "days": 7,
+   "fetched": 2459,
    "good": 7,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: gridX": {
-   "days": 6,
-   "fetched": 6,
+   "days": 7,
+   "fetched": 7,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: TWAICE": {
-   "days": 6,
-   "fetched": 18,
+   "days": 7,
+   "fetched": 21,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: Entrix": {
-   "days": 6,
-   "fetched": 62,
+   "days": 7,
+   "fetched": 74,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: Node Energy": {
-   "days": 6,
-   "fetched": 24,
+   "days": 7,
+   "fetched": 28,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: enspired": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: reLi Energy": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: Enpal": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: Tibber": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: Octopus Energy": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Company: Statkraft": {
-   "days": 6,
-   "fetched": 496,
-   "good": 6,
-   "apply": 3,
-   "last": "2026-12-10"
+   "days": 7,
+   "fetched": 581,
+   "good": 7,
+   "apply": 4,
+   "last": "2026-12-11"
   },
   "Company: Modelon": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 6,
+   "days": 7,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   }
  },
  "health": [
@@ -1490,7 +1617,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 49,
+   "count": 50,
    "error": null
   },
   {
@@ -1538,13 +1665,13 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Data Engineer",
-   "count": 49,
+   "count": 50,
    "error": null
   },
   {
    "source": "Arbeitsagentur",
    "label": "Data Scientist Energie",
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
@@ -1574,13 +1701,13 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 20,
+   "count": 21,
    "error": null
   },
   {
    "source": "Arbeitsagentur",
    "label": "Absolvent Energietechnik",
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -1598,7 +1725,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 350,
+   "count": 355,
    "error": null
   },
   {
@@ -1616,7 +1743,7 @@
   {
    "source": "Company",
    "label": "Entrix",
-   "count": 10,
+   "count": 12,
    "error": null
   },
   {
@@ -1658,7 +1785,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 81,
+   "count": 85,
    "error": null
   },
   {
