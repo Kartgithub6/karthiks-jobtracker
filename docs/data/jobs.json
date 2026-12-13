@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-12T10:27+00:00",
+ "updated": "2026-12-13T02:11+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:security-engineer-munich-222351",
+   "title": "Security Engineer",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/security-engineer-munich-222351",
+   "description": "WHO WE ARE \nProxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are developing the hardware and infrastructure needed to deliver the world’s first commercial stellarator fusion power plant. \n \nOur concept advances the most mature fusion technology out there, the Wendelstein 7-X stellarator, through two next-generation machines: Alpha and Stellaris. Our work combines stellarator optimization, advanced computation, machine learning, and high-temperature superconducting magnets to unlock higher-performance designs that were previously out of reach. \n \nTurning these designs into a functioning fusion power plant requires excellence and ownership across every discipline, from physics and engineering to software, manufacturing, law, and business functions. \n \n WHY JOIN US \n\n Work on a civilisation-scale problem - Clean, baseload fusion energy is one of the few genuinely world-changing challenges, and every hire directly accelerates the path to a working stellarator. \n\n Grow as fast as the company does - With headcount set to roughly 5x in a few years and major technical milestones ahead on the path to our demo machine and first power plant, your role grows under you; today's hire is tomorrow's function lead. \n\n Tackle problems that don't exist elsewhere - Fusion sits at a rare intersection of deep-tech R&D, industrial procurement, government relations, and venture financing, so non-tech functions face challenges no other workplace can offer. \n \nYOUR IMPACT \nAs our Senior Security Engineer in Munich, you will own security implementation and security monitoring, digital and physical, for a company building one of the most valuable bodies of fusion IP in Europe. Protecting it is its own challenge, and you are the person who will own it. \n \n WHAT YOU WILL DO \n• Build out our security monitoring capability: select and run the SIEM, decide what's worth alerting on, and tune out the noise. \n• Own incident response end-to-end, from investigation through to a post-mortem and a fix that holds. \n• Harden the environment hands-on across endpoint and EDR, identity and access, network, and infrastructure. \n• Finish maturing Zero Trust: identity and device posture as joint conditions for access, and MFA everywhere. \n• Handle the long tail of edge cases that comes with a fast-growing team and a lot of contractors. \n• Secure our Google-centric workplace, where most of our IP moves — DLP, data classification and labeling, retention, and context-aware access. \n• Secure the software supply chain in collaboration with our platform team: source control, access boundaries, secrets, and CI/CD. \n• Run vulnerability and attack surface management, and drive remediation to be done with the teams that own the systems. \n• Set and monitor our physical security standard with Business Operations, who implement it on site: access zones, CCTV and alerting, visitor and contractor access, and site access as one joiner-mover-leaver process with digital access, across multiple locations. \n• Give our compliance work the technical substance it needs: evidence, remediation, and support through audits and pen tests. \n \n WHO YOU ARE \n Must have \n• You have 5+ years hands-on in security engineering, with real depth in identity, endpoint, and infrastructure. \n• You have built or substantially operated a SIEM, and run real incidents end-to-end. \n• You have implemented Zero Trust in production - unified IdP and MDM, conditional access, device posture. \n• You know Google Workspace Enterprise security well, or can get there fast from an equivalent platform. \n• You are automation-first: Terraform, and scripting in Python, Bash, or PowerShell are no strangers to you. \n• You are fluent in CIS Benchmarks, NIST, ISO 27001, and NIS2 without being ruled by them. \n• You can turn a technical finding into a business impact and actionable solutions \n Nice to have \n• Interest or a track record in AI security. \n• Hands-on cloud and container security: GCP, containers, Kubernetes. \n• Certifications such as CISSP, GCIA, GCIH, CCSP, or Google Cloud Professional Cloud Security Engineer. \n• Experience in a regulated, export-controlled, or high-security environment, where physical and digital security meet. \n \n INTERVIEW PROCESS \n\nRecruiter Interview (30-60 min) \n\nTechnical Screening (30 min) \n\nTechnical Panel (3x60 min) \n\nCEO call (30 min) \n \n This role sits at L2/L3 of our framework, please inquire during the recruitment process for further information \nAt Proxima Fusion, our mission is bold: making limitless clean energy a reality. To get there, we need a high-performing, diverse team that brings different perspectives, challenges assumptions, and builds together with purpose. We know that diversity of thought and experience leads to better ideas, stronger execution, and a more resilient team. We don’t look at how you identify, what you look like, who you choose to worship or what ethnicity you are. We care about what you can bring to the table. \n \nFind more English Speaking Jobs in Germany on Arbeitnow Business Operations",
+   "posted": "2026-12-12",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.0,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "energy data +1.2 (machine learning)",
+    "software +1.5 (python, kubernetes, ci/cd)",
+    "energy domain +1 (energy, power plant)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "ci/cd",
+    "kubernetes",
+    "machine learning",
+    "optimization",
+    "python"
+   ],
+   "found": "2026-12-13",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "ci/cd",
+     "kubernetes",
+     "machine learning",
+     "optimization",
+     "python"
+    ],
+    "gaps": [
+     "kubernetes",
+     "gcp",
+     "terraform"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:data-engineer-london-290379",
+   "title": "Data Engineer",
+   "company": "Kraken",
+   "location": "London, UK",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/data-engineer-london-290379",
+   "description": "Help us use technology to make a big green dent in the universe! \n Kraken powers some of the most innovative global developments in energy. \nWe create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent grid, and empowering utilities to deliver an exceptional customer experience, our operating system is transforming the industry worldwide. \nIt’s an incredibly exciting time to work in energy. Join us on our mission to improve the lives of ONE BILLION humans within the decade and shape a cleaner, better future for everyone. \n About Our Data Platform Team \nAt Kraken we've developed a data platform that is used by our retail energy business clients around the world. The platform empowers users with self-service data analytics and automates our data processing workflows, from simple ETL jobs to ML training and prediction. \n The data platform team works across the whole customer domain on anything from natural language understanding of our customer communications to processing billions of smart meter readings every day to support clients in creating customised and market leading smart energy tariffs. \nAs the volume, scope and geographical range of our data offerings rapidly expand, we're looking for an experienced data engineer to join the team to help us build and maintain our platform, pipelines and data sources. \nWe're passionate about building great technology to change the way customers use, and think about, energy for the good of the planet. This is a fantastic opportunity to work with us on data problems that genuinely move us closer to Net Zero, and support the energy transition. \n \n What You'll Do: \n\nBuild the platform used by Analytics Engineers to transform raw data into insight for the rest of the business - dbt is a powerful tool and we’ve built our own wrapper around it to maximise its effectiveness at Kraken \n\nInvestigate and implement new tooling where appropriate, whether its developed in-house or sourced externally \n\nMaintain and build on our existing data infrastructure and tools. \n\nConsult the wider business on Analytics Engineering best practices and stay up to date with trends within the profession \n\nSupport the internationalisation of our data infrastructure as we continue to grow globally. \n \n What You'll Have: \n\nFirst and foremost, we want our data engineers to be great software engineers with a passion for writing high quality code. It would be helpful to have experience/expertise in the following (don’t worry, we don’t expect all of these!): \n\nPython, SQL, DBT \n\nExperience deploying data services in a cloud environment (ideally AWS) \n\nExperience in infrastructure as code - Terraform / Spacelift \n\nExperience with monitoring and optimising developer productivity using tools like Datadog \n\nThe projects will be varied and we're looking for someone who can work autonomously and proactively to scope problems and solve and deliver pragmatic solutions. \n Are you ready for a career with us? We want to ensure you have the right tools and environment to unleash your potential. If you have any accommodation requests, please contact us at ----- We’ll do our best to tailor the experience to your needs so you can feel comfortable, confident and be at your best! \n Studies have shown that some groups of people, like women, are less likely to apply to a role unless they meet 100% of the job requirements. Whoever you are, if you like one of our jobs, we encourage you to apply as you might just be the candidate we’re looking for! At Kraken, we're creating a team of genuine, honest, empathetic people. Our people are our strongest asset and the unique skills and perspectives people bring to the team are the driving force of our success. As an equal opportunity employer, we do not discriminate on the basis of any protected attribute. We consider all applicants without regard to race, colour, religion, national origin, age, sex, gender identity or expression, sexual orientation, marital or veteran status, disability, or any other legally protected status. \n*Our (i) Applicant and Candidate Privacy Notice and Artificial Intelligence (AI) Notice , (ii) Website Privacy Notice and (iii) Cookie Notice govern the collection and use of your personal data in connection with your application and use of our website. These policies explain how we handle your data and outline your rights under applicable laws, including, but not limited to, the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA). Depending on your location, you may have the right to access, correct, or delete your information, object to processing, or withdraw consent. By applying, you acknowledge that you’ve read, understood and consent to these terms \nPlease note that, in line with our current recruitment policy, we are unable to offer visa sponsorship for this position; applicants must have the right to work in the country that they're applying to, at the time of application.* \nFind Jobs in United Kingdom on Arbeitnow Tech Development",
+   "posted": "2026-12-13",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.5,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +2.0 (data engineer, etl, sql)",
+    "software +0.9 (python)",
+    "skill in title +0.5 (data engineer)",
+    "energy domain +2 (energy, energy system, grid)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe",
+    "mentions visa or relocation support"
+   ],
+   "matched": [
+    "data engineer",
+    "etl",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-13",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "data engineer",
+     "etl",
+     "python",
+     "sql"
+    ],
+    "gaps": [
+     "aws",
+     "terraform",
+     "dbt"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:remote-senior-full-stack-engineer-295505",
+   "title": "Senior Full Stack Engineer",
+   "company": "Kraken",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/remote-senior-full-stack-engineer-295505",
+   "description": "Help us use technology to make a big green dent in the universe! \n Kraken powers some of the most innovative global developments in energy. \nWe create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable generation, building a more intelligent grid, and empowering utilities to deliver an exceptional customer experience, our operating system is transforming the industry worldwide. \nIt’s an incredibly exciting time to work in energy. Join us on our mission to improve the lives of ONE BILLION humans within the decade and shape a cleaner, better future for everyone. \nKraken Customer \nWhat we do: build the most innovative, forward-thinking platform for energy management. From optimising resources to delivering cost-effective, exceptional customer experiences through advanced Customer Information Systems (CIS), billing, meter data management, CRM, and AI-driven communications, Kraken is powering the next wave of innovation in the energy industry. \nWhy we do it: future energy will not look like energy as we know it today. We need to not just think about our future, but build for it. Now. \n \nOur team \nFrontend Platform is a multi-disciplinary product group that brings together the foundations and controls shared across Kraken Customer experiences. Our mission is to empower Kraken teams and clients to deliver intuitive, adaptable and trusted experiences through tools, frameworks and standards that make the right way the easiest way. \nThe group has three teams: \n\n Frontend Foundations - Kraken’s design system, accessibility, frontend build systems and infrastructure, the Consumer Portal Toolkit and UI/UX analytics. \n\n Support Site Tooling - the shared frameworks and cross-cutting capabilities that make our flagship Ops-facing Support Site product easier to build, use and adapt. \n\n Access Control - support user management, role-based access control, authorisation, audit records, and risk and detection. \nThis role is in Support Site Tooling . \nWe solve cross-cutting problems once, so teams can deliver faster, with less duplication and greater confidence. We own the shared foundations and frameworks, and domain teams use them to build the journeys they’re accountable for. This work spans the frontend and backend, so we need engineers who are comfortable working across both. \n \nOur technology \nOn the server-side we primarily use Python and Django, with a combination of Django Rest Framework and GraphQL APIs. We leverage AWS heavily, and manage our resources via the \"Hashistack\" (eg Packer, Consul, Terraform) as part of a continuous deployment pipeline. \nEvery push to main is a deployment to production, so we ship hundreds of times per day! \nOn the front end our primary customer application uses server rendered templates via Django sprinkled with HTMX and vanilla JS to power interactive features. We have many single page applications spread throughout powered by React JS where there are user experience requirements that demand it (e.g our Live Chat system, Phone system). \n \nWhat you’ll do \nYou’ll work on Support Site, the system that powers all of Kraken’s clients’ customer support operations. When you call a client powered by Kraken, the energy specialist on the other end of the phone is using it! \nOur current focus areas are: \n\n Internationalisation - Kraken is used across the globe, so Support Site needs to work across languages, locales, date formats, time zones and markets. This includes the translation tooling (Locize, AI-assisted translation and client-managed translations) that lets every market use the same product. \n\n Embedded apps - helping Kraken, clients and third parties build, publish, host and manage their own apps within Support Site. \n\n Self-serve configuration - a framework that lets product teams build client-facing configuration pages, so clients can configure features themselves without an engineer. \n\n Discoverability - making it easier for users to find their way around Support Site and learn it quickly. \n\n Frontend infrastructure - working with Frontend Foundations on the shared build systems, packages, testing approaches and dependency management that let engineers across Kraken ship Support Site changes safely. \nAreas we may look at in future include: \n\n The account dashboard - the framework behind the main account page, where energy specialists spend most of their day. It provides the summary, navigation, tabs and timeline that domain teams plug their features into. \n\n Navigation - a command palette, so users can get around Support Site faster. \nYou’ll work closely with domain teams, UX, and the TAMs and clients who use what we build. \n \nWhat we’re looking for \n \nRequired skills \n\nDjango / python experience \n\nEquivalent server side framework / language experience also fine! \n\nReact JS experience \n\nEquivalent framework experience is also fine! \n\nExperience working with SQL databases \n\nCuriosity, this is a role where you’ll have the opportunity to work on a wide variety of tech / products across the entire stack. \n\nTakes the initiative, self-organised with an attention to detail \n\nWe are a remote-first team and don’t micro manage, for this to succeed we require our engineers own their work and act as their own driver. \n\nExcellent English communication skills, both written and verbal \n \nNice to have \n\nPostgreSQL experience \n\nExperience with server-rendered templates and HTMX \n\nExperience with AWS and infrastructure-as-code tools such as Terraform \n\nExperience building tools, libraries or platforms used by other engineers \n \nWhat we expect from a Senior Engineer \n\nLeads technical design. You can take a vague problem, such as \"how should clients embed their own apps in Kraken?\", turn it into a clear design, weigh the trade-offs, and write it up so others can review it and build on it. \n\nBuilds for other engineers. Our users include developers across Kraken. You think about API design, documentation, migration paths and backwards compatibility as much as features. \n\nOwns critical parts of the platform. You design for reliability and scale, and think about the long-term cost of maintaining what you build. \n\nRaises the bar for the team. You review code thoroughly and kindly, share context freely, and mentor less experienced engineers through pairing and feedback. \n \nAdditional notes \n\nThis is a remote role. You must be based in a country within working distance of the London timezone, where most of the team is. \n\nVisa sponsorship is not available for this role. You must already have the right to work in the country you’re based in. \n Are you ready for a career with us? We want to ensure you have the right tools and environment to unleash your potential. If you have any accommodation requests, please contact us at ----- We’ll do our best to tailor the experience to your needs so you can feel comfortable, confident and be at your best! \n Studies have shown that some groups of people, like women, are less likely to apply to a role unless they meet 100% of the job requirements. Whoever you are, if you like one of our jobs, we encourage you to apply as you might just be the candidate we’re looking for! At Kraken, we're creating a team of genuine, honest, empathetic people. Our people are our strongest asset and the unique skills and perspectives people bring to the team are the driving force of our success. As an equal opportunity employer, we do not discriminate on the basis of any protected attribute. We consider all applicants without regard to race, colour, religion, national origin, age, sex, gender identity or expression, sexual orientation, marital or veteran status, disability, or any other legally protected status. \n*Our (i) Applicant and Candidate Privacy Notice and Artificial Intelligence (AI) Notice , (ii) Website Privacy Notice and (iii) Cookie Notice govern the collection and use of your personal data in connection with your application and use of our website. These policies explain how we handle your data and outline your rights under applicable laws, including, but not limited to, the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA). Depending on your location, you may have the right to access, correct, or delete your information, object to processing, or withdraw consent. By applying, you acknowledge that you’ve read, understood and consent to these terms \nPlease note that, in line with our current recruitment policy, we are unable to offer visa sponsorship for this position; applicants must have the right to work in the country that they're applying to, at the time of application.* \nFind more English Speaking Jobs in United Kingdom on Arbeitnow Tech Development",
+   "posted": "2026-12-13",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +2.0 (postgresql, sql)",
+    "software +1.5 (python, backend)",
+    "assets +0.9 (energy management)",
+    "energy domain +2 (energy, energy system, grid)"
+   ],
+   "flags": [
+    "senior title",
+    "check location, not recognised",
+    "mentions visa or relocation support"
+   ],
+   "matched": [
+    "backend",
+    "energy management",
+    "postgresql",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-13",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "energy management",
+     "postgresql",
+     "python",
+     "sql"
+    ],
+    "gaps": [
+     "aws",
+     "terraform",
+     "react",
+     "django"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:remote-senior-cloud-security-engineer-koln-137872",
    "title": "Senior Cloud Security Engineer (m/f/d)",
@@ -1539,228 +1706,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 9,
-   "fetched": 450,
+   "days": 10,
+   "fetched": 500,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 9,
-   "fetched": 446,
+   "days": 10,
+   "fetched": 496,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 9,
-   "fetched": 450,
+   "days": 10,
+   "fetched": 500,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 9,
-   "fetched": 14,
+   "days": 10,
+   "fetched": 15,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 9,
-   "fetched": 57,
+   "days": 10,
+   "fetched": 63,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 9,
-   "fetched": 38,
+   "days": 10,
+   "fetched": 42,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 9,
-   "fetched": 394,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-12"
-  },
-  "Arbeitsagentur: Digital Twin Energie": {
-   "days": 9,
-   "fetched": 18,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-12"
-  },
-  "Arbeitsagentur: Energiemanagement Python": {
-   "days": 9,
-   "fetched": 54,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-12"
-  },
-  "Arbeitsagentur: Energy Data Engineer": {
-   "days": 9,
+   "days": 10,
    "fetched": 438,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
+  },
+  "Arbeitsagentur: Digital Twin Energie": {
+   "days": 10,
+   "fetched": 20,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-13"
+  },
+  "Arbeitsagentur: Energiemanagement Python": {
+   "days": 10,
+   "fetched": 60,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-13"
+  },
+  "Arbeitsagentur: Energy Data Engineer": {
+   "days": 10,
+   "fetched": 487,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 9,
-   "fetched": 51,
+   "days": 10,
+   "fetched": 55,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 9,
-   "fetched": 184,
+   "days": 10,
+   "fetched": 204,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 9,
-   "fetched": 27,
+   "days": 10,
+   "fetched": 29,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 9,
-   "fetched": 450,
+   "days": 10,
+   "fetched": 500,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 9,
-   "fetched": 450,
+   "days": 10,
+   "fetched": 500,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 9,
-   "fetched": 185,
+   "days": 10,
+   "fetched": 205,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 9,
-   "fetched": 78,
+   "days": 10,
+   "fetched": 87,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Arbeitnow: latest jobs": {
-   "days": 9,
-   "fetched": 8100,
-   "good": 9,
-   "apply": 4,
-   "last": "2026-12-12"
+   "days": 10,
+   "fetched": 9000,
+   "good": 12,
+   "apply": 6,
+   "last": "2026-12-13"
   },
   "Adzuna: skipped": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: 1KOMMA5°": {
-   "days": 9,
-   "fetched": 3169,
+   "days": 10,
+   "fetched": 3524,
    "good": 7,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: gridX": {
-   "days": 9,
-   "fetched": 9,
+   "days": 10,
+   "fetched": 10,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: TWAICE": {
-   "days": 9,
-   "fetched": 27,
+   "days": 10,
+   "fetched": 30,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: Entrix": {
-   "days": 9,
-   "fetched": 96,
+   "days": 10,
+   "fetched": 107,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: Node Energy": {
-   "days": 9,
-   "fetched": 36,
+   "days": 10,
+   "fetched": 40,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: enspired": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: reLi Energy": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: Enpal": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: Tibber": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: Octopus Energy": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: Statkraft": {
-   "days": 9,
-   "fetched": 751,
+   "days": 10,
+   "fetched": 836,
    "good": 8,
    "apply": 4,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Company: Modelon": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 9,
+   "days": 10,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-12"
+   "last": "2026-12-13"
   }
  },
  "health": [
@@ -1827,7 +1994,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Data Scientist Energie",
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -1839,7 +2006,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Prognose Energie",
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
