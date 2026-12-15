@@ -1,6 +1,381 @@
 {
- "updated": "2026-12-15T03:19+00:00",
+ "updated": "2026-12-15T23:41+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:ai-software-engineer-energy-billing-baar-376006",
+   "title": "AI Software Engineer – Energy Billing",
+   "company": "enshift AG",
+   "location": "Baar",
+   "url": "https://www.arbeitnow.ch/jobs/companies/enshift-ag/ai-software-engineer-energy-billing-baar-376006",
+   "description": "Drive the energy transition by providing sustainable technological solutions through our digital platform, facilitating from planning to contract tendering to implementation of renewable energy systems in real estate and industrial companies. We enable our customers to increase the economic efficiency and CO2 balance of their properties while minimizing technical, commercial, and energy risks. \nTo strengthen our Energy Billing team, we are looking for a Forward Deployed Engineer, reporting to the Head of Energy Billing, who will build our agentic billing and tenant platform, the foundation of a European neo-utility. You will turn real-time consumption and production data into correct bills, and ideas for future energy products, such as dynamic tariffs, flexibility and battery offers, into working billing logic and software. Join this energy revolution and help us transform energy supply in a sustainable and economically viable way! \nTasks \n\nDevelop and own the billing engine and tenant platform: data model, calculation logic, ERP integration and APIs. \n\nBuild and run the data pipelines that turn real-time consumption and production data into billable values, including validation and plausibility checks. \n\nTranslate future energy product ideas (dynamic and time-of-use tariffs, local energy communities, batteries, peak shaving, flexibility) into billing logic and system architecture. \n\nDesign the engine so new products and tariff models can be added without rebuilding the core. \n\nPrototype and ship engagement products that use consumption and billing data to engage tenants and enable cross-selling. \n\nMake the platform agent-ready and build AI workflows that automate billing operations and support requests. \n\nWrite specs, set technical priorities and define success metrics together with the Head of Energy Billing, product management and operations. \n\nWork closely with the data engineering and software teams on shared data infrastructure. \nRequirements \n\nCompleted degree in Computer Science, Software Engineering, Business Informatics, Physics, Engineering or a related field, or equivalent practical experience. \n\n4+ years of backend or full-stack development, with systems in production that handled real money or real customers, not just prototypes. \n\nExperience building production data pipelines for time-series data such as meter readings, IoT or market data. \n\nHigh proficiency in SQL, including window functions and time-series aggregation, and experience with a time-series or analytical data store such as TimescaleDB, PostgreSQL at scale or ClickHouse. \n\nStrong Python and/or TypeScript and solid relational data modelling (contracts, versions, validity periods). \n\nYou have modelled a complex domain such as billing, pricing, payments or energy, and can explain the trade-offs you made. \n\nDaily, hands-on use of LLM APIs, agents and AI coding tools such as Claude Code or Cursor. \n\nYou translate between product ideas and technical design, and explain complex trade-offs to non-technical colleagues. \n\nComfortable owning a product end to end: nobody will hand you a finished spec. \n\nFluent English; German is a plus. \n\nNice to have: Experience at a utility, energy retailer, energy-tech or fintech company; knowledge of European energy markets, smart metering or flexibility; billing or ERP systems. \nBenefits \n\nAn attractive salary package and exciting development opportunities. \n\nFurther training in renewable energies and energy markets. \n\nA dynamic, innovative environment with short decision-making processes and plenty of creative freedom. \n\nBuild a core platform from the ground up and shape the products of a future neo-utility. \n\nThe opportunity to play an active role in the energy transition and make a real impact. \n\nWork location: Neuhofstrasse 12, 6340 Baar, hybrid (3 days a week on-site). \nFind Jobs in Switzerland on Arbeitnow Software Development",
+   "posted": "2026-12-15",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 9.1,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "energy data +2.0 (time-series, data engineer, postgresql, sql)",
+    "software +1.5 (python, backend)",
+    "assets +1.5 (battery, batterie, flexibility)",
+    "energy domain +2 (batterie, battery, energie)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "battery",
+    "data engineer",
+    "flexibility",
+    "modelling",
+    "postgresql",
+    "python",
+    "sql",
+    "time-series"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "battery",
+     "data engineer",
+     "flexibility",
+     "modelling",
+     "postgresql",
+     "python"
+    ],
+    "gaps": [
+     "timescaledb"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:application-scientist-lab-integration-amsterdam-68487",
+   "title": "Application Scientist (Lab Integration)",
+   "company": "Cuspai",
+   "location": "Amsterdam, NL",
+   "url": "https://www.arbeitnow.nl/jobs/companies/cuspai/application-scientist-lab-integration-amsterdam-68487",
+   "description": "About CuspAI \nCuspAI is the frontier AI company on a mission to solve the breakthrough materials needed to power human progress. While nature took billions of years to perfect molecules, we are harnessing AI to unlock trillion-dollar materials breakthroughs in months, not millennia. Our founding team is the most cited in the world, comprised of world-class researchers in AI, chemistry and engineering.\n\nWe are working on some of the hardest and most important challenges including energy, clean water, the future of compute, and carbon capture, and this is just the start of what our 'search engine' for next-generation materials will unlock.\n\nWe invite you to be part of a diverse, innovative team at the intersection of AI and materials science, working to create impactful partnerships that drive innovation, scalability, and industry collaboration. This work matters. Your work matters.\n\n We’re on the cusp of the on-demand materials era. Join us. \n \n The Role \nDue to rapid growth in our partner lab network, we are seeking an Application Scientist (Lab Integration) to join our team and bring partner labs and their experimental workflows onto the CuspAI platform. \n \n Your impact \nThis is an exciting opportunity to join the product team at CuspAI, working closely with materials scientists, ML researchers and platform engineers to make AI-driven experimentation work in real laboratories. As one of a small team of Scientific Product Managers, you will take ownership of a set of partner labs and the lab integration work around them, translating what each lab actually needs into requirements our engineers and ML researchers can build against. Alongside the product work, you will spend real time with your partners' teams and their experimental data. \n \n What You Will Do \n Product Requirements & Roadmap \n\nShape and prioritise the roadmap for how experimental data, protocols and campaigns get into the CuspAI platform, together with your fellow Scientific Product Managers, the engineering lead and the wider product team. \n\nWrite requirements, specifications and acceptance criteria that engineers can build from, covering experiment types, instrument integrations and LIMS/ELN connections, and work with the data team on the underlying data models and provenance. \n\nContribute to decisions on what we build, what we integrate, and what we leave to partners' existing systems. \n Partner Lab Onboarding \n\nLead technical discovery with the partner labs you take on: map their workflows, instruments, sample logic and data systems, and pin down the true experimental unit and the parameters that matter. \n\nOwn onboarding for your partner labs from scoping to the first closed-loop campaign, and turn each onboarding into reusable patterns and documentation shared across the team so the next one is faster. \n\nAct as the main scientific counterpart for the partner labs you look after, and represent the product in partner meetings, workshops and conferences. \n Closed-Loop Campaigns \n\nWork with ML researchers to design optimisation campaigns (e.g. Bayesian optimisation) that respect real experimental constraints such as throughput, noise and failed samples. \n\nDefine how platform-driven campaigns are validated, including benchmarks against manual or legacy workflows, success metrics and the evidence we bring to partners. \n \n Must Have Skills and Qualifications: \n\nPhD in Materials Science, Chemistry, Physics, Chemical Engineering or a related experimental discipline, or equivalent experience in scientific research. \n\nHands-on experience with high-throughput or automated experimentation (e.g. robotic synthesis, combinatorial libraries, automated characterisation, or self-driving / closed-loop labs) in industry, a national lab or research institute, or academia. \n\nProven track record of translating scientific or process needs into requirements for engineers, software teams or automation vendors, and of validating that what was built works in the lab. \n\nFirsthand understanding of how experimental data is produced and where it fails: which metadata and provenance matter, instrument quirks, data quality issues, and what makes a dataset usable for machine learning. \n\nDepth in at least one materials domain (e.g. semiconductors and thin films including photovoltaics, catalysis and electrochemistry, energy materials including batteries, polymers and formulations, or separations and surfaces) and the curiosity to work across others. \n\nWorking knowledge of Python for data handling and analysis; comfortable working with APIs and data schemas. \n\nStrong communicator and a proven collaborator, comfortable working directly with external partner labs as well as multidisciplinary science, ML, product and engineering teams. \n \n Bonus Points (But Not Critical): \n\nDirect experience with closed-loop optimisation in an automated setting, such as Bayesian optimisation, active learning or design of experiments. \n\nExperience with research data management, LIMS/ELN systems, FAIR data or metadata schemas, and familiarity with lab data standards (e.g. SiLA 2, AnIML, Allotrope). \n\nInstrument integration experience, including vendor software, data formats, and scheduling or orchestration. \n\nProduct or project management experience, such as roadmaps, user research, external research collaborations or vendor relationships. We are equally open to strong experimental scientists making their first move into product. \n\nExperience working in industry at a materials, chemicals, energy or deep-tech company, or closely with industry at a research institution or national lab. \n\nExperience coordinating work across multiple labs, sites or countries. \n \n Additional Considerations \nThis role could be based in any of our locations with the expectation of being in the office three days per week. Additionally, there may be regular travel required to partner labs and other locations for collaboration and project work. \n \nWhat We Offer \n\n A competitive salary: We value and reward impact and growth \n\n Equity in CuspAI: You have a stake in the success of the company \n\n Time off to stay fresh: 28 days holiday (DE, NL, UK) or 21 days holiday (JP, SG, US), in addition to local public holidays \n\n ‘Gold Standard’ parental leave: 26 weeks (primary caregiver) and 12 weeks (secondary caregiver) at full pay - we look after you and your family while we work on the most important materials discovery problems together \n\n Professional development budget: We invest in your career development so you can stay up to date with the latest industry knowledge or add to your skills to increase impact and growth \n\n Solve meaningful problems: See how your work has a direct impact on advancing materials science and solving sustainability and climate-related problems through the creation and application of bleeding-edge SOTA technology and revolutionary techniques \n\n True interdisciplinary teamwork: Be part of a deeply collaborative environment bridging AI research, computational chemistry, and experimental science - work with world-class researchers and engineers who enjoy sharing knowledge and supporting each other \n\n Join us in shaping the future of materials with AI. Together, we can create groundbreaking solutions for a more sustainable world. \n\n\n CuspAI is an equal opportunities employer committed to building a diverse and inclusive workplace . We do not discriminate on the basis of sex, race, religion or belief, ethnic or national origin, disability, age, citizenship, marital, domestic or civil partnership status, sexual orientation, gender identity, pregnancy or related condition (including breastfeeding), veteran status, or any other basis protected by applicable law.\n\n We actively encourage applications from all backgrounds and value the unique perspectives and contributions that diversity brings to our team. \n\n Please let us know if you require any specific adjustments during or after the interview process. We will do everything we can within reason to accommodate. \nFind Jobs in Netherlands on Arbeitnow Scientific Discovery",
+   "posted": "2026-12-15",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 8.5,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimisation)",
+    "energy data +1.2 (machine learning)",
+    "software +0.9 (python)",
+    "assets +1.5 (batterie, photovoltaic)",
+    "energy domain +2 (batterie, energy, photovolta)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "batterie",
+    "machine learning",
+    "optimisation",
+    "photovoltaic",
+    "python"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "machine learning",
+     "optimisation",
+     "photovoltaic",
+     "python"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:data-engineer-london-gb-328130",
+   "title": "Data Engineer",
+   "company": "Octopus Energy Group",
+   "location": "London (GB)",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/data-engineer-london-gb-328130",
+   "description": "Help us make a big green dent in the universe. We're on a mission to drive the global renewable energy revolution, and we need many more people to help us make our vision a reality. \n\n  \n\nOctopus Energy Generation (OEGEN) is a leader in sourcing, investing in, and managing a wide range of utility-scale renewable energy assets. As we continue to expand our investment base, we are dedicated to building a diverse team that reflects the communities we serve. Currently, we manage a global portfolio of over £8 billion in renewable energy assets. \n\n  \n\nWe are committed to delivering best-in-class responsible investment activity, offering like-minded investors the means and products to invest their capital sustainably. It is our ambition to change the entire energy lifecycle and make every green electron matter, delivering the best outcomes for customers, investors, the environment and society, accelerating the transition to net zero. \n\n\n\n\n\n OEGEN Data, Tech & Transformation Team   \n \n\n\n\n We are embarking on a comprehensive transformation program designed to drive significant advancements in our business operations and technology landscape. Our primary goal is to transition from our current reliance on legacy systems and specialized off-the-shelf tools to a more integrated, AI-driven, and data-centric operational model.   \n \n\n\n\n Leveraging insights and guidance from our other technically mature entities like Kraken and OE, we plan to adopt cutting-edge tools and capabilities, particularly in AI and Python-driven solutions.   \n \n\n\n\n By investing in a diverse range of skills, we aim to create a hybrid team capable of operating in both our legacy and future environments, ultimately transforming OEGEN into an efficient, data-driven organization. \n\n About the role \n\n\n\n We’re looking for a Data Engineer who can own the journey of data from source systems to decision-ready outputs. You’ll build and maintain pipelines, model data, stand up dashboards, and integrate systems via APIs. In a team this size, you’ll also get involved in application development - building internal tools with Streamlit, FastAPI, or HTMX that put data directly in the hands of our investment and asset management teams.   \n \n\n\n\n In your first 3 months you’ll have taken ownership of at least one critical pipeline from an external system into Databricks, and built or materially improved a reporting layer used by Fund Management or Asset Management.   \n \n \n \n What you'll do \n\n\n\n\n\n\n\n\n Design, build, and maintain scalable data pipelines in Databricks, ensuring data is reliable, timely, and well-documented. \n\n Own and evolve our Databricks models - define schemas, enforce testing, and keep the warehouse clean. \n\n Automate manual data processes using Python, replacing spreadsheets and ad-hoc workflows with robust, repeatable jobs. \n\n Build performance dashboards and reports in Streamlit and HTMX (FastAPI) that Finance, Asset Management, and Fund Management actually use. \n\n Integrate internal and third-party systems via REST APIs, improving data accessibility across the business. \n\n Champion data quality - implement validation, monitoring, and governance practices that give stakeholders confidence in the numbers. \n\n Collaborate directly with non-technical teams to understand their problems and translate them into data solutions.   \n\n \n \n \n What you'll need \n\n\n\n\n\n\n Strong SQL and Python skills, used daily for pipeline development, data modelling, and automation. \n\n Experience with modern data stack tooling: a cloud data platform (Databricks preferred), and version control (Git/GitHub). \n\n A solid understanding of data modelling, warehousing patterns, and ETL/ELT design. \n\n To be comfortable working with Postgres or similar relational databases. \n\n Clear communication - you can explain a data model to a fund manager and discuss trade-offs with an engineer. \n\n A bias toward shipping: you’d rather get something working and iterate than spend weeks in design.   \n\n \n \n Bonus points for \n\n\n\n\n\n\n Full-stack development experience - particularly with Streamlit, FastAPI, or HTMX. \n\n Experience building and managing REST APIs, including authentication, rate limiting, and documentation. \n\n Familiarity with renewable energy, infrastructure investment, or financial services data. \n\n Experience evaluating and adopting AI/ML tooling to augment engineering workflows.   \n\n \n \n 💚 Why else you'll love it here \n\n\n💰 Wondering what the salary for this role is? Just ask us! On a call with one of our recruiters it's something we always cover as we genuinely want to match your experience with the correct salary. The reason why we don't advertise is because we honestly have a degree of flexibility and would never want salary to be a reason why someone doesn't apply to Octopus - what's more important to us is finding the right octofit! \n\n🎉 Octopus Energy Group is a unique culture. An organisation where people learn, decide, and build quicker. Where people work with autonomy, alongside a wide range of amazing co-owners, on projects that break new ground. We want your hard work to be rewarded with perks you actually care about! We were recently named the  UK's top company to work for , and we ranked in the  top ten in the Sunday Times Best Places to Work 2024 . Our Group CEO, Greg has recorded  a podcast about our culture  and how we empower our people. We’ve also been placed in the  top 10 companies for senior leadership \n\n Our process usually takes up to 4 weeks, but we’ll always do our best to flex around what works for you. Along the way, you’ll chat with our recruitment team and your Recruiter will help you throughout different stages. Got any burning questions before then? Drop us a message at   and we’d love to help! \n\n  \n\n If this sounds like you then we'd love to hear from you. 🚀 \n\n  \n\n Are you ready for a career with us? We want to ensure you have all the tools and environment you need to unleash your potential. Need any specific accommodations? Whether you require specific accommodations or have a unique preference, let us know, and we'll do what we can to customise your interview process for comfort and maximum magic! \n\n  \n\n Studies have shown that some groups of people, like women, are less likely to apply to a role unless they meet 100% of the job requirements. Whoever you are, if you like one of our jobs, we encourage you to apply as you might just be the candidate we hire. Across Octopus, we're looking for genuinely decent people who are honest and empathetic. Our people are our strongest asset and the unique skills and perspectives people bring to the team are the driving force of our success. As an equal opportunity employer, we do not discriminate on the basis of any protected attribute. Our commitment is to provide equal opportunities, an inclusive work environment, and fairness for everyone. \nFind Jobs in United Kingdom on Arbeitnow Transformation and Technology",
+   "posted": "2026-12-15",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 8.1,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "energy data +2.0 (data engineer, etl, sql)",
+    "software +1.5 (python, fastapi, git, rest api)",
+    "assets +0.9 (flexibility)",
+    "skill in title +0.5 (data engineer)",
+    "energy domain +1 (energy, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "data engineer",
+    "etl",
+    "fastapi",
+    "flexibility",
+    "git",
+    "modelling",
+    "python",
+    "rest api",
+    "sql"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "data engineer",
+     "etl",
+     "fastapi",
+     "flexibility",
+     "git",
+     "modelling",
+     "python",
+     "rest api"
+    ],
+    "gaps": [
+     "databricks"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-bess-project-developer-hamburg-91544",
+   "title": "(Senior) BESS Project Developer",
+   "company": "Return",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/return/senior-bess-project-developer-hamburg-91544",
+   "description": "About Return \nReturn is the leading European independent flexibility provider, committed to revolutionizing the energy sector. Headquartered in Amsterdam, with offices in Munich, Hamburg, Berlin, Brussels and Madrid, Return offers innovative, sustainable solutions to store and intelligently manage energy, ensuring power is used efficiently when and where it’s needed most. With a rapidly growing presence across Europe, Return is at the forefront of the energy transition, integrating large-scale battery energy storage systems (BESS) to support grid stability, renewable energy integration, and Europe’s net-zero goals. Driven by a team of experts, Return aims to provide reliable energy storage that powers the future of clean energy. \n Your Impact \nAs a Project Developer, you will take ownership of developing large-scale battery energy storage projects in Germany, taking them from secured project sites through to Ready-to-Build status. With land already secured and grid connection arrangements largely in place, your focus will be on driving the technical, commercial, planning and permitting aspects of project development. You will independently manage key development activities, coordinate internal teams and external partners, and ensure that projects progress efficiently towards successful implementation. \n What you will do \n\n End-to-End Project Development: Independently manage and drive the development of multiple large-scale battery energy storage projects, taking them from secured project sites through to Ready-to-Build status. Take ownership of project progress, deliverables and milestones throughout the development process. \n\n Technical & Planning Development: Assess and further develop the technical and planning-related framework of project sites. This includes evaluating site-specific conditions, coordinating technical requirements and identifying and resolving potential development constraints. \n\n Grid Connection: Coordinate and manage existing grid connection processes in close collaboration with grid operators. Clarify outstanding technical and contractual matters, support the further development of grid connection arrangements and ensure that grid connection requirements are fully integrated into project planning. \n\n Permitting & Planning: Independently manage and drive the required permitting and planning processes, including land-use planning procedures, building permit applications and relevant environmental assessments, in collaboration with public authorities, municipalities and external experts. \n\n Stakeholder Management: Build and maintain strong relationships with grid operators, public authorities, municipalities, landowners, technical planners and other relevant project partners. Represent Return in external meetings and coordination processes, proactively driving open topics towards resolution. \n\n Project Management & Coordination: Manage project timelines, budgets, risks and key milestones. Coordinate external consultants, technical planners, environmental experts and other service providers, ensuring high-quality deliverables and efficient project progress. \n\n Commercial Project Assessment: Evaluate the technical, commercial and regulatory framework of your projects, identify optimization opportunities and prepare business cases, investment proposals and decision-making documents in close collaboration with internal teams. \n\n Cross-functional Collaboration: Work closely with colleagues across engineering, commercial, legal and finance to align technical, commercial and legal requirements and ensure successful project development. \n\n Driving Progress: Proactively identify opportunities and challenges, develop solutions and drive your projects forward with a high level of ownership. Contribute actively to the continuous improvement of our project development processes. \n What you bring \n\nA successfully completed degree in Engineering, Industrial Engineering, Energy Economics, Business Administration, Geography, Environmental Sciences or a comparable field. \n\n Minimum 3 years of relevant professional experience, with a focus on battery energy storage system (BESS) project development \n\nProven experience in managing project development activities independently, ideally including permitting, land-use planning, technical project planning and grid connection processes. \n\nA good understanding of the German energy market and the regulatory and planning framework for renewable energy projects. Knowledge of the technical, commercial and regulatory fundamentals of BESS is a plus. \n\nExperience in coordinating external technical planners, consultants, environmental experts and other project partners. \n\nStrong project management skills, with the ability to manage multiple projects and priorities independently, structure complex topics and consistently drive projects towards defined milestones. \n\nAn entrepreneurial, proactive and hands-on mindset, combined with a high level of ownership, determination and a solution-oriented approach. \n\nExcellent communication and negotiation skills, with the confidence to represent Return externally and build lasting relationships. \n\nExcellent German and good English language skills. \n Why join Return \nAt Return, we don’t just talk about impact, we build it. You’ll join a passionate and skilled team where your contributions help shape real-world solutions and directly support a more sustainable future. Our entrepreneurial and collaborative culture is dedicated to accelerating the energy transition at scale. \n No recruiting \nWe do not work with recruitment agencies or external recruiters for our hiring process. Applications should be submitted directly through our careers page. \nFind more English Speaking Jobs in Germany on Arbeitnow Power Engineering and Environmental Engineering",
+   "posted": "2026-12-15",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.2,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "assets +1.5 (battery, bess, storage, flexibility)",
+    "energy domain +2 (battery, bess, energy)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "battery",
+    "bess",
+    "flexibility",
+    "optimization",
+    "storage"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "battery",
+     "bess",
+     "flexibility",
+     "optimization",
+     "storage"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-thin-film-materials-engineer-inorganic-paris-53450",
+   "title": "Senior Thin-film Materials Engineer (inorganic)",
+   "company": "Rivercell",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/rivercell/senior-thin-film-materials-engineer-inorganic-paris-53450",
+   "description": "The mission \nWe are looking for a Senior Thin-film Materials Engineer to develop and own the inorganic material stack at the heart of Rivercell's platform. \nYou will combine materials science, deposition-process engineering, device physics, and reliability to develop the photoconductor, dielectric layers, and their interfaces as one integrated system. Your objective will be to achieve strong optical switching, reliable high-field operation, and a reproducible fabrication process. \nYou will work hand-in-hand with our microfluidic chip lead, surface scientist, characterization engineer, and assembly team, as well as an interdisciplinary team spanning genetic engineering, AI and software, bio-laboratory automation, optics, electronics, and biology. You will be an integral part of an ambitious and exciting startup project from its inception. \n Key goals \n\nDevelop and optimize a-Si:H and evaluate alternative photoconductive materials, together with dielectric layers and multilayers based on SiNₓ, SiO₂, Al₂O₃, and related materials \n\nTranslate chip-level requirements into specifications for conductivity, ON/OFF ratio, spectral response, capacitance, leakage, breakdown strength, optical transmission, stress, uniformity, and lifetime \n\nOptimize photoconductor properties including dark and illuminated conductivity, response time, absorption, defect density, hydrogen incorporation, thickness, stress, and long-term stability \n\nDevelop and tune PECVD, ALD, sputtering, or related deposition processes for composition, stoichiometry, density, hydrogen content, roughness, thickness uniformity, and process repeatability \n\nEngineer interfaces between the transparent electrode, photoconductor, dielectric stack, and upper surface while minimizing plasma damage, thermal degradation, interfacial defects, and delamination \n\nDesign multilayer architectures that balance voltage distribution, photoconductor switching, capacitance, optical performance, dielectric strength, charge injection, charge trapping, and manufacturability \n\nPlan and execute structured development campaigns with internal laboratories, external cleanrooms, research partners, and equipment vendors \n\nCharacterize and interpret electrical, optical, and structural measurements, including impedance, leakage, breakdown, FTIR, ellipsometry, profilometry, and spectroscopy \n\nInvestigate failure modes such as excessive dark current, insufficient photoconductivity, non-uniform switching, dielectric leakage, breakdown, charge drift, hydrogen loss, stress, pinholes, and process-induced damage \n\nDefine process windows, test structures, material specifications, acceptance criteria, and the roadmap for transfer to scalable fabrication equipment \n  \n  \n Ideal candidate \nYou have a PhD in materials science, applied physics, semiconductor engineering, electrical engineering, microelectronics, or a related field. \nYou have 5+ years of relevant experience developing semiconductor and/or dielectric thin films, including hands-on deposition, characterization, and process optimization. \nYou understand how material properties, interfaces, process conditions, and electrical fields interact at device level. \nYou combine scientific curiosity with an engineering mindset focused on reproducibility, specifications, reliability, and practical execution. \nYou are autonomous, committed, enthusiastic, and comfortable working with a can-do, creative, and challenging mindset. \nYou are rigorous in experiment design, documentation, data interpretation, and communication of uncertainty. \nYou have excellent communication skills and are fluent in English; professional proficiency in French is helpful but not required. \nYou have previous experience in one or more of the following areas: \n\nPECVD, ALD, sputtering, PVD, or related thin-film deposition processes \n\nAmorphous semiconductors, dielectric materials, defect states, carrier transport, charge injection, and charge trapping \n\nElectrical, optical, and structural characterization of multilayer thin-film devices \n\nCleanroom process development, design of experiments, process transfer, or work with external fabrication partners \n\nIntegration of multilayer stacks in microelectronic, photovoltaic, display, MEMS, sensor, or optoelectronic devices \nPlease let us know in your application if you specifically have experience with one or several of the following: \n\nHydrogenated amorphous silicon, TFTs, thin-film photovoltaics, image sensors, photodetectors, or related devices \n\nSiNₓ, SiO₂, Al₂O₃, oxide–nitride multilayers, or high-field dielectric reliability \n\nFTIR, ellipsometry, impedance spectroscopy, C–V, leakage-current, breakdown, or bias-stress measurements \n\nCharge-trapping, dielectric ageing, breakdown statistics, or lifetime modelling \n\nLarge-area uniformity, thick-film deposition, and transfer of recipes between research and industrial tools \n  \n Benefits \n\nOpportunity to work on a cutting-edge project in the field of biotech \n\nOpportunity to join an ambitious team and impactful startup among the first employees \n\nCompetitive salary and equity package \n\nExciting opportunities for personal and professional growth within the team \n  \n Steps \nThroughout the recruiting process, you will meet 4 to 6 team members of Rivercell. \n\nIntroductory call (up to 30mn, videocall) \n\nTechnical interview (up to 90mn) \n\nPerformance interview (up to 90mn, in person) \n\nCulture interview (up to 60mn, in person) \nFind Jobs in France on Arbeitnow System Engineering",
+   "posted": "2026-12-15",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.0,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +1.8 (modelling)",
+    "assets +0.9 (photovoltaic)",
+    "energy domain +1 (hydrogen, photovolta)"
+   ],
+   "flags": [
+    "senior title",
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "modelling",
+    "optimization",
+    "photovoltaic"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "modelling",
+     "optimization",
+     "photovoltaic"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:remote-agentic-software-engineer-erneuerbare-energien-419800",
+   "title": "Agentic Software Engineer (m/w/d) - Erneuerbare Energien",
+   "company": "Allgeier Inovar Gmbh",
+   "location": "Deutschland remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/allgeier-inovar-gmbh/remote-agentic-software-engineer-erneuerbare-energien-419800",
+   "description": "Unser Set-Up \n\nWie baust du ein Produkt, wenn KI-Agenten einen Großteil des Codes schreiben? Bei uns ist das schon Entwicklungsalltag. Unsere Software-Fabrik, also die Plattform, auf der KI-Agenten Arbeitspakete umsetzen, ist im Einsatz. Du übernimmst die technische Verantwortung für ein Produkt im Bereich erneuerbare Energien. Du legst die Architektur fest, übersetzt Anforderungen mit dem Produktmanagement in klare Spezifikationen und entscheidest, welcher Code ins Produkt kommt. \nDabei gestaltest du auch mit, wie wir entwickeln. Wenn ein Agent wiederholt plausiblen, aber fachlich falschen Code liefert, gehst du der Ursache auf den Grund. Gemeinsam mit unserem Core-Team, das die Software-Fabrik verantwortet, verbesserst du Spezifikationen, Regeln und automatisierte Prüfungen, damit derselbe Fehler beim nächsten Arbeitspaket auffällt. \nDu arbeitest mit Claude Code (Agenten, Skills und Hooks), Git-Worktrees und GitHub Actions. Methodisch setzen wir auf Spec-Driven Development, Architecture Decision Records (ADRs) und Contract-first-API-Design mit OpenAPI. \n Dein Aufgabenbereich \n \nDu verantwortest die Zielarchitektur und legst API-Verträge, Teststrategie sowie Coding- und Namenskonventionen fest. Wichtige Architekturentscheidungen hältst du in ADRs fest. \nGemeinsam mit dem Produktmanagement erarbeitest du Spezifikationen und Akzeptanzkriterien, mit denen KI-Agenten eigenständig arbeiten können und deren Umsetzung sich überprüfen lässt. \nDu prüfst und nimmst die Ergebnisse der Agenten ab. Entscheidungen über Berechtigungen und die technische Umsetzung rechtlicher Vorgaben triffst du selbst. \nDu überprüfst regelmäßig die Qualität des Produkts. Deine Erkenntnisse übersetzt du in Arbeitspakete, Regeln oder automatisierte Prüfungen und bringst sie mit dem Core-Team in die Software-Fabrik ein, etwa in den Runner, der die Agenten steuert, in automatisierte Schutzmechanismen (Guards) und in Skills. \nDu bewertest Sicherheitsbefunde rund um Secrets, bekannte Schwachstellen (CVEs) und Risiken in der Software-Lieferkette. \nDu hältst die Beteiligten über den Fortschritt auf dem Laufenden, machst technische Entscheidungen nachvollziehbar und teilst deine Erfahrungen im Team. \n Dein Background \n \nDu hast mehrere Jahre Erfahrung in der Softwarearchitektur oder als Senior Software Developer und bringst fundierte Kenntnisse in Softwarearchitektur und API-Design mit. \nDu kennst dich mit einem modernen Web-Stack im Frontend und Backend aus, etwa mit React und TypeScript sowie Kotlin oder Java mit Spring Boot, .NET, Go oder Node.js. Du kannst Code in deinem Stack sicher lesen und seine Qualität beurteilen. \nDu hast Erfahrung mit REST-APIs, relationalen Datenbanken wie PostgreSQL und containerbasierten Deployments. \nDu hast bereits praktisch mit Coding-Agenten gearbeitet, zum Beispiel mit Claude Code, GitHub Copilot im Agent Mode oder Cursor. \nDu formulierst Anforderungen, Regeln und Akzeptanzkriterien so präzise, dass das Team und die Agenten damit arbeiten können. \nDu gehst bei Reviews systematisch vor, übernimmst Verantwortung für die Qualität und kannst deine Entscheidungen im Team und gegenüber dem Produktmanagement begründen. \nDu bringst Deutschkenntnisse auf C1-Niveau und Englischkenntnisse auf B2-Niveau mit. \nErfahrung mit Spec-Driven Development, etwa mit Spec Kit, Kiro oder OpenSpec, ist ein Plus. \nKenntnisse in der Energiewirtschaft, zum Beispiel in der Marktkommunikation, beim EEG oder bei Redispatch 2.0, sind ebenfalls ein Plus. \n Unser Angebot an dich \n \nTechnische Verantwortung für ein ganzes Produkt und direkter Einfluss darauf, wie wir mit KI-Agenten entwickeln \nEnge Zusammenarbeit mit dem Core-Team und dem Produktmanagement \nSubventionierte Firmenfitness mit EGYM Wellpass \nAttraktives Bikeleasing-Angebot: Dein Wunschfahrrad zu günstigen Konditionen leasen \nIndividuelle Weiterbildungsangebote, mit denen Du dich fachlich und persönlich weiterentwickeln können \nEin umfangreiches Benefitportal mit Aktionen und Vergünstigungen verschiedensten Kategorien (z.B. Auto, Reisen, Technik, Mode, Freizeit, Tickets, Wohnen, Finanzen, usw.) \n Noch Fragen? Melde dich gern bei mir! \nHabibe Hyusein\nTelefon: +49 421 43841 985\nMobil: +49 173 3277155\nMail: English Speaking Jobs in Germany on Arbeitnow Softwarearchitektur KI-Agenten Claude Code pec-Driven Development API-Design OpenAPI React TypeScript Kotlin Java Spring Boot PostgreSQL GitHub Actions Energiewirtschaft KI Erneuerbare Energien",
+   "posted": "2026-12-15",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.2,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +1.2 (postgresql)",
+    "software +1.5 (git, backend)",
+    "energy domain +1 (energie, erneuerbar)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "backend",
+    "git",
+    "postgresql"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "git",
+     "postgresql"
+    ],
+    "gaps": [
+     "java",
+     "go",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "ba:12288-5022374343-S",
+   "refnr": "12288-5022374343-S",
+   "title": "Energy Software Engineer (m/w/d)",
+   "company": "YER",
+   "location": "Karlsruhe, Baden, BADEN_WUERTTEMBERG, DEUTSCHLAND",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022374343-S",
+   "description": "ÜBER UNS Für unseren Kunden, einen innovativen Anbieter digitaler\nLösungen für intelligente Stromnetze, E-Mobilität und eine\nzukunftssichere Energieversorgung, besetzen wir ab sofort folgende\nPosition in Festanstellung: ENERGY SOFTWARE ENGINEER (M/W/D) DEIN\nAUFGABENPROFIL Entwicklung von Softwarelösungen für intelligente\nVerteilnetze. Konzeption von skalierbaren Architekturen und\nCloud-Systemen. Verarbeitung von Energiedaten in Echtzeit. Umsetzung\ntechnischer Projekte von IoT-Geräten bis zum Web-Frontend.\nUnterstützung des datenbasierten Netzmanagements für die\nEnergiewende. DEIN QUALIFIKATIONSPROFIL Mehrjährige Erfahrung in der\nSoftwareentwicklung. Kenntnisse moderner Softwarearchitekturen und\nDesign Patterns. Erfahrung mit Cloud-Plattformen wie AWS, Azure oder\nGCP. Kenntnisse in Datenmodellierung sowie Backend-Technologien.\nErfahrung mit agilen Entwicklungsmethoden wie Scrum oder Kanban.\nDeutschkenntnisse auf mindestens C1-Niveau und verhandlungssichere\nEnglischkenntnisse WIR BIETEN Aktive Mitgestaltung der Energiewende.\nArbeit mit einer der größten Messdatenbasen im deutschen Stromnetz.\n30+1 Urlaubstage. Hybrides Arbeiten mit bis zu drei Remote-Tagen pro\nWoche. Erfolgsbeteiligung sowie Mobilitäts- und Gesundheitsangebote.\nWellpass, Mobilitätsbudget und JobRad-Leasing. INTERESSIERT? Dann\nfreuen wir uns über eine aussagekräftige Bewerbung inkl.\nGehaltsvorstellung und frühestem Eintrittstermin über unser\nOnlineportal.",
+   "posted": "2026-12-15",
+   "source": "Arbeitsagentur",
+   "query": "Energy Software Engineer",
+   "score": 5.1,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +1.2 (energiedaten)",
+    "software +0.9 (backend)",
+    "energy domain +2 (energie, energy, strom)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "asks for German above B1 ('verhandlungssicher')"
+   ],
+   "matched": [
+    "backend",
+    "energiedaten"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitsagentur: Energy Software Engineer"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "energiedaten"
+    ],
+    "gaps": [
+     "aws",
+     "gcp"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:control-system-engineer-munchen-43182",
    "title": "Control System Engineer (m/f/d)",
@@ -1973,224 +2348,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 13,
-   "fetched": 650,
+   "days": 14,
+   "fetched": 700,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 13,
-   "fetched": 644,
+   "days": 14,
+   "fetched": 694,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 13,
-   "fetched": 650,
+   "days": 14,
+   "fetched": 700,
    "good": 3,
    "apply": 2,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 13,
-   "fetched": 18,
+   "days": 14,
+   "fetched": 20,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 13,
-   "fetched": 81,
+   "days": 14,
+   "fetched": 87,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 13,
-   "fetched": 54,
+   "days": 14,
+   "fetched": 58,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 13,
-   "fetched": 572,
+   "days": 14,
+   "fetched": 617,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 13,
-   "fetched": 26,
+   "days": 14,
+   "fetched": 28,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 13,
-   "fetched": 78,
+   "days": 14,
+   "fetched": 85,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 13,
-   "fetched": 635,
+   "days": 14,
+   "fetched": 685,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 13,
-   "fetched": 67,
+   "days": 14,
+   "fetched": 72,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 13,
-   "fetched": 265,
+   "days": 14,
+   "fetched": 286,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 13,
-   "fetched": 37,
+   "days": 14,
+   "fetched": 40,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 13,
-   "fetched": 650,
+   "days": 14,
+   "fetched": 700,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 13,
-   "fetched": 650,
-   "good": 0,
+   "days": 14,
+   "fetched": 700,
+   "good": 1,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 13,
-   "fetched": 266,
+   "days": 14,
+   "fetched": 287,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 13,
-   "fetched": 113,
+   "days": 14,
+   "fetched": 121,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Arbeitnow: latest jobs": {
-   "days": 13,
-   "fetched": 11700,
-   "good": 17,
-   "apply": 7,
+   "days": 14,
+   "fetched": 12600,
+   "good": 23,
+   "apply": 10,
    "last": "2026-12-15"
   },
   "Adzuna: skipped": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: 1KOMMA5°": {
-   "days": 13,
-   "fetched": 4587,
+   "days": 14,
+   "fetched": 4932,
    "good": 7,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: gridX": {
-   "days": 13,
-   "fetched": 13,
+   "days": 14,
+   "fetched": 14,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: TWAICE": {
-   "days": 13,
-   "fetched": 39,
+   "days": 14,
+   "fetched": 42,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: Entrix": {
-   "days": 13,
-   "fetched": 141,
+   "days": 14,
+   "fetched": 153,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: Node Energy": {
-   "days": 13,
-   "fetched": 52,
+   "days": 14,
+   "fetched": 56,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: enspired": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: reLi Energy": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: Enpal": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: Tibber": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: Octopus Energy": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Company: Statkraft": {
-   "days": 13,
-   "fetched": 1094,
+   "days": 14,
+   "fetched": 1182,
    "good": 8,
    "apply": 4,
    "last": "2026-12-15"
   },
   "Company: Modelon": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-15"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 13,
+   "days": 14,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -2219,7 +2594,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energiesystemmodellierung",
-   "count": 1,
+   "count": 2,
    "error": null
   },
   {
@@ -2237,7 +2612,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 46,
+   "count": 45,
    "error": null
   },
   {
@@ -2249,7 +2624,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energiemanagement Python",
-   "count": 6,
+   "count": 7,
    "error": null
   },
   {
@@ -2261,7 +2636,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Data Scientist Energie",
-   "count": 4,
+   "count": 5,
    "error": null
   },
   {
@@ -2315,7 +2690,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 356,
+   "count": 345,
    "error": null
   },
   {
