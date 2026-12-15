@@ -1,6 +1,165 @@
 {
- "updated": "2026-12-14T06:40+00:00",
+ "updated": "2026-12-15T03:19+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:control-system-engineer-munchen-43182",
+   "title": "Control System Engineer (m/f/d)",
+   "company": "Phlair",
+   "location": "München",
+   "url": "https://www.arbeitnow.com/jobs/companies/phlair/control-system-engineer-munchen-43182",
+   "description": "🌍 Shape the Future of Climate Tech with Phlair! \n Fossil fuels have powered our economy for decades—at the cost of pollution and a changing climate. At Phlair, we’re reversing that equation. With our cost-efficient, scalable electrochemical Direct Air Capture (DAC) technology, we pull CO₂ from the air to either store it permanently or repurpose it into CO₂-negative chemicals. Join us in enabling a carbon-negative future. \n \n🚀 Why We’re Different? \n One core technology, many applications. Our hydrolyzer stack turns electricity and simple salts into acid and base. The same stack can recycle industrial waste streams or capture CO₂ from the air, backed by partners like Frontier Climate , Stripe and Shopify . \n A platform, not a one-off. We're building standardized systems around our stacks and bringing them to the industries where they create the most value, together with early partners and customers. \n Real hardware, early stage. What you build doesn't stay in a slide deck. It runs on our test benches and pilot plant in Ismaning, and you help shape where the technology goes next. \n \n 🛠️ Your Mission at Phlair \nAs a Controls System Engineer at Phlair, you will own the automation architecture, functional safety, and commissioning of our electrochemical test benches and pilot plants end-to-end, bridging the gap between P&IDs, electrical hardware, and modular PLC software. \n\n Control System Architecture & PLC Engineering: Architect, program, and maintain scalable, object-oriented PLC applications (IEC 61131-3, Structured Text) on Beckhoff TwinCAT 3. \n\n Process Safety & HAZOP Participation: Actively participate in HAZOP studies and risk assessments for chemical/electrochemical process systems, translating safety requirements into control-reliable functional safety architectures \n\n Instrumentation & Field Network Topology: Specify, integrate, and commission process instrumentation, valves, pumps, and VFDs across industrial fieldbuses (EtherCAT, Profinet, Modbus TCP, IO-Link, CAN). \n\n Electrical Engineering & Cabinet Design: Derive I/O lists and electrical schematics (EPLAN or similar) directly from P&IDs; oversee or execute control cabinet builds and rebuilds in compliance with german norms \n\n End-to-End Commissioning & Troubleshooting: Lead loop checks, FAT/SAT, and plant start-ups diagnosing issues hands-on from the terminal block with a multimeter and oscilloscope up to the PLC variable. \n\n Software Standardization & Data Connectivity: Expand our reusable PLC standard libraries, automated test frameworks (TcUnit, desktop simulation), and TwinCAT HMI interfaces, while exposing plant telemetry via OPC UA / ADS to our time-series data stack. \n \n 🥼 What You Bring to the Team \n\n Education: Bachelor’s or Master’s degree in Electrical Engineering, Automation Engineering, Mechatronics, Process Engineering, or an equivalent technical qualification (e.g., Staatlich geprüfte:r Techniker:in / Meister:in ) backed by strong hands-on engineering experience. \n\n PLC & Software Architecture: 2+ years of practical experience in IEC 61131-3 programming , ideally Beckhoff TwinCAT 3 , with a strong emphasis on modular, reusable code and Git version control. \n\n Functional Safety & Electrical Standards: Working knowledge of machine and process safety standards. \n\n Electrical Schematics & Hands-On Diagnostics: Ability to read and create circuit diagrams (EPLAN is a strong plus) and confidently use diagnostic tools (multimeters, oscilloscopes) during cabinet builds and commissioning. \n\n HMI / SCADA: Experience designing operator-friendly screens in TwinCAT HMI or similar. \n\n Commissioning Track Record: Hands-on experience taking process plants, energy systems, or complex test rigs through loop checks, FAT, and SAT. \n\n Languages: Fluent in English or German (with working proficiency in the other). \n \n 💡Great to have, but optional \n\n Electrical Qualification: Formal qualification as an Elektrofachkraft (EFK). \n\n Process & Electrochemical Domain: Direct experience automating chemical process plants, electrolyzers, fuel cells, or high-temperature thermal systems. \n\n Data & Scripting: Familiarity with ~~Python,~~ OPC UA, MQTT, time-series databases (InfluxDB), Docker, or Grafana for telemetry and test-data pipelines. \n\n Agile / R&D Environment: Experience building first-of-a-kind prototypes or greenfield pilot plants in a fast-paced startup or R&D setting. \n \n 🏭 How we work at Phlair \n\n Onsite & Collaborative : Our offices in Ismaning, Germany, house our pilot plant, where we work physically on our product every day. The team collaborates closely in the office, five days a week. \n\n Main Hub & Expansion : Our primary location is in Munich (Ismaning) \n\n Independent & Entrepreneurial – you own a bench end to end: from I/O list and cabinet to code and commissioning \n\n Builder & Precise – you turn P&IDs and requirements into working, reliable systems \n\n Hands-on – as comfortable with a multimeter at the test bench as with code \n\n Safety-minded & documented – no shortcuts on safety, and every bench, cabinet and code change documented so others can take over \n\n Agency and Urgency – you own outcomes, not tasks; where you see a way to help or improve the company beyond your own work, you step in. \n \n 🌱 What We Offer? \n\n Competitive salary and stock options to share in the company’s success \n\n 30 vacation days , including 2 days of recreational leave \n\n Public transport pass for all of Germany \n\n Relocation support to help you settle into Munich \n\n Fitness and wellness benefits to keep you at your best \n\n Fresh team lunches , prepared by our amazing chef, Amelie \n\n Direct leadership access to our CEO, CTO, and CSO \n \n 🔗 Learn more about Phlair \n\n Our Mission, Vision and Team \n\n Phlair Secures Frontier’s First Electrochemical DAC Deal \n\n Technology Behind Phlair \n\n The Future of DAC \n------ \n Not ticking every box? No problem. We value potential and are open to considering a combination of education and experience instead of strictly following the listed requirements. If you believe you're a good fit for the role, even if your background differs slightly, please feel free to explain and highlight your key spikes in your career in your application. \n We are committed to build a high-performing team where people feel a strong sense of care, can be their selves, and are able to reach their full potential. If there’s anything we can do to make our hiring process more accessible or to better support you, please let us know, we’re happy to accommodate. \nFind more English Speaking Jobs in Germany on Arbeitnow Engineering",
+   "posted": "2026-12-14",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.0,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "energy data +1.2 (time-series)",
+    "software +1.5 (python, git, docker)",
+    "energy domain +1 (energy, energy system)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "mentions visa or relocation support"
+   ],
+   "matched": [
+    "docker",
+    "git",
+    "python",
+    "simulation",
+    "time-series"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "docker",
+     "git",
+     "python",
+     "simulation",
+     "time-series"
+    ],
+    "gaps": [
+     "scada",
+     "opc ua"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:software-developer-munich-444454",
+   "title": "Software Developer (w/m/d)",
+   "company": "Südvolt GmbH",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/sudvolt-gmbh/software-developer-munich-444454",
+   "description": "Die Südvolt GmbH, ein innovatives mittelständisches Unternehmen in München, unterstützt aktiv die Energiewende durch die Vernetzung und Steuerung dezentraler Energieerzeuger in einem virtuellen Kraftwerk. Dieses Netzwerk ermöglicht es, flexibel auf Schwankungen im Stromnetz zu reagieren und Regelenergie bereitzustellen. Unsere Prozesse laufen auf selbst entwickelten Fachanwendungen, vom Energiehandel über Abrechnung und Stammdaten bis zur internen Steuerung. Für deren Weiterentwicklung und Betreuung suchen wir Verstärkung. \nWir suchen: Software Developer (w/m/d) \nDeine Aufgaben: \n\nWeiterentwicklung unseres Anwendungsportfolios: Du entwickelst unsere internen Fachanwendungen für Energiehandel, Regelenergie, Abrechnung und Unternehmenssteuerung weiter, von der Anforderung der Fachabteilung bis zum produktiven Betrieb. Dabei hast du großen Gestaltungsspielraum. \n\nFull-Stack-Entwicklung: von Backend-Diensten bis zur Oberfläche, alles aus einer Hand. \n\nDatenmodelle und Schnittstellen: Entwicklung und Pflege unserer PostgreSQL-Datenbank und REST-Schnittstellen zwischen unseren Diensten sowie Anbindung externer Partner und Schnittstellen im Energiemarkt. \n\nBetrieb in der Cloud: Deployment, Überwachung und Fehleranalyse unserer containerisierten Anwendungen. \n\nQualität und Sicherheit: Automatisierte Tests, Code-Reviews, Security-Scans und regelmäßige Aktualisierung von Abhängigkeiten. \n\nZusammenarbeit und Dokumentation: Enge Abstimmung mit unseren Fachabteilungen und nachvollziehbare Dokumentation deiner Lösungen. \nDein Profil: \n\nEinschlägige Berufserfahrung in der Software-Entwicklung, davon idealerweise mehrere Jahre mit Verantwortung für Webanwendungen im produktiven Betrieb \n\nSehr gute Kenntnisse in TypeScript und React, idealerweise mit Next.js oder einem vergleichbaren Full-Stack-Framework \n\nFundierte Programmierkenntnisse in Python für Backend-Dienste \n\nSicherer Umgang mit PostgreSQL inklusive Datenmodellierung \n\nPraxiserfahrung mit Docker, Kubernetes und CI/CD-Pipelines \n\nErfahrung mit automatisierten Tests (Unit, Integration, End-to-End) \n\nFähigkeit, in deutscher und englischer Sprache verständlich zu kommunizieren \n\nVon Vorteil: Erfahrung mit Datenorchestrierung (z. B. Prefect) und Interesse an der Energiewirtschaft \nWas wir bieten: \n\nEchte Verantwortung: Deine Anwendungen sind jeden Tag im Einsatz, und du siehst direkt, was deine Arbeit bewirkt \n\nGroßer Gestaltungsspielraum bei Architektur, Technologien und Arbeitsweise \n\nEin moderner Technologie-Stack und KI-gestützte Entwicklungswerkzeuge im täglichen Einsatz \n\nSinnvolle Arbeit an der Energiewende, mitten im Strommarkt \n\nKurze Entscheidungswege, flache Hierarchien und ein wertschätzendes Team \n\nIndividuelle Weiterbildungsmöglichkeiten und Raum, neue Technologien und Ansätze auszuprobieren \n\nAnteilig mobiles Arbeiten nach Absprache möglich \nKlingt nach dir?\nBewerbe dich einfach über den Button auf dieser Seite. Wir melden uns schnell bei dir. \nInformationen zur Verarbeitung deiner personenbezogenen Daten im Rahmen des Bewerbungsverfahrens findest Du in unseren Datenschutzhinweisen unter: suedvolt.de/datenschutz\n \n#softwareentwicklung // #virtuelleskraftwerk // #regelenergie // #energiewirtschaft \nFind more English Speaking Jobs in Germany on Arbeitnow Software Development",
+   "posted": "2026-12-14",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.2,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +1.2 (postgresql)",
+    "software +1.5 (python, docker, kubernetes, ci/cd)",
+    "energy domain +2 (energie, kraftwerk, strom)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "backend",
+    "ci/cd",
+    "docker",
+    "kubernetes",
+    "postgresql",
+    "python"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "ci/cd",
+     "docker",
+     "kubernetes",
+     "postgresql",
+     "python"
+    ],
+    "gaps": [
+     "kubernetes",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-mechanical-engineer-design-simulation-darmstadt-377899",
+   "title": "Senior Mechanical Engineer – Design & Simulation (f/m/d)",
+   "company": "Focused",
+   "location": "Darmstadt, DE",
+   "url": "https://www.arbeitnow.com/jobs/companies/focused/senior-mechanical-engineer-design-simulation-darmstadt-377899",
+   "description": "About Focused Energy \nFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry, we are scaling rapidly across multiple geographies. \nBased in Germany and the US, we have brought together the top scientific and engineering minds using proven technologies to unlock fusion power at commercial scale. Focused Energy is working to realize game-changing scientific innovation that promises to deliver a clean, sustainable and abundant source of power globally. \n \nYour Role \nFocused Energy is advancing the DINERWA project, a BMFTR-funded initiative focused on maximizing the service life of the reactor chamber's first wall. The first wall carries the heaviest loads in the reactor, from fast neutrons, charged particles, and X-ray radiation, and its performance is central to our chamber-wall roadmap. We are looking for a Senior Mechanical Engineer to provide dedicated finite element analysis and simulation capacity for the project's final phase. This role will own structural, thermal, and thermo-mechanical-shock analysis of first-wall components, from pre-conceptual design input through to final reports, and will help determine whether our deliverables and the second first-wall mock-up land on schedule. \nThis is a hands-on, high-ownership position. Fusion-specific thermal and radiation loading has little precedent, so you will apply real engineering judgment to combine simulation methods and reconcile model predictions with physical high-heat-flux test data. You will work directly with the DINERWA Technical Coordination Lead, the Project Lead, our Chief Engineer, Contractors, and you will be the go-to expert for first-wall FEA across the project. \n \nWhat You'll Do \n\nOwn structural, thermal, and thermo-mechanical-shock finite element analysis of first-wall components using ANSYS Mechanical and Thermal and LS-DYNA. \n\nLead pre-conceptual design of first-wall components based on simulation findings, and own the analysis methodology, modelling assumptions, and design recommendations. \n\nCalculate dynamic temperature distributions across the first wall under X-ray and ion radiation. \n\nDeliver reports, including first-wall damage assessment by power plant output, thermo-mechanical modeling of the FPP2 first-wall concept, mechanical concept analysis of the FPP2 reactor, assessment of the second first-wall mock-up, and evaluation of HELOKA high-heat-flux test results. \n\nBuild CAD representations of first-wall design concepts in Autodesk Inventor. \n\nReview and challenge calculations and mock-up drawings rigorously before they are used in the project. \n\nInterpret high-heat-flux and HELOKA test results against simulation predictions to refine first-wall design concepts. \n\nTake every FEA output used in a DINERWA deliverable through the project's independent peer-review process with the chief engineer. \n\nKeep the Technical Coordination Lead and Project Lead informed of progress and risk against the deliverable schedule, and escalate design-concept trade-offs as needed. \n \nWho You Are \n\nYou hold a degree in Mechanical Engineering or a closely related field, and bring several years of professional experience in finite element analysis. \n\nYou have hands-on expertise with ANSYS Mechanical and Thermal, and ideally with LS-DYNA for thermo-mechanical shock simulation. \n\nYou are proficient in CAD design with Autodesk Inventor, or a comparable tool, and can translate analysis results into design concepts. \n\nYou understand structural mechanics, heat transfer, and thermo-mechanical behavior of materials, and ideally radiation-damage effects or high-heat-flux loading. \n\nYou have experience interpreting experimental data and reconciling it with simulation results. \n\nYou work independently, own your conclusions, and stand behind them through peer review rather than waiting for direction. \n\nYou communicate complex technical results clearly, both in writing and in discussion, and can produce deliverable-quality technical reports on your own. \n\nYou are comfortable engaging external partners, reviewing subcontractor work critically but constructively, and keeping stakeholders informed without being asked. \n\nYou are fluent in English, German is a plus. \n\nComfortable working in a collaborative, international project environment. \n \nWhat We Offer \n\nInnovative Technology & Mission: Be part of a cutting-edge company working on groundbreaking research in clean energy and scientific discovery. \n\nCareer Development: We invest in our people. This is an opportunity to join an early, growing company at the forefront of new technology, where you’ll have the opportunity to develop and grow your career. \n\nCollaborative Culture: Work with great people in a dynamic, international environment with top-tier scientists, engineers and professionals passionate about solving global challenges. \n\nOwnership: Take ownership from day 1 and drive impact by making decisions, solving challenges and shaping the future of our company. \n\nYour Success is our Success: We offer a competitive salary and company ownership in the form of stock options, giving you a direct stake in our success and ownership in what we build together. \n\nVacation Days: We support your work-life-balance by granting you 30 days of vacation per year. \n\nSnacks and Drinks: Our office fridges are never empty. Enjoy our healthy snacks and drinks. Our Darmstadt office even offers a canteen with delicious lunch options daily. \n\nRetirement Plan: If you decide for a private pension plan, we will finance 20% on top of your monthly contributions, plus loyalty incentives. \n\nEquipment: We offer state-of-the-art Windows or Apple Laptops. In addition, you will receive a keyboard, mouse and headset so you are fully equipped from day 1. \n\nEvents: We organize regular events to foster team bonding, encourage collaboration, and build a strong, supportive company culture. Connect with colleagues across departments, share ideas, and have fun together, both in and outside of the workplace. \n\nMobility with NAVIT: We partner with NAVIT to support your flexible commuting needs whether it’s a public transportation ticket, taxi rides or car-sharing you choose what fits your lifestyle. \n\nFitness with Wellhub: We care about your health. Get access to a wide range of gyms, fitness studios and wellness services across Europe through our partnership with Wellhub. \n  \n\nFocused Energy is an equal opportunity employer committed to creating an inclusive environment. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status. \nPursuant to the San Francisco Fair Chance Ordinance, Focused Energy will consider for employment qualified applicants with arrest and conviction records. \nCompensation offered will be determined by factors such as location, level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, benefits.  \nFind Jobs in Germany on Arbeitnow Engineering",
+   "posted": "2026-12-14",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.0,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +3.0 (simulation, modelling, modeling)",
+    "skill in title +0.5 (simulation)",
+    "energy domain +1 (energy, power plant)"
+   ],
+   "flags": [
+    "senior title",
+    "check location, not recognised"
+   ],
+   "matched": [
+    "modeling",
+    "modelling",
+    "simulation"
+   ],
+   "found": "2026-12-15",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "modeling",
+     "modelling",
+     "simulation"
+    ],
+    "gaps": [
+     "go",
+     "ansys"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:senior-ma-business-analyst-berlin-396011",
    "title": "Senior M&A Business Analyst (m/f/d)",
@@ -1814,228 +1973,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 12,
-   "fetched": 600,
+   "days": 13,
+   "fetched": 650,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 12,
-   "fetched": 594,
+   "days": 13,
+   "fetched": 644,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 12,
-   "fetched": 600,
+   "days": 13,
+   "fetched": 650,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 12,
-   "fetched": 17,
+   "days": 13,
+   "fetched": 18,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 12,
-   "fetched": 75,
+   "days": 13,
+   "fetched": 81,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 12,
-   "fetched": 50,
+   "days": 13,
+   "fetched": 54,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 12,
-   "fetched": 526,
+   "days": 13,
+   "fetched": 572,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 12,
-   "fetched": 24,
+   "days": 13,
+   "fetched": 26,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 12,
-   "fetched": 72,
+   "days": 13,
+   "fetched": 78,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 12,
-   "fetched": 585,
+   "days": 13,
+   "fetched": 635,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 12,
-   "fetched": 63,
+   "days": 13,
+   "fetched": 67,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 12,
-   "fetched": 244,
+   "days": 13,
+   "fetched": 265,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 12,
-   "fetched": 34,
+   "days": 13,
+   "fetched": 37,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 12,
-   "fetched": 600,
+   "days": 13,
+   "fetched": 650,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 12,
-   "fetched": 600,
+   "days": 13,
+   "fetched": 650,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 12,
-   "fetched": 245,
+   "days": 13,
+   "fetched": 266,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 12,
-   "fetched": 105,
+   "days": 13,
+   "fetched": 113,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Arbeitnow: latest jobs": {
-   "days": 12,
-   "fetched": 10800,
-   "good": 14,
-   "apply": 6,
-   "last": "2026-12-14"
+   "days": 13,
+   "fetched": 11700,
+   "good": 17,
+   "apply": 7,
+   "last": "2026-12-15"
   },
   "Adzuna: skipped": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: 1KOMMA5°": {
-   "days": 12,
-   "fetched": 4231,
+   "days": 13,
+   "fetched": 4587,
    "good": 7,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: gridX": {
-   "days": 12,
-   "fetched": 12,
+   "days": 13,
+   "fetched": 13,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: TWAICE": {
-   "days": 12,
-   "fetched": 36,
+   "days": 13,
+   "fetched": 39,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: Entrix": {
-   "days": 12,
-   "fetched": 129,
+   "days": 13,
+   "fetched": 141,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: Node Energy": {
-   "days": 12,
-   "fetched": 48,
+   "days": 13,
+   "fetched": 52,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: enspired": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: reLi Energy": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: Enpal": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: Tibber": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: Octopus Energy": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: Statkraft": {
-   "days": 12,
-   "fetched": 1006,
+   "days": 13,
+   "fetched": 1094,
    "good": 8,
    "apply": 4,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Company: Modelon": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 12,
+   "days": 13,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-14"
+   "last": "2026-12-15"
   }
  },
  "health": [
@@ -2048,7 +2207,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 49,
+   "count": 50,
    "error": null
   },
   {
@@ -2078,7 +2237,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 44,
+   "count": 46,
    "error": null
   },
   {
@@ -2096,7 +2255,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Data Engineer",
-   "count": 49,
+   "count": 50,
    "error": null
   },
   {
@@ -2108,7 +2267,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Batteriespeicher Software",
-   "count": 20,
+   "count": 21,
    "error": null
   },
   {
@@ -2132,13 +2291,13 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 20,
+   "count": 21,
    "error": null
   },
   {
    "source": "Arbeitsagentur",
    "label": "Absolvent Energietechnik",
-   "count": 9,
+   "count": 8,
    "error": null
   },
   {
@@ -2156,7 +2315,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 352,
+   "count": 356,
    "error": null
   },
   {
@@ -2174,7 +2333,7 @@
   {
    "source": "Company",
    "label": "Entrix",
-   "count": 11,
+   "count": 12,
    "error": null
   },
   {
@@ -2216,7 +2375,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 85,
+   "count": 88,
    "error": null
   },
   {
