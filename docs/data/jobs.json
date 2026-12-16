@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-15T23:41+00:00",
+ "updated": "2026-12-16T11:19+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:senior-quantitative-modeller-developer-stochastic-simulations-in-power-markets-dusseldorf-munich-187991",
+   "title": "Senior Quantitative Modeller/Developer - Stochastic Simulations in Power Markets",
+   "company": "Baringa",
+   "location": "Dusseldorf; Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/baringa/senior-quantitative-modeller-developer-stochastic-simulations-in-power-markets-dusseldorf-munich-187991",
+   "description": "<div class=\"content-intro\"><p><strong>*Keeping recruitment human - </strong>Baringa’s offices are closed over the festive period and reopen on 4 January, so it may take us a little longer than usual to respond. We value the time you invest in considering a career with Baringa and believe your experience deserves thoughtful, human consideration.</p>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\">About Baringa&nbsp;</span></h3>\n<p>Baringa is a global consulting firm that partners with leaders to drive change and create value. With deep industry expertise, and enabled by advanced technology, the firm helps clients to deliver with greater confidence and certainty. With over 2,000 people across the UK, Europe, North America, Asia and Australia, the firm combines global insight with local understanding.</p>\n<p>The firm works across energy and resources, financial services, government and public sector, consumer products and retail, pharmaceuticals and life sciences, manufacturing, and technology, media and telecoms, with capabilities spanning strategy, transformation and operational excellence – all powered by advanced technology, data, AI and digital innovation.</p>\n<p>Clients value Baringa’s collaborative approach and the way its teams integrate seamlessly – all working with a shared understanding of what matters most. The firm is known for its kind, curious experts who listen closely and care deeply about client success as they help clients transform energy markets, modernise financial platforms, expand telecoms and digital networks through advanced data analytics, enable digital services in government, and unlock growth in consumer sectors.</p>\n<p>Certified as a&nbsp;<em>Great Place to Work </em>around the world, Baringa has been recognised by the <em>Financial Times </em>in 22 categories of its UK Leading Management Consultants rankings, and by <em>Forbes </em>for four consecutive years as one of the World’s Best Management Consulting Firms.</p></div><h2><span style=\"font-family: helvetica, arial, sans-serif; color: rgb(0, 53, 142);\"><span data-contrast=\"none\">Our Energy Products practice are looking for an experienced </span></span><span style=\"font-family: helvetica, arial, sans-serif; color: rgb(0, 53, 142);\"><span data-contrast=\"none\">Senior Quantitative Modeller/Developer</span></span><span style=\"font-family: helvetica, arial, sans-serif; color: rgb(0, 53, 142);\"><span data-contrast=\"none\"> to join the team&nbsp; - Stochastic Simulations in Power Markets.</span>&nbsp;</span></h2>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">The CORAL team within our Energy Products practice develops the modelling platform that underpins Baringa's market analysis, valuation, and optimisation capabilities across European energy markets. We build production-grade software used by our consultants, analysts, SaaS developers, and clients to model power markets, simulate market prices, optimise assets, and deliver long-term market insights.<br>Our work spans statistical and stochastic models, optimisation, internal/external data, and AI-enabled tooling. We combine software engineering, quantitative methods, and energy market expertise to create scalable solutions that support both advisory engagements and productised offerings across Baringa globally.<br>As our modelling capabilities continue to expand, we are looking for an experienced quantitative modeller to lead the development and evolution of our stochastic simulation framework and associated market modelling methodologies.</span></span></p>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">What you will be doing</span></span></h3>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Drive the design, development, calibration, and validation of Baringa's stochastic simulation models across power, gas, LNG, and other commodity markets. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Develop advanced modelling methodologies including mean-reverting jump diffusion (MRJD), two-factor, and multi-factor stochastic models. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Improve the representation of commodity price behaviour, volatility, market regimes, and structural market change within our modelling framework. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Combine liquid horizon market data with Baringa's long-term fundamental market outlooks to create stochastic simulations that are consistent with our scenario-based simulations. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Research and implement new quantitative approaches for modelling uncertainty, asset valuation, risk assessment, and market behaviour. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Work closely with market modelling specialists, advisory teams, and clients to ensure models remain relevant, credible, and aligned with commercial decision-making. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Partner with software engineers to ensure modelling methodologies are implemented as robust, maintainable, and scalable production software. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Drive model calibration, validation, benchmarking, and ongoing performance monitoring. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Communicate complex quantitative concepts clearly to technical, commercial, and executive audiences. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"34\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Contribute to Baringa's thought leadership in quantitative energy market modelling and stochastic simulation.</span></span></li>\n</ul>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\">&nbsp;</span><br><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Your skills and experience</span></span></h3>\n<p><strong><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Essential</span></span></strong></p>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Significant experience developing and applying stochastic simulation models within power, gas, commodity, or financial markets. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Strong understanding of one-factor, two-factor, and multi-factor stochastic processes and their practical application. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Experience designing, calibrating, validating, and maintaining quantitative models used in commercial environments. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Knowledge of European power markets, trading, and market fundamentals. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Understanding of spot, futures, OTC, and derivative markets and their application to valuation and risk analysis. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Experience integrating market data and statistical techniques into practical forecasting, valuation, or simulation frameworks. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Strong programming skills in Python, including development of maintainable production-quality code. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Familiarity with software engineering best practices including testing, version control, code review, and collaborative development. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Ability to explain complex modelling concepts to both technical and non-technical audiences. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Strong stakeholder management skills and experience working across modelling, advisory, engineering, and client-facing teams. </span></span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">MSc or PhD in Quantitative Finance, Physics, Mathematics, Statistics, Econometrics, Engineering, Computer Science, or a closely related quantitative discipline.</span></span></li>\n</ul>\n<p><strong><span style=\"font-family: helvetica, arial, sans-serif;\">Desirable</span></strong></p>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\">Experience modelling multiple commodities including power, renewables, gas, LNG or carbon.</span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\">Experience with option pricing, risk analytics, portfolio valuation, or trading analytics. </span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\">Experience developing economic scenario generators, stochastic forecasting frameworks, or Monte Carlo-based simulation platforms. This aligns particularly well with backgrounds such as energy trading analytics and scenario generation. </span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\">Experience applying machine learning or statistical learning techniques alongside traditional stochastic modelling approaches. </span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\">Experience taking quantitative research from prototype through to production implementation. </span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\">Exposure to asset valuation, structured transactions, risk management, or energy trading. </span></li>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"35\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\">Experience mentoring or leading other quantitative analysts and modellers.&nbsp;</span></li>\n</ul>\n<p>&nbsp;</p>\n<h2><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">What a career at Baringa will give you</span>&nbsp;</span></h2>\n<h3><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\"><span style=\"color: rgb(0, 53, 142);\">Putting</span> </span><span data-contrast=\"none\"><span style=\"color: rgb(208, 0, 111);\">People</span> </span><span style=\"color: rgb(0, 53, 142);\"><span data-contrast=\"none\">First.</span> </span></span></h3>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Baringa is a People First company and wellbeing is at the forefront of our culture. We recognise the importance of work-life balance and flexible working and provide our staff amazing benefits. Some of these benefits include:</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559738&quot;:200,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></span></h3>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"33\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Generous Annual Leave Policy:</span><span data-contrast=\"none\"> We recognise everyone needs a well-deserved break. We provide our employees with 5 weeks of annual leave, fully available at the start of each year. In addition to this, we have introduced our 5-Year Recharge benefit which allows all employees an additional 2 weeks of paid leave after 5 years continuous service.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559685&quot;:1320,&quot;335559738&quot;:200,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></span></li>\n</ul>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"33\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Flexible Working:</span><span data-contrast=\"none\"> We know that the ‘ideal’ work-life balance will vary from person to person and change at different stages of our working lives. To accommodate this, we have implemented a hybrid working policy and introduced more flexibility around taking unpaid leave.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559685&quot;:1320,&quot;335559738&quot;:200,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></span></li>\n</ul>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"33\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Corporate Responsibility Days:</span><span data-contrast=\"none\"> Our world is important to us, so all our employees get 3 every year to help social and environmental causes and increase our impact on the communities that mean the most to us.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559685&quot;:1320,&quot;335559738&quot;:200,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></span></li>\n</ul>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"33\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Wellbeing Fund:</span><span data-contrast=\"none\"> We want to encourage all employees to take charge and prioritise their own wellbeing. We’ve introduced our annual People Fund to support this by offering every individual a fund to support and manage their wellbeing through an activity of their choice.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559685&quot;:1320,&quot;335559738&quot;:200,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></span></li>\n</ul>\n<ul>\n<li style=\"font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"33\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"5\" data-aria-level=\"1\"><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Profit Share Scheme:</span><span data-contrast=\"none\"> All employees participate in the Baringa Group Profit Share Scheme so everyone has a stake in the company’s success.</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559685&quot;:1320,&quot;335559738&quot;:200,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></span></li>\n</ul>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\" data-contrast=\"none\">Diversity and Inclusion</span></h3>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">We are proud to be an Equal Opportunity Employer. We believe that creating an environment where everyone feels a sense of belonging is central to our culture and that diversity is paramount to driving creativity, innovation, and value for our clients and for our people.</span>&nbsp;</span></p>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\" data-contrast=\"none\">An award-winning workplace</span></h3>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">You can be a part of our ‘Great Place to Work’ – with our commitment to women and well-being in the workplace for all. </span><a href=\"https://www.baringa.com/en/impact/awards/\"><span data-contrast=\"none\">Click here</span></a><span data-contrast=\"none\"> to see some of our recent awards and how we’ve achieved this.</span>&nbsp;</span></p>\n<h3><span style=\"color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Using business as a force for good.</span>&nbsp;</span></h3>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">We maintain high standards of environmental performance and transparency, which can be seen through our commitment to Net Zero with our SBTI-verified Scope 1, 2 and 3 emissions reduction targets and our support of the Better Business Act. We report our progress publicly and ensure that we are also externally assessed and scored through organisations like CDP and EcoVadis - helping us to continually identify where we can improve.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559738&quot;:200,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span></span></p>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\" data-contrast=\"none\">We have a long legacy of supporting the communities in which we work, and offer a variety of ways to contribute, by putting people first and creating impact that lasts. Our Corporate Social Responsibility (CSR) agenda is about giving back to the communities in which we live and work by sharing our skills, talent and time. In essence, we aim to empower and encourage everyone in the firm to contribute to the things we care about, and support registered charities and organisations with a clear social or environmental purpose to increase the positive impact they can have.</span></p>\n<p>&nbsp;</p><div class=\"content-conclusion\"><h3><span style=\"color: rgb(208, 0, 111); font-family: helvetica, arial, sans-serif;\" data-teams=\"true\">Join us</span></h3>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\" data-teams=\"true\">All applications received will be reviewed by a member of our Talent Acquisition team. We never rely solely on automated screening or AI tools to make hiring decisions. Your application will be considered for employment without regard to race, ethnicity, religion, gender, gender identity or expression, sexual orientation, nationality, disability, age, faith or social background. We do not filter applications by university background and encourage those who have taken alternative educational and career paths to apply. We would like to actively encourage applications from those who identify with less represented and minority groups. We operate an inclusive recruitment process, ensuring reasonable adjustments where needed. Please contact a member of our Recruitment Team to discuss further.</span></p>\n<p>&nbsp;</p>\n<h3><span style=\"color: rgb(208, 0, 111); font-family: helvetica, arial, sans-serif;\" data-teams=\"true\">Baringa Privacy Notices</span></h3>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>For UK &amp; EU</strong></span></p>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\">Your personal data will be retained by Baringa for up to two years, in accordance with our <a href=\"https://www.baringa.com/globalassets/careers/dp-004-ukrpn---uk-recruitment-privacy-notice-pdf.pdf\">UK Recruitment Privacy Notice / </a><a href=\"https://www.baringa.com/globalassets/careers/dp-005-eurpn---eu-recruitment-privacy-notice-pdf.pdf\">EU Recruitment Privacy Notice</a>, to evaluate your application and meet our legal and reporting obligations. In line with the General Data Protection Regulation (GDPR), you have the right to request access to, rectification, or erasure (subject to legal limitations) of your personal data. For more information, please contact us at <a ----------\n<p><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>For the USA</strong></span></p>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\">Your personal data may be retained by Baringa for up to two years, as outlined in our&nbsp;<a href=\"https://www.baringa.com/globalassets/careers/dp-007-nerpn-amer--apac-recruitment-privacy-notice-word.pdf\">Recruitment Privacy Notice (AMER &amp; APAC)</a>, to support the recruitment process and internal reporting requirements. Where applicable, and in accordance with relevant federal and state laws, you may have the right to request access to or correction of your personal information. For further details, please contact <a ----------\n<p><span style=\"font-family: helvetica, arial, sans-serif;\"><strong>For Australia &amp; Singapore</strong></span></p>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\">Your personal data will be retained by Baringa for up to two years, in accordance with our <a href=\"https://www.baringa.com/globalassets/careers/dp-007-nerpn-amer--apac-recruitment-privacy-notice-word.pdf\">Recruitment Privacy Notice (AMER &amp; APAC)</a>, to assess your application and meet applicable reporting and legal obligations. In line with the Australian Privacy Act and Singapore’s Personal Data Protection Act (PDPA), you may have rights to access, correct, or request limited deletion of your personal data. For more information, please contact us at <a ----------\nFind Jobs in Germany on Arbeitnow Energy Products",
+   "posted": "2026-12-16",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimisation)",
+    "simulation +3.0 (simulation, modelling)",
+    "energy data +2.0 (forecast, machine learning)",
+    "software +0.9 (python)",
+    "assets +0.9 (flexibility)",
+    "skill in title +0.5 (simulation)",
+    "energy domain +1 (energy, renewable)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "flexibility",
+    "forecast",
+    "machine learning",
+    "modelling",
+    "optimisation",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-16",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "flexibility",
+     "forecast",
+     "machine learning",
+     "modelling",
+     "optimisation",
+     "python",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:ai-software-engineer-energy-billing-baar-376006",
    "title": "AI Software Engineer – Energy Billing",
@@ -2348,228 +2406,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 14,
-   "fetched": 700,
+   "days": 15,
+   "fetched": 750,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 14,
-   "fetched": 694,
+   "days": 15,
+   "fetched": 744,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 14,
-   "fetched": 700,
+   "days": 15,
+   "fetched": 750,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 14,
-   "fetched": 20,
+   "days": 15,
+   "fetched": 23,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 14,
-   "fetched": 87,
+   "days": 15,
+   "fetched": 93,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 14,
-   "fetched": 58,
+   "days": 15,
+   "fetched": 62,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 14,
-   "fetched": 617,
+   "days": 15,
+   "fetched": 662,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 14,
-   "fetched": 28,
+   "days": 15,
+   "fetched": 30,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 14,
-   "fetched": 85,
+   "days": 15,
+   "fetched": 92,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 14,
-   "fetched": 685,
+   "days": 15,
+   "fetched": 735,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 14,
-   "fetched": 72,
+   "days": 15,
+   "fetched": 77,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 14,
-   "fetched": 286,
+   "days": 15,
+   "fetched": 307,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 14,
-   "fetched": 40,
+   "days": 15,
+   "fetched": 44,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 14,
-   "fetched": 700,
+   "days": 15,
+   "fetched": 750,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 14,
-   "fetched": 700,
+   "days": 15,
+   "fetched": 750,
    "good": 1,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 14,
-   "fetched": 287,
+   "days": 15,
+   "fetched": 308,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 14,
-   "fetched": 121,
+   "days": 15,
+   "fetched": 129,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Arbeitnow: latest jobs": {
-   "days": 14,
-   "fetched": 12600,
-   "good": 23,
+   "days": 15,
+   "fetched": 13500,
+   "good": 24,
    "apply": 10,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Adzuna: skipped": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: 1KOMMA5°": {
-   "days": 14,
-   "fetched": 4932,
+   "days": 15,
+   "fetched": 5272,
    "good": 7,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: gridX": {
-   "days": 14,
-   "fetched": 14,
+   "days": 15,
+   "fetched": 15,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: TWAICE": {
-   "days": 14,
-   "fetched": 42,
+   "days": 15,
+   "fetched": 45,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: Entrix": {
-   "days": 14,
-   "fetched": 153,
+   "days": 15,
+   "fetched": 165,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: Node Energy": {
-   "days": 14,
-   "fetched": 56,
+   "days": 15,
+   "fetched": 60,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: enspired": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: reLi Energy": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: Enpal": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: Tibber": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: Octopus Energy": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: Statkraft": {
-   "days": 14,
-   "fetched": 1182,
+   "days": 15,
+   "fetched": 1269,
    "good": 8,
    "apply": 4,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Company: Modelon": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 14,
+   "days": 15,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   }
  },
  "health": [
@@ -2594,7 +2652,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energiesystemmodellierung",
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -2648,7 +2706,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Prognose Energie",
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -2690,7 +2748,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 345,
+   "count": 340,
    "error": null
   },
   {
@@ -2750,7 +2808,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 88,
+   "count": 87,
    "error": null
   },
   {
