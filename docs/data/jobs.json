@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-16T11:19+00:00",
+ "updated": "2026-12-16T20:23+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:venture-engineering-intern-berlin-51389",
+   "title": "Venture Engineering Intern (f/m/x)",
+   "company": "Enpal",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/enpal/venture-engineering-intern-berlin-51389",
+   "description": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy - from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform Enpal.One +, which intelligently connects thousands of systems and efficiently optimizes electricity procurement and feed-in on the energy market. \nAre you ready for solutions that are more than just a promise and bring real quality of life to thousands of households every day? What you create at Enpal will deliver clean electricity tomorrow and bring about lasting change in how we use energy. \n\n\n What you’ll do \n\n Feature Ownership: Take full responsibility for the end-to-end development of new features, from frontend components to backend logic. \n\n Frontend Development: Build responsive, high-performance user interfaces using React.js. You will implement complex state management and ensure seamless UI/UX. \n\n Backend & Database: Architect and manage data models within Supabase (PostgreSQL). You will write Row Level Security (RLS) policies, manage Authentication flows, and leverage Supabase Edge Functions. \n\n API Integration: Connect the frontend with various third-party APIs and internal services to ensure data consistency and real-time updates. \n\n Performance Optimization: Profile and optimize frontend rendering and database queries to ensure a snappy user experience. \n\n Code Quality: Participate in peer code reviews, write clean and maintainable TypeScript, and maintain technical documentation. \n\n Venture Tech: Work directly with the Leadership and Tech Lead to iterate on the product architecture in an agile, sprint-based environment. \n \n What you’ll bring \n\n Education: You are pursuing a degree in Computer Science, Software Engineering, Informatic or a technical field. \n\n Core Tech Stack: You have a strong command of React and JavaScript/Typescript (ES6+). \n\n Backend Knowledge: You understand Relational Databases (PostgreSQL). You know how to design schemas, handle joins, and understand the fundamentals of BaaS (Backend-as-a-Service) via Supabase or similar tools. \n\n Technical Depth: You understand the \"why\" behind the code. Concepts like asynchronous programming, hooks, state lifting, and the request-response cycle. \n\n Problem Solver: You have a \"builder\" mindset. You don't just follow instructions; you research solutions and implement the most efficient technical path. \n\n Tools: Familiarity with Git/GitHub workflows is essential. Experience with Tailwind CSS, React Query, or Next.js is a plus. \n\n Communication: You can articulate technical trade-offs and explain complex logic to both technical and non-technical team members. \n\n Mentality : High standards for code quality and a proactive drive to squash bugs and optimize performance. \n  \n What we offer \n\n Work at Germany's first green unicorn - Play an active role in shaping the solar energy transition. \n\n The sun shines all over the world - At Enpal, you'll work with a highly motivated, diverse team of over 65 nationalities. \n\n The ideal setup for your focus - We are convinced that excellent results are achieved when the conditions are right. That's why we rely on a hybrid working concept that gives you the freedom to always work in the way that best suits your tasks. \n\n Grown-up business & startup spirit - In our modern office in Berlin-Friedrichshain, you'll find everything your heart desires, from height-adjustable desks and table tennis to stocked beverage fridges and barista coffee. \n\n Your kick-start at Enpal - Onboarding day with a welcome bag, buddy program, and a team that really supports you. \n\n Stay up to date & help shape the future - Transparent all-hands meetings, short decision-making processes, and an open feedback culture - without mistakes, there is no progress. \n\n The energy transition can only be achieved together - At Enpal, you can expect legendary team spirit and unforgettable team events. \n\n Make your home smart – Sustainability starts at your doorstep. As part of our team, you’ll benefit from a permanent 25% discount on the entire Bosch Smart Home product range – for an even more efficient and connected home. \n\n Your extra boost - 20 vacation days + one additional day off on Christmas Eve and New Year's Eve, discounted membership at Wellhub, and corporate benefits. Everything you need to help you achieve a good work-life balance. \n  \n At Enpal, we are proud of the diversity of our team. No decisions are made on the basis of skin colour, religion or religious belief, ethnic or national origin, nationality, gender identity, sexual orientation, disability or age, either during recruitment or employment. Enpal stands for a safe workplace and takes action against discrimination and harassment of any kind. \nFind more English Speaking Jobs in Germany on Arbeitnow Sales",
+   "posted": "2026-12-16",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 8.0,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "energy data +1.2 (postgresql)",
+    "software +1.5 (git, backend)",
+    "assets +1.5 (battery, storage, heat pump)",
+    "energy domain +2 (battery, energy, heat pump)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "internship"
+   ],
+   "matched": [
+    "backend",
+    "battery",
+    "git",
+    "heat pump",
+    "optimization",
+    "postgresql",
+    "storage"
+   ],
+   "found": "2026-12-16",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "battery",
+     "git",
+     "heat pump",
+     "optimization",
+     "postgresql",
+     "storage"
+    ],
+    "gaps": [
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "ba:10001-1004169769-S",
+   "refnr": "10001-1004169769-S",
+   "title": "Wissenschaftl. Mitarbeitende*r (w/m/d) – Trust Assessment für resiliente, 6G gestützte Smart Grids",
+   "company": "OFFIS e.V.",
+   "location": "Oldenburg (Oldb), NIEDERSACHSEN, DEUTSCHLAND",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004169769-S",
+   "description": "Die [Forschungsgruppe Vertrauenswürdiger Systembetrieb (TWO)](https://www.offis.de/anwendungen/energie/vertrauenswuerdiger-systembetrieb.html) erforscht, wie sich technisches Vertrauen (Trust) in komplexe cyber‑physische Energiesysteme systematisch bewerten lässt. Diese Trust‑Konzepte verbindet sie mit digitalen Zwillingen von Energiesystemen (Energy Systems Twins), um Stromnetze auch bei Störungen zuverlässig überwachen und steuern zu können.\n\n### DAS MACHEN SIE MÖGLICH:\n\nIm Verbundprojekt “6GRID Connect – 6G für Performante und Resiliente Smart Grids” untersuchen Sie, wie Stromnetze auch bei gestörter Kommunikation sicher betrieben werden können und was künftige 6G‑Netze dazu beitragen. Sie arbeiten mit Partnern aus Forschung (Friedrich-Alexander-Universität Erlangen-Nürnberg), Industrie (Siemens, Telefónica Germany und Baer Energie- & Messtechnik) und Netzbetrieb (Bayernwerk Netz und Stadtwerke Bayreuth) zusammen. Das Projekt wird vom Bundesministerium für Forschung, Technologie und Raumfahrt (BMFTR) gefördert und läuft bis Ende 2029. \n\nIhre Aufgaben:\n\n- Entwicklung einer vertrauensbasierten Bewertung des Betriebszustands von Stromnetzen für zentrale, dezentrale und verteilte Betriebsführung, im Normal- und im Störbetrieb\n- Untersuchung, wie messbare Eigenschaften der 6G‑Kommunikation (z. B. Verfügbarkeit, Latenz und Integrität) als Eingangsgrößen in diese Trust‑Bewertung einfließen können\n- Aufbau eines digitalen Zwillings der Testregion mit CIM‑basiertem Netzmodell und Zustandsschätzung für Mittel- und Niederspannung, aufbauend auf der Open‑Source‑Plattform OpenEnergyTwin\n- Integration Ihrer Verfahren in die gemeinsame Co‑Simulation von Strom- und Kommunikationsnetz\n- Mitarbeit an Aufbau und Erprobung eines Hardware‑in‑the‑Loop‑Demonstrators im SESA‑Lab und im Grid Control Lab des OFFIS\n\n### DAS BRINGEN SIE MIT:\n\n- Interesse an innovativer, interdisziplinärer, forschungsnaher Arbeit mit Partnern aus Industrie, Netzbetrieb und Hochschulen\n- Sehr gut abgeschlossenes wissenschaftliches Hochschulstudium (M.Sc. o. ä.) in (Energie‑)Informatik, Elektrotechnik, Energietechnik oder vergleichbar\n- Kenntnisse in Software‑Engineering und Programmierung (z. B. Python)\n- Gute Deutsch- und Englischkenntnisse in Wort und Schrift\n- Fähigkeit zum selbstständigen Arbeiten im interdisziplinären Team\n- Ein Plus, aber keine Voraussetzung, sind Kenntnisse in einem oder mehreren dieser Themen: Common Information Model (CIM), Zustandsschätzung oder Netzberechnung, Co‑Simulation oder Hardware‑in‑the‑Loop, Kommunikationsnetze (5G/6G), Trust- oder Resilienzkonzepte\n\n### DAS BIETEN WIR IHNEN:\n\n- Freuen Sie sich auf ein menschlich angenehmes und fachlich interessantes Arbeitsumfeld\n- Wir unterstützen Sie aktiv bei Ihrer beruflichen Weiterqualifikation\n- Vereinbarkeit von Beruf und Familie sind uns wichtig – dies unterstützen wir u.a. mit flexiblen Arbeitszeiten und Homeoffice\n- Toleranz, Offenheit und Chancengleichheit gegenüber Personen aller Geschlechter (m/w/d) sind uns wichtig\n- Unseren seit Jahren steigenden Frauenanteil möchten wir gerne weiterhin wachsen lassen\n- Bewerbungen schwerbehinderter Menschen bevorzugen wir bei fachlicher Eignung\n- Ihre Stelle ist auf zunächst 24 Monate befristet mit der Option auf Verlängerung und wird – bei Erfüllung der formalen Voraussetzungen – nach E13 TV-L vergütet\n\nOFFIS ist ein 1991 gegründetes, international ausgerichtetes, anwendungsorientiertes Forschungs- und Entwicklungsinstitut für Informatik mit Sitz im niedersächsischen Oldenburg. In durchschnittlich 70 laufenden Projekten leistet OFFIS mit seinen rund 200 Mitarbeiterinnen und Mitarbeitern Forschung und prototypische Entwicklungsarbeit auf höchstem internationalem Niveau in den Bereichen Energie, Gesellschaft, Gesundheit und Produktion. Dabei kooperiert OFFIS mit weltweit über 700 Partnern aus Wirtschaft und Wissenschaft.\n\nWeitergehende Informationen zum Bewerbungsverfahren und zum Datenschutz unter [OFFIS-Bewerbungsinfos](https://www.offis.de/offis/karriere/offene-stellen/informationen-zur-bewerbung.html) .",
+   "posted": "2026-12-16",
+   "source": "Arbeitsagentur",
+   "query": "Simulation Energie",
+   "score": 6.2,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "software +0.9 (python)",
+    "energy domain +2 (energie, energiesystem, energy)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-16",
+   "queries": [
+    "Arbeitsagentur: Simulation Energie"
+   ],
+   "cv": {
+    "mirror": [
+     "python",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-security-engineer-berlin-229030",
+   "title": "Senior Security Engineer (f/x/d)",
+   "company": "Enpal",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/enpal/senior-security-engineer-berlin-229030",
+   "description": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy—from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform Enpal.One +, which intelligently connects thousands of systems and efficiently optimizes electricity procurement and feed-in on the energy market. \nAre you ready for solutions that are more than just a promise and bring real quality of life to thousands of households every day? What you create at Enpal will deliver clean electricity tomorrow and bring about lasting change in how we use energy. \n \n What you'll do \nThe Senior Security Engineer designs, builds, and continuously improves security controls across our technology platform: cloud infrastructure, Kubernetes, CI/CD pipelines, and the developer tooling that engineering teams rely on. You will partner with Platform, Cloud, and Product Engineering teams to define security requirements, ship technical guardrails as code, and reduce risk through measurable improvements to our security posture, without slowing down delivery. \n \n What you'll bring \n Technical Skills and Experience \n\n7+ years in cybersecurity roles, including hands-on security engineering or architecture in a cloud-native or tech-platform environment. \n\nStrong experience securing cloud infrastructure (Azure preferred; AWS/GCP a plus) and Kubernetes/container platforms. \n\nHands-on knowledge of several of the following: cloud security posture management (e.g., Wiz, Defender for Cloud), Entra ID and identity security, secrets management (e.g., Key Vault), policy-as-code (e.g., Azure Policy, OPA/Kyverno), IaC (Terraform/Bicep), CI/CD security (GitHub Actions/Azure DevOps), and SIEM (e.g., Microsoft Sentinel). \n\nProven ability to define security requirements, hardening standards, and scalable guardrails, including rollout strategy and exception handling. \n\nWorking knowledge of security monitoring concepts (logging requirements, alert readiness, operational handoffs) and incident response. \n\nScripting or coding ability (Python, Go, or Bash) to automate controls and remediation. \n\nFamiliarity with ISO/IEC 27001 and NIS2, and the ability to translate control requirements into practical technical implementations and evidence, is a strong plus. \n\nExperience securing AI/LLM applications and agentic tooling is a plus. \n Soft Skills \n\nStrong stakeholder management: able to influence and align engineering teams without formal authority. \n\nClear written and verbal communication with technical and non-technical audiences. \n\nPragmatic, risk-based mindset with strong ownership and follow-through. \n\nA developer-enablement mindset: security that engineers adopt because it is the easiest path. \n Education \n\nBachelor's degree in Information Security, Computer Science, or a related field (or equivalent experience). \n\nSecurity certifications (e.g., CISSP, CISM, AZ-500, CKS, cloud vendor certifications) are a plus, but practical delivery experience matters most \n \nAre you interested even if you don't meet all the requirements? Apply anyway! We look forward to discovering your potential—regardless of whether your experience meets every single requirement. ☀️ \n \n What we offer \n\n Work at Germany's first green unicorn - Play an active role in shaping the solar energy transition. \n\n The sun shines all over the world - At Enpal, you'll work with a highly motivated, diverse team of over 65 nationalities. \n\n The ideal setup for your focus - We are convinced that excellent results are achieved when the conditions are right. That's why we rely on a hybrid working concept that gives you the freedom to always work in the way that best suits your tasks. Do you need new inspiration on an international level? With Workflex, we offer you the opportunity to relocate abroad for up to 30 days a year, depending on your responsibilities. \n\n Grown-up business & startup spirit - In our modern office in Berlin-Friedrichshain, you'll find everything your heart desires, from height-adjustable desks and table tennis to stocked beverage fridges and barista coffee. \n\n Your kick-start at Enpal - Onboarding day with a welcome bag, buddy program, and a team that really supports you. \n\n Stay up to date & help shape the future - Transparent all-hands meetings, short decision-making processes, and an open feedback culture - without mistakes, there is no progress. \n\n The energy transition can only be achieved together - At Enpal, you can expect legendary team spirit and unforgettable team events. \n\n Your extra boost - 29 vacation days + one additional day off on Christmas Eve and New Year's Eve, discounted membership at Wellhub, and corporate benefits. Everything you need to help you achieve a good work-life balance. \n\n Investing in your future – We don’t just think sustainably when it comes to energy, but also when it comes to you. Take advantage of our company pension scheme to build a solid foundation for your future, step by step. \n\n Make your home smart – Sustainability starts at your doorstep. As part of our team, you’ll benefit from a permanent 25% discount on the entire Bosch Smart Home product range – for an even more efficient and connected home. \n \n At Enpal, we are proud of the diversity of our team. No decisions are made on the basis of skin colour, religion or religious belief, ethnic or national origin, nationality, gender identity, sexual orientation, disability or age, either during recruitment or employment. Enpal stands for a safe workplace and takes action against discrimination and harassment of any kind. \nFind Jobs in Germany on Arbeitnow Tech",
+   "posted": "2026-12-16",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.9,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +1.5 (python, kubernetes, ci/cd)",
+    "assets +1.5 (battery, storage, heat pump)",
+    "energy domain +2 (battery, energy, heat pump)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "battery",
+    "ci/cd",
+    "heat pump",
+    "kubernetes",
+    "python",
+    "storage"
+   ],
+   "found": "2026-12-16",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "battery",
+     "ci/cd",
+     "heat pump",
+     "kubernetes",
+     "python",
+     "storage"
+    ],
+    "gaps": [
+     "kubernetes",
+     "aws",
+     "gcp",
+     "terraform",
+     "go"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:senior-quantitative-modeller-developer-stochastic-simulations-in-power-markets-dusseldorf-munich-187991",
    "title": "Senior Quantitative Modeller/Developer - Stochastic Simulations in Power Markets",
@@ -2406,224 +2567,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 15,
-   "fetched": 750,
+   "days": 16,
+   "fetched": 800,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 15,
-   "fetched": 744,
+   "days": 16,
+   "fetched": 794,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 15,
-   "fetched": 750,
+   "days": 16,
+   "fetched": 800,
    "good": 3,
    "apply": 2,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 15,
-   "fetched": 23,
+   "days": 16,
+   "fetched": 27,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 15,
-   "fetched": 93,
+   "days": 16,
+   "fetched": 99,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 15,
-   "fetched": 62,
+   "days": 16,
+   "fetched": 66,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 15,
-   "fetched": 662,
-   "good": 0,
+   "days": 16,
+   "fetched": 710,
+   "good": 1,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 15,
-   "fetched": 30,
+   "days": 16,
+   "fetched": 32,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 15,
-   "fetched": 92,
+   "days": 16,
+   "fetched": 99,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 15,
-   "fetched": 735,
+   "days": 16,
+   "fetched": 785,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 15,
-   "fetched": 77,
+   "days": 16,
+   "fetched": 82,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 15,
-   "fetched": 307,
+   "days": 16,
+   "fetched": 327,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 15,
-   "fetched": 44,
+   "days": 16,
+   "fetched": 48,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 15,
-   "fetched": 750,
+   "days": 16,
+   "fetched": 800,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 15,
-   "fetched": 750,
+   "days": 16,
+   "fetched": 800,
    "good": 1,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 15,
-   "fetched": 308,
+   "days": 16,
+   "fetched": 329,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 15,
-   "fetched": 129,
+   "days": 16,
+   "fetched": 137,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Arbeitnow: latest jobs": {
-   "days": 15,
-   "fetched": 13500,
-   "good": 24,
-   "apply": 10,
+   "days": 16,
+   "fetched": 14400,
+   "good": 26,
+   "apply": 11,
    "last": "2026-12-16"
   },
   "Adzuna: skipped": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: 1KOMMA5°": {
-   "days": 15,
-   "fetched": 5272,
+   "days": 16,
+   "fetched": 5609,
    "good": 7,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: gridX": {
-   "days": 15,
-   "fetched": 15,
+   "days": 16,
+   "fetched": 16,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: TWAICE": {
-   "days": 15,
-   "fetched": 45,
+   "days": 16,
+   "fetched": 48,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: Entrix": {
-   "days": 15,
-   "fetched": 165,
+   "days": 16,
+   "fetched": 177,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: Node Energy": {
-   "days": 15,
-   "fetched": 60,
+   "days": 16,
+   "fetched": 64,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: enspired": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: reLi Energy": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: Enpal": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: Tibber": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: Octopus Energy": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Company: Statkraft": {
-   "days": 15,
-   "fetched": 1269,
+   "days": 16,
+   "fetched": 1358,
    "good": 8,
    "apply": 4,
    "last": "2026-12-16"
   },
   "Company: Modelon": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-16"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 15,
+   "days": 16,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -2652,7 +2813,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energiesystemmodellierung",
-   "count": 3,
+   "count": 4,
    "error": null
   },
   {
@@ -2670,7 +2831,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 45,
+   "count": 48,
    "error": null
   },
   {
@@ -2700,7 +2861,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Batteriespeicher Software",
-   "count": 21,
+   "count": 20,
    "error": null
   },
   {
@@ -2748,7 +2909,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 340,
+   "count": 337,
    "error": null
   },
   {
@@ -2808,7 +2969,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 87,
+   "count": 89,
    "error": null
   },
   {
@@ -2821,7 +2982,7 @@
    "source": "Watchlist",
    "label": "Salesforce AI Builder",
    "count": 0,
-   "error": null
+   "error": "403 Client Error: Forbidden for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/"
   }
  ],
  "profile": {
