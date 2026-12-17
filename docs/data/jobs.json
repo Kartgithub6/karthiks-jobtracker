@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-17T01:32+00:00",
+ "updated": "2026-12-17T07:42+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:senior-etrm-developer-london-227920",
+   "title": "Senior ETRM Developer",
+   "company": "engelhart",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/senior-etrm-developer-london-227920",
+   "description": "<div class=\"content-intro\"><h2><strong>About Us</strong></h2>\n<p>Engelhart was founded in 2013 by BTG Pactual Group as a commodities trading company. Our business model is “asset light” and highly diversified – giving us the ability to adapt effectively and nimbly to changing market conditions. We have assembled successful multidisciplinary teams, leveraging advanced fundamental analysis with deep quantitative and weather research capabilities.&nbsp; Our activities are underpinned by strong risk management practices and by powerful technology and operational excellence. We have exceptional teams with diverse global backgrounds and decades of experience, and are driven by a highly collaborative culture, across products and competencies.</p>\n<p>In 2024, Engelhart acquired Trailstone, a global energy trading and technology company. The acquisition provides us with new expertise, analytics and proprietary technology which is being used to provide risk management and optimisation services to help maximise the value of our clients’ renewable power. The acquisition also expanded Engelhart’s capabilities into physical natural gas across North America, a critical fuel to support the energy transition.</p>\n<p>Our talented and experienced individuals work together according to its four company values: <strong>Performance, Agility, Collaboration, Entrepreneurship</strong>.</p></div><p></p>\n<h3><strong>About the Role</strong></h3>\n<p>Engelhart is implementing a new Commodities Trading and Risk Management (CTRM) system, built on Orchestrade, a .NET-based platform that we will be extending to fit our business. The CTRM will be the system of record for our trades, positions, valuations and settlements, so it has to be right: accurate, auditable, well designed and built to last.</p>\n<p>We are looking for an experienced C# developer to shape the technical design from early on, own the data model for our extensions and integrations, and set the engineering standards the rest of the team will follow. You will work closely with traders, risk, operations, finance, business analysts, our real-time trading systems team and the vendor. This is a rare opportunity to lead a CTRM implementation from the start rather than inherit someone else’s. This role will be based in our London office on Berkeley Square, with the flexibility to work from home two days per week. We are unable to support a fully remote hire at this time.&nbsp;</p>\n<p><span data-contrast=\"auto\"><span data-ccp-parastyle=\"No Spacing\">This will be a full-time role, owning the following </span></span><strong><span data-contrast=\"auto\"><span data-ccp-parastyle=\"No Spacing\">responsibilities</span></span></strong><span data-contrast=\"auto\"><span data-ccp-parastyle=\"No Spacing\">:</span></span><span data-ccp-props=\"{&quot;335551550&quot;:6,&quot;335551620&quot;:6}\">&nbsp;</span></p>\n<ul>\n<li>Support the technical design and delivery of the Orchestrade implementation, managing the extensions, customisations and integrations built on its C# API.</li>\n<li>Design and own the data model for our extensions, reference data and integration layers, with a focus on integrity, auditability, history and performance.</li>\n<li>Build robust integrations between the CTRM and surrounding systems, such as our in-house trading platform, exchange and broker trade feeds, market data and forward curves, settlements and invoicing, accounting and regulatory reporting.</li>\n<li>Plan and deliver data migration and reconciliation from existing systems.</li>\n<li>Work with business analysts, users and the vendor to turn business requirements into clear, well-specified technical solutions, judging when to configure, when to extend and when to push back.</li>\n<li>Keep our extensions clean and upgrade-safe, so that we can take new vendor releases without pain.</li>\n<li>Establish and uphold engineering practices: design documentation, code review, automated testing, CI/CD, and environment and release management.</li>\n<li>Mentor and guide other developers, and lead by example on code quality and craftsmanship.</li>\n<li>Take ownership of the system in production, including monitoring, controls and following through on incidents.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong></strong></p>\n<h3><strong>About You</strong></h3>\n<p>We believe the following<strong> experiences</strong> will best set someone up for success in this position:</p>\n<p><strong></strong></p>\n<ul>\n<li>A minimum of 7 years of experience in server-side C#, including recent experience with modern .NET,&nbsp;<span data-teams=\"true\">with strong knowledge of software design principles, coding standards and code review practices.</span></li>\n<li><span data-teams=\"true\">Hands-on experience with trading and risk platforms such as Endur, Allegro, Murex, Calypso or Triple Point.&nbsp;</span></li>\n<li>Strong relational database design skills, including normalisation, keys and constraints, indexing, query plans, transactions and locking, and managing schema changes safely.&nbsp;</li>\n<li>Experience building or implementing trading, risk or other financial systems of record, with an understanding of the trade lifecycle (capture, valuation, P&amp;L, positions, confirmation, settlement).</li>\n<li>Experience extending and integrating third-party or vendor platforms, working within their framework rather than against it.</li>\n<li>Experience with messaging middleware, ideally Kafka and RabbitMQ, including topics, queues, consumer groups, delivery guarantees and handling message ordering and replay.</li>\n<li>Experience designing and building REST APIs in ASP.NET Core, whether with minimal APIs or controllers.</li>\n<li>Experience designing reliable integrations between systems, including idempotency, error handling, retries and reconciliation.</li>\n<li>Sound understanding of object-oriented, SOLID and asynchronous programming, domain-driven design and design patterns in C#.</li>\n<li>Able to communicate clearly with non-technical stakeholders and to write clear design documents.</li>\n</ul>\n<p>In addition to the above essential requirements, the following are not required, though highly desirable:</p>\n<ul>\n<li>Hands-on experience with Orchestrade.&nbsp;</li>\n<li>Domain knowledge of energy and commodities, e.g. physical and financial power and gas, PPAs, forward curves, mark-to-market, VaR and credit exposure.</li>\n<li>Experience with regulatory reporting such as REMIT or EMIR.</li>\n<li>Experience with SQL Server / T-SQL.&nbsp;</li>\n<li>Experience with AWS or Azure, in addition to Python or ReactJS.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong></strong></p>\n<h3><strong>What we offer </strong></h3>\n<ul>\n<li>Competitive compensation and participation in Engelhart’s discretionary bonus plan.&nbsp;</li>\n<li>25 days of annual holiday entitlement, excluding UK public holidays.</li>\n<li>Robust benefits package such as medical, dental, life insurance, generous pension contribution, and supplemental benefits partially subsidised by the Company. &nbsp;</li>\n<li>Eligibility to receive external and internal training in accordance with our Training &amp; Development Policy.</li>\n</ul>\n<p><strong></strong></p><div class=\"content-conclusion\"><p><em>We believe in inclusivity and are therefore dedicated to ensuring all employees – across gender identity, race, ethnicity, sexual orientation, religion, life experience, background and more – feel welcome and included in the company. We promote diversity because we believe it is essential to our ability to think holistically.</em></p>\n<p>&nbsp;</p></div>\nFind Jobs in United Kingdom on Arbeitnow Technology",
+   "posted": "2026-12-17",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimisation)",
+    "energy data +1.2 (sql)",
+    "software +1.5 (python, ci/cd, rest api)",
+    "assets +0.9 (flexibility)",
+    "energy domain +1 (energy, renewable)"
+   ],
+   "flags": [
+    "senior title",
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "ci/cd",
+    "flexibility",
+    "optimisation",
+    "python",
+    "rest api",
+    "sql"
+   ],
+   "found": "2026-12-17",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "ci/cd",
+     "flexibility",
+     "optimisation",
+     "python",
+     "rest api",
+     "sql"
+    ],
+    "gaps": [
+     "aws",
+     "kafka",
+     "c#"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:venture-engineering-intern-berlin-51389",
    "title": "Venture Engineering Intern (f/m/x)",
@@ -2567,224 +2626,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 17,
-   "fetched": 850,
+   "days": 18,
+   "fetched": 900,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 17,
-   "fetched": 844,
+   "days": 18,
+   "fetched": 894,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 17,
-   "fetched": 850,
+   "days": 18,
+   "fetched": 900,
    "good": 3,
    "apply": 2,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 17,
-   "fetched": 31,
+   "days": 18,
+   "fetched": 35,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 17,
-   "fetched": 105,
+   "days": 18,
+   "fetched": 111,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 17,
-   "fetched": 70,
+   "days": 18,
+   "fetched": 74,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 17,
-   "fetched": 755,
+   "days": 18,
+   "fetched": 801,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 17,
-   "fetched": 34,
+   "days": 18,
+   "fetched": 36,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 17,
-   "fetched": 106,
+   "days": 18,
+   "fetched": 113,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 17,
-   "fetched": 835,
+   "days": 18,
+   "fetched": 885,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 17,
-   "fetched": 87,
+   "days": 18,
+   "fetched": 92,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 17,
-   "fetched": 347,
+   "days": 18,
+   "fetched": 367,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 17,
-   "fetched": 52,
+   "days": 18,
+   "fetched": 56,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 17,
-   "fetched": 850,
+   "days": 18,
+   "fetched": 900,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 17,
-   "fetched": 850,
+   "days": 18,
+   "fetched": 900,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 17,
-   "fetched": 350,
+   "days": 18,
+   "fetched": 371,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 17,
-   "fetched": 145,
+   "days": 18,
+   "fetched": 153,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitnow: latest jobs": {
-   "days": 17,
-   "fetched": 15300,
-   "good": 26,
+   "days": 18,
+   "fetched": 16200,
+   "good": 27,
    "apply": 11,
    "last": "2026-12-17"
   },
   "Adzuna: skipped": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: 1KOMMA5°": {
-   "days": 17,
-   "fetched": 5946,
+   "days": 18,
+   "fetched": 6283,
    "good": 7,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: gridX": {
-   "days": 17,
-   "fetched": 17,
+   "days": 18,
+   "fetched": 18,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: TWAICE": {
-   "days": 17,
-   "fetched": 51,
+   "days": 18,
+   "fetched": 54,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Entrix": {
-   "days": 17,
-   "fetched": 189,
+   "days": 18,
+   "fetched": 201,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Node Energy": {
-   "days": 17,
-   "fetched": 68,
+   "days": 18,
+   "fetched": 72,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: enspired": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: reLi Energy": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Enpal": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Tibber": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Octopus Energy": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Statkraft": {
-   "days": 17,
-   "fetched": 1447,
+   "days": 18,
+   "fetched": 1536,
    "good": 8,
    "apply": 4,
    "last": "2026-12-17"
   },
   "Company: Modelon": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 17,
+   "days": 18,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -2831,7 +2890,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 45,
+   "count": 46,
    "error": null
   },
   {
