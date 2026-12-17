@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-17T14:56+00:00",
+ "updated": "2026-12-17T19:35+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:entwicklungsingenieur-solar-tracker-design-gn-wallerfing-359424",
+   "title": "Entwicklungsingenieur Solar Tracker Design (gn)",
+   "company": "Ideematec Deutschland GmbH",
+   "location": "Wallerfing",
+   "url": "https://www.arbeitnow.com/jobs/companies/ideematec-deutschland-gmbh/entwicklungsingenieur-solar-tracker-design-gn-wallerfing-359424",
+   "description": "IDEEMATEC ist einer der weltweit führenden Hersteller von Solar Trackern für Photovoltaik-Großkraftwerke und globaler Technologieführer im Bereich Agri-PV. Unsere Tracker bieten einzigartige Vorteile wie hohe Zuverlässigkeit über den gesamten Lebenszyklus und damit niedrige Stromgestehungskosten (LCOE). \nAls Pionier kommerzieller Solar Tracker in der Landwirtschaft erschließen wir mit unseren Agri-PV-Lösungen ein neues Marktsegment, das kosteneffiziente Stromerzeugung mit landwirtschaftlicher Nutzung verbindet. \nMit mehr als 10 GW installierten Projekten weltweit starten wir in unsere nächste Wachstumsphase. Neben unseren internationalen Märkten hat Deutschland als Heimatmarkt hohe strategische Priorität. Zu unseren Kunden zählen unabhängige Stromerzeuger (IPPs), große Projektentwickler, EPC-Unternehmen, Energieversorger und strategische Investoren. Gemeinsam mit ihnen entwickeln wir Lösungen, die nicht nur einzelne Projekte optimieren, sondern ganze Projektportfolios effizienter, widerstandsfähiger und wirtschaftlicher machen. \nWir wachsen international und suchen Menschen, die unternehmerisch denken, Verantwortung übernehmen und mit uns die nächste Generation globaler Solarinfrastruktur mitgestalten wollen. \nVom ersten CAD-Modell in die Solarparks der Welt: Im Tracker Design entstehen die Komponenten, die unsere Tracker zuverlässig und wirtschaftlich machen. Du berichtest direkt an unseren Head of Tracker Design und entwickelst eigenständig neue Komponenten für unsere Produktroadmap. \nDu arbeitest in unserem Headquarter an unserem Standort Neusling mit der Möglichkeit zu regelmäßigem mobilem Arbeiten. \nAUFGABEN & VERANTWORTLICHKEITEN \n\nEntwicklung und Konstruktion neuer Tracker-Komponenten und -Systeme im Rahmen der Produktroadmap, vom ersten 3D-Modell bis zur fertigen Zeichnung \n\nDesign to Cost in der Praxis, mit Analyse und Optimierung von Konstruktionen für weniger Gewicht, weniger Material und geringere Kosten \n\nSaubere Stücklisten und Stammdaten, von der Definition der Materialien und Komponenten bis zur Pflege und Weiterentwicklung, damit Zeichnung, Stückliste und System zusammenpassen \n\nNormgerechte Konstruktion nach DIN, ISO und UL, damit jedes Bauteil in Qualität und Austauschbarkeit überzeugt \n\nAnalysen, Simulationen und Berechnungen, die deine Konzepte absichern, gerechnet statt geschätzt und nachvollziehbar dokumentiert von der Designänderung bis zum Testverfahren \n\nMitarbeit an R&D-Projekten von der Idee über den Prototyp bis zum Test sowie Ableitung von Verbesserungen aus Feld- und Performancedaten, Branchentrends und Wettbewerbslösungen \n\nTeamplay mit Tracker Simulation, Kalkulation, Produktmanagement, Qualitätssicherung, Supply Chain und unseren Fertigungspartnern für fertigungsgerechte Lösungen bis zur Serie \n\nWissensaustausch im Team, von der Präsentation deiner Ergebnisse vor Projektteams und Management bis zur Einarbeitung und fachlichen Begleitung von Junior Engineers \nWAS DU MITBRINGST \n\nAbgeschlossenes Studium im Maschinenbau, in der Mechatronik, Konstruktionstechnik, Produktentwicklung oder einer vergleichbaren Ingenieurwissenschaft \n\nMehrjährige Berufserfahrung in der mechanischen Produktentwicklung und Konstruktion, idealerweise in Solar, erneuerbaren Energien oder Maschinenbau \n\nFundierte Kenntnisse in SOLIDWORKS oder einem vergleichbaren CAD-System (3D-Modellierung, Baugruppen, Zeichnungsableitung) sowie sicherer Umgang mit PDM-/PLM-Systemen, idealerweise SOLIDWORKS PDM \n\nErfahrung mit Design to Cost, Materialauswahl und Stücklistenerstellung \n\nKenntnis relevanter Normen wie DIN, ISO oder UL sowie Erfahrung in der Zusammenarbeit mit Supply Chain und externen Fertigungspartnern \n\nSehr gute Deutsch- und Englischkenntnisse in Wort und Schrift \n\nStrukturierte, selbstorganisierte Arbeitsweise, klare Kommunikation technischer Inhalte und Interesse an nachhaltigen Technologien \nWAS WIR DIR BIETEN \n\nSpürbarer Einfluss: Deine Arbeit prägt unsere Produkte für Solarkraftwerke weltweit \n\nGestaltungsspielraum: Du verantwortest deine Aufgaben im Projekt fachlich selbst – inklusive der Qualität deiner Ergebnisse \n\nVon der Idee bis ins Feld: Du bringst neue Lösungen mit auf den Weg und erlebst, wie sie sich im Einsatz bewähren \n\nWeiterentwicklung: Strukturiertes Onboarding sowie Zeit und Budget für deine fachliche Weiterentwicklung \n\nFlexibilität: Moderne Ausstattung, ein hybrides Arbeitsmodell (3/2) und flexible Arbeitszeiten \n\nErholung: 30 Tage Urlaub, mit der Option zur Workation \n\nVorsorge: Betriebliche Altersvorsorge mit 20 % Arbeitgeberzuschuss \n\nExtras: 50 € steuerfreie Monatszuwendung als Shopping-Card, Firmenrad-Leasing und ein umfangreiches Corporate-Benefits-Programm \nFind more English Speaking Jobs in Germany on Arbeitnow Development",
+   "posted": "2026-12-17",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.0,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimierung)",
+    "simulation +3.0 (simulation, modellierung)",
+    "assets +0.9 (pv)",
+    "energy domain +2 (energie, erneuerbar, photovolta)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "asks for German above B1 ('sehr gute deutsch')",
+    "check location, not recognised"
+   ],
+   "matched": [
+    "modellierung",
+    "optimierung",
+    "pv",
+    "simulation"
+   ],
+   "found": "2026-12-17",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "modellierung",
+     "optimierung",
+     "pv",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:senior-backend-engineer-energy-optimization-platform-de-lier-404791",
    "title": "Senior Backend Engineer – Energy Optimization & Platform",
@@ -2695,224 +2746,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 19,
-   "fetched": 950,
+   "days": 20,
+   "fetched": 1000,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 19,
-   "fetched": 944,
+   "days": 20,
+   "fetched": 994,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 19,
-   "fetched": 950,
+   "days": 20,
+   "fetched": 1000,
    "good": 3,
    "apply": 2,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 19,
-   "fetched": 39,
+   "days": 20,
+   "fetched": 43,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 19,
-   "fetched": 117,
+   "days": 20,
+   "fetched": 123,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 19,
-   "fetched": 78,
+   "days": 20,
+   "fetched": 82,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 19,
-   "fetched": 848,
+   "days": 20,
+   "fetched": 891,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 19,
-   "fetched": 38,
+   "days": 20,
+   "fetched": 40,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 19,
-   "fetched": 120,
+   "days": 20,
+   "fetched": 127,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 19,
-   "fetched": 935,
+   "days": 20,
+   "fetched": 985,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 19,
-   "fetched": 98,
+   "days": 20,
+   "fetched": 104,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 19,
-   "fetched": 387,
+   "days": 20,
+   "fetched": 408,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 19,
-   "fetched": 60,
+   "days": 20,
+   "fetched": 64,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 19,
-   "fetched": 950,
+   "days": 20,
+   "fetched": 1000,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 19,
-   "fetched": 950,
+   "days": 20,
+   "fetched": 1000,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 19,
-   "fetched": 391,
+   "days": 20,
+   "fetched": 411,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 19,
-   "fetched": 161,
+   "days": 20,
+   "fetched": 169,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitnow: latest jobs": {
-   "days": 19,
-   "fetched": 17100,
-   "good": 28,
+   "days": 20,
+   "fetched": 18000,
+   "good": 29,
    "apply": 11,
    "last": "2026-12-17"
   },
   "Adzuna: skipped": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: 1KOMMA5°": {
-   "days": 19,
-   "fetched": 6619,
+   "days": 20,
+   "fetched": 6954,
    "good": 7,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: gridX": {
-   "days": 19,
-   "fetched": 19,
+   "days": 20,
+   "fetched": 20,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: TWAICE": {
-   "days": 19,
-   "fetched": 57,
+   "days": 20,
+   "fetched": 60,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Entrix": {
-   "days": 19,
-   "fetched": 213,
+   "days": 20,
+   "fetched": 225,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Node Energy": {
-   "days": 19,
-   "fetched": 75,
+   "days": 20,
+   "fetched": 78,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: enspired": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: reLi Energy": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Enpal": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Tibber": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Octopus Energy": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Statkraft": {
-   "days": 19,
-   "fetched": 1625,
+   "days": 20,
+   "fetched": 1714,
    "good": 8,
    "apply": 4,
    "last": "2026-12-17"
   },
   "Company: Modelon": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 19,
+   "days": 20,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -2959,7 +3010,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 47,
+   "count": 43,
    "error": null
   },
   {
@@ -2989,7 +3040,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Batteriespeicher Software",
-   "count": 20,
+   "count": 21,
    "error": null
   },
   {
@@ -3037,7 +3088,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 336,
+   "count": 335,
    "error": null
   },
   {
