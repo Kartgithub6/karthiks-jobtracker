@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-17T07:42+00:00",
+ "updated": "2026-12-17T14:56+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:senior-backend-engineer-energy-optimization-platform-de-lier-404791",
+   "title": "Senior Backend Engineer – Energy Optimization & Platform",
+   "company": "Priva",
+   "location": "De Lier, Zuid-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/priva/senior-backend-engineer-energy-optimization-platform-de-lier-404791",
+   "description": "At Priva Energy, we build software systems that help customers manage and optimize energy in real-world environments, from greenhouses to buildings. You'll join one of our Energy Solutions teams (spanning Building Automation, Horticulture, and Energy Flexibility Trading), landing wherever the need is greatest at the time, and you'll also carry some responsibility for the cloud infrastructure and scalability that benefits teams beyond your own.  \n \n You'll work at the intersection of three things: shipping features end-to-end in Priva Digital Services (touching both backend and, where needed, the front end), integrating optimization and forecasting logic into production services , and strengthening the cloud/DevOps foundation the whole department builds on. You don't need to be equally deep in all three, but you do need to be comfortable moving between them, and you should genuinely enjoy the connective, systems-level work of making things run reliably in production.  \n   \n Come Shape the Future of Sustainable Energy with Priva   \n \n Priva Energy is working to become the leading global lifecycle partner for high-performing, sustainable buildings, horticultural operations, and energy distribution and management companies. Energy systems are transforming fast: grid congestion, dynamic pricing, decentralized production, and tightening sustainability regulation are reshaping what our customers need from us. Our Digital Twin and optimization technologies exist to meet that shift at scale, delivering measurable results such as lower energy intensity, greater flexibility and reliability, reduced operating costs, and structurally lower emissions.   \n As a Senior Backend Engineer, you'll help turn that ambition into production reality: building the services, integrations, and cloud foundation that put our optimization and forecasting capabilities to work for customers every day.   \n   \n Your work will directly contribute to:   \n \n\n Reducing and optimizing energy costs and emissions across Europe  \n\n Enabling customers to participate in future energy flexibility and trading markets  \n\n Optimizing multi-energy systems (heat, cold, electricity, storage, HVAC)  \n\n Driving the transition toward autonomous, intelligent buildings and greenhouses  \n\n Helping customers stay compliant with increasing regulatory pressure (e.g., CSRD)  \n   \n What You’ll Do   \n \n Priva Digital Services & product engineering   \n\n Design and build backend services that process data and execute optimization logic for products across Neo Heat, Neo Light, Neo Building, and Neo Smart  \n\n Contribute to user-facing Priva Digital Services features end-to-end, including front-end work where it's the fastest path to shipping value  \n\n Build and maintain APIs for internal and external integration  \n \n Optimization & forecasting integration   \n\n Implement and integrate optimization and forecasting logic into scalable, production-ready systems. You bring these models into production; you don't develop new optimization theory  \n\n Work on data processing pipelines, scheduling logic, and system orchestration  \n \n Cloud infrastructure & DevOps   \n\n Own and improve cloud infrastructure (Azure) that supports scalability across Energy Solutions teams  \n\n Strengthen CI/CD, monitoring, and deployment practices so systems are reliable, performant, and maintainable in real-world operation  \n\n Collaborate with product, domain experts, and other engineers across teams to deliver end-to-end solutions  \n\n Contribute to technical design decisions within your domain, and participate in the full software lifecycle: ideation → design → development → testing → deployment → monitoring  \n   \n What you will NOT do   \n \n\n This is not a research or modelling role. You implement and integrate optimization and forecasting models rather than developing new theory  \n\n You are not expected to be a dedicated front-end specialist or a dedicated DevOps specialist. The role spans these areas by design, so depth in every direction isn't the bar  \n \n\n A bachelor's degree in an IT-related field  \n\n Around 5 years of experience in a software engineering role, with demonstrated range across at least two of the following: backend/production systems, cloud infrastructure, front-end, or optimization integration. Versatility across these areas matters more here than deep tenure in a single one  \n\n You've taken systems into production and kept them running, and can show or talk us through examples (work projects, open source, side projects)  \n\n Experience with one or more of the following is a significant advantage: Python, Azure, Docker, Kubernetes/CI-CD tooling, SQL, KQL, Linux, and front-end frameworks (e.g., React/TypeScript)  \n\n You are based in the Netherlands and are available to be in the office two to three days per week   \n\n Strong problem-solving skills and a willingness to work with complex, unfamiliar systems  \n\n A passion for creating customer value through high-quality engineering  \n\n Curiosity, ownership, craftsmanship, and the drive to keep learning  \n\n Good communication skills, able to explain trade-offs clearly to both engineers and non-technical stakeholders  \n\n A good vibe: you bring energy to the team and make collaboration genuinely enjoyable, not just effective  \n   \n What We Offer You   \n \n 💶 Excellent remuneration, competitive and aligned with experience  \n 🌴 30 days holiday per year, with the option to buy 5 extra at half price   \n 🏦 Excellent pension contribution   \n 🎓 €1,000 education budget per year   \n ⏰ Flexible working hours, and location.   \n 🍱 On-site canteen (e.g., poke bowl for €2)   \n 🏋️ Free onsite gym- with personal trainer.   \n 🎉 A vibrant, open culture where you can be yourself   \n 🌿 Human- and values-driven work, not corporate bureaucracy   \n 🍻 Twice-weekly drinks on Thursdays and Fridays  \n \n \n \n \nFind Jobs in Netherlands on Arbeitnow Tech & Data",
+   "posted": "2026-12-17",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +3.0 (digital twin, modelling)",
+    "energy data +2.0 (forecast, sql)",
+    "software +1.5 (python, docker, kubernetes, ci/cd)",
+    "assets +1.5 (storage, hvac, flexibility)",
+    "skill in title +0.5 (optimization)",
+    "energy domain +2 (energy, energy system, grid)"
+   ],
+   "flags": [
+    "senior title",
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "backend",
+    "ci/cd",
+    "digital twin",
+    "docker",
+    "flexibility",
+    "forecast",
+    "hvac",
+    "kubernetes",
+    "modelling",
+    "optimization",
+    "python",
+    "sql",
+    "storage"
+   ],
+   "found": "2026-12-17",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "ci/cd",
+     "digital twin",
+     "docker",
+     "flexibility",
+     "forecast",
+     "hvac",
+     "kubernetes"
+    ],
+    "gaps": [
+     "kubernetes",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:senior-etrm-developer-london-227920",
    "title": "Senior ETRM Developer",
@@ -2626,224 +2695,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 18,
-   "fetched": 900,
+   "days": 19,
+   "fetched": 950,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 18,
-   "fetched": 894,
+   "days": 19,
+   "fetched": 944,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 18,
-   "fetched": 900,
+   "days": 19,
+   "fetched": 950,
    "good": 3,
    "apply": 2,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 18,
-   "fetched": 35,
+   "days": 19,
+   "fetched": 39,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 18,
-   "fetched": 111,
+   "days": 19,
+   "fetched": 117,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 18,
-   "fetched": 74,
+   "days": 19,
+   "fetched": 78,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 18,
-   "fetched": 801,
+   "days": 19,
+   "fetched": 848,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 18,
-   "fetched": 36,
+   "days": 19,
+   "fetched": 38,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 18,
-   "fetched": 113,
+   "days": 19,
+   "fetched": 120,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 18,
-   "fetched": 885,
+   "days": 19,
+   "fetched": 935,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 18,
-   "fetched": 92,
+   "days": 19,
+   "fetched": 98,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 18,
-   "fetched": 367,
+   "days": 19,
+   "fetched": 387,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 18,
-   "fetched": 56,
+   "days": 19,
+   "fetched": 60,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 18,
-   "fetched": 900,
+   "days": 19,
+   "fetched": 950,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 18,
-   "fetched": 900,
+   "days": 19,
+   "fetched": 950,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 18,
-   "fetched": 371,
+   "days": 19,
+   "fetched": 391,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 18,
-   "fetched": 153,
+   "days": 19,
+   "fetched": 161,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitnow: latest jobs": {
-   "days": 18,
-   "fetched": 16200,
-   "good": 27,
+   "days": 19,
+   "fetched": 17100,
+   "good": 28,
    "apply": 11,
    "last": "2026-12-17"
   },
   "Adzuna: skipped": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: 1KOMMA5°": {
-   "days": 18,
-   "fetched": 6283,
+   "days": 19,
+   "fetched": 6619,
    "good": 7,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: gridX": {
-   "days": 18,
-   "fetched": 18,
+   "days": 19,
+   "fetched": 19,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: TWAICE": {
-   "days": 18,
-   "fetched": 54,
+   "days": 19,
+   "fetched": 57,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Entrix": {
-   "days": 18,
-   "fetched": 201,
+   "days": 19,
+   "fetched": 213,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Node Energy": {
-   "days": 18,
-   "fetched": 72,
+   "days": 19,
+   "fetched": 75,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: enspired": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: reLi Energy": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Enpal": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Tibber": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Octopus Energy": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Statkraft": {
-   "days": 18,
-   "fetched": 1536,
+   "days": 19,
+   "fetched": 1625,
    "good": 8,
    "apply": 4,
    "last": "2026-12-17"
   },
   "Company: Modelon": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 18,
+   "days": 19,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -2890,7 +2959,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 46,
+   "count": 47,
    "error": null
   },
   {
@@ -2914,7 +2983,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Data Scientist Energie",
-   "count": 5,
+   "count": 6,
    "error": null
   },
   {
@@ -2944,7 +3013,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 21,
+   "count": 20,
    "error": null
   },
   {
@@ -2968,7 +3037,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 337,
+   "count": 336,
    "error": null
   },
   {
@@ -2992,7 +3061,7 @@
   {
    "source": "Company",
    "label": "Node Energy",
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
