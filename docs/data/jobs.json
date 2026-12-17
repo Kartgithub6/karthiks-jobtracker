@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-17T19:35+00:00",
+ "updated": "2026-12-17T23:00+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:mechanical-engineer-equipment-engineering-munich-14760",
+   "title": "Mechanical Engineer - Equipment Engineering",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/mechanical-engineer-equipment-engineering-munich-14760",
+   "description": "WHO WE ARE \nProxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are developing the hardware and infrastructure needed to deliver the world’s first commercial stellarator fusion power plant. \n  \nOur concept advances the most mature fusion technology out there, the Wendelstein 7-X stellarator, through two next-generation machines: Alpha and Stellaris. Our work combines stellarator optimization, advanced computation, machine learning, and high-temperature superconducting magnets to unlock higher-performance designs that were previously out of reach. \n  \nTurning these designs into a functioning fusion power plant requires excellence and ownership across every discipline, from physics and engineering to software, manufacturing, law, and business functions. \n  \n BY JOINING OUR TEAM YOU’LL GET TO \n\n Build the machine that builds the machine . Join TechOps at the forefront of advanced manufacturing, we’re building the production system that will enable commercial fusion. The Production lines, tooling, and processes are being developed from the ground up; you'll create the ways of working, not inherit them. \n\n Work at the frontier of manufacturing technology . Bring your creativity to evaluate, qualify, and deploy processes with no industry playbook, every component you build and every process you shape goes directly into the core of the stellarator magnet technology. \n\n Do work that matters, and see it grow . The hardware you build is the product and your career grows with it, from prototyping and process development through quality and industrialization, alongside exceptional colleagues from around the world. \n\n Make an impact you can point to . In a small, fast-moving team, your calls on equipment, quality, and process directly shape how a world-class deep-tech company produces superconducting magnets with results visible on the shop floor, not buried in a slidedeck. \n YOUR IMPACT \nDesign and build the machines, fixtures, and tooling used to manufacture HTS magnet coils. \nDevelop the manufacturing processes that turn new equipment into a repeatable production line. \nWork hands-on with technicians to build, debug, and commission equipment on the shop floor. \nOwn equipment and process development together, from clean-slate concept through production readiness. \n WHAT YOU WILL DO \nDesign new manufacturing equipment and fixtures for magnet manufacturing; from concept generation and trade studies through the whole equipment life cycle. \nPerform proof-of-concept calculations, benchtop testing, and tolerance stack-up analysis to validate design decisions before committing to build. \nOwn subsystem designs, BOMs (Bills of Materials), specifications, and drawings, and manage changes as designs mature. \nDevelop, coordinate and document assembly procedures, commissioning and operation for the equipment you design. \nSupport technicians during equipment build, assembly, and commissioning. \nSupporting the production team troubleshooting issues and iterating on design or process as needed. \nDrive non-conformances to root cause and turn findings into concrete process or design improvements. \nProvide DFM (Design for Manufacturing)/DFA (Design for Assembly) input to magnet design engineers to keep coil designs manufacturable. \nSelect and manage external vendors and machine shops for components, subassemblies, and fabricated parts. \nRecommend equipment, tooling, or facility improvements needed to scale manufacturing capacity as production ramps. \nParticipate in design reviews, and communicate design and process decisions clearly to cross-functional partners. \n WHO YOU ARE \n4–6 years of experience in mechanical design or manufacturing engineering, ideally building complex electromechanical systems, automated equipment, or precision assemblies. \nStrong CAD skills (SolidWorks preferred) including GD&T (Geometric Dimensioning and Tolerancing) and drawing creation for fabrication and inspection. \nExperience designing parts and equipment across multiple manufacturing processes: machining, sheet metal, welding, fabricated assemblies. \nHands-on experience building, assembling, and debugging equipment or prototype, not just designing on paper. \nSolid technical writing skills for work instructions, assembly procedures, and design documentation. \nComfort with ambiguity and rapidly changing requirements in a fast-paced startup environment. \nBachelor's or Master's degree in Mechanical Engineering or a related field, or equivalent experience. \nNice to have: \nExposure to automation systems, control cabinets, PLCs (Programmable Logic Controllers), or industrial sensors. \nExperience with FEA (Finite Element Analysis) tools (SolidWorks Simulation, Ansys) for structural or thermal analysis. \nFamiliarity with cryogenics, vacuum systems, or superconducting/high-precision electromechanical hardware. \nExperience with PLM (Product Lifecycle Management)/MES (Manufacturing Execution Systems) tools for BOM and change management. \nRapid prototyping skills: 3D printing, mill, lathe, or hand tools. \n \n INTERVIEW PROCESS \n\nRecruiter Interview (30-60 min) \n\nTechnical Screening (30 min) \n\nTechnical Panel (3x60 min) \n\nCEO call (30 min) \n This role sits at L2/L3 of our framework, please inquire during the recruitment process for further information \nAt Proxima Fusion, our mission is bold: making limitless clean energy a reality. To get there, we need a high-performing, diverse team that brings different perspectives, challenges assumptions, and builds together with purpose. We know that diversity of thought and experience leads to better ideas, stronger execution, and a more resilient team. We don’t look at how you identify, what you look like, who you choose to worship or what ethnicity you are. We care about what you can bring to the table. \nFind Jobs in Germany on Arbeitnow Operations Manufacturing and Supply Chain",
+   "posted": "2026-12-17",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.3,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +1.8 (simulation)",
+    "energy data +1.2 (machine learning)",
+    "energy domain +1 (energy, power plant)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "machine learning",
+    "optimization",
+    "simulation"
+   ],
+   "found": "2026-12-17",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "machine learning",
+     "optimization",
+     "simulation"
+    ],
+    "gaps": [
+     "ansys"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-computational-physicist-stellarator-optimization-munich-413603",
+   "title": "Senior Computational Physicist, Stellarator Optimization",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/senior-computational-physicist-stellarator-optimization-munich-413603",
+   "description": "WHO WE ARE \nProxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are developing the hardware and infrastructure needed to deliver the world’s first commercial stellarator fusion power plant. \nOur concept advances the most mature fusion technology out there, the Wendelstein 7-X stellarator, through two next-generation machines: Alpha and Stellaris. Our work combines stellarator optimization, advanced computation, machine learning, and high-temperature superconducting magnets to unlock higher-performance designs that were previously out of reach. \nTurning these designs into a functioning fusion power plant requires excellence and ownership across every discipline, from physics and engineering to software, manufacturing, law, and business functions. \n  \n TEAM AND ROLE \n\n Shape the architecture of the world’s first commercial fusion power plant – Own system-level decisions that determine how a first-of-a-kind energy technology is designed, integrated, and ultimately deployed at scale. \n\n Solve some of the most complex engineering challenges in industry – Work across tightly coupled disciplines (plasma physics, magnets, cryogenics, manufacturing, controls, and more) to resolve critical trade-offs and turn cutting-edge science into a functioning product. \n\n Build real hardware with a pragmatic, fast-moving team from all over the world – Combine advanced simulation and systems thinking with a strong execution mindset, focusing on practical engineering solutions that accelerate the path to commercial fusion energy. \n  \n WHY JOIN PROXIMA FUSION \n\nYou will get to work on some of the most complex tech challenges to bring abundant, safe, clean energy to the world. \n\nYou'll get to join and learn from an exceptional selection of accomplished and driven individuals. \n\nDo your life’s best work and enjoy the journey. \n\nGet to show that big things are possible in Europe when you assemble the best talent. \n  \n YOUR IMPACT \nAs a Senior Computational Physicist - Stellarator Optimization, you will design the magnetic fields and coils at the core of our stellarators. You will balance plasma performance with engineering requirements, prioritizing simple, practical designs that can be built. Your work will directly shape Stellaris, our first commercial fusion power plant. \n  \n WHAT YOU WILL DO \nYou will shape the “heart” of the stellarator: the magnetic field that confines the plasma and the coils that create it. \n\nRelease optimized plasma and coil geometries that engineering teams use to design magnets, supporting structures, and surrounding sub-systems. \n\nResolve design trade-offs between physics, engineering and assembly requirements. \n\nOwn research projects that overcome technical challenges. Choose questions by their impact to the stellarator and carry the answers through to engineering decisions. \n\nDeliver results in time for design milestones, with clear recommendations, checked assumptions, and uncertainties that engineers can work with.\n\n WHO YOU ARE \n\nYou have strong mathematical reasoning and experience solving difficult computational problems. You can work from first principles and choose methods that fit the question. \n\nYou have independently driven research to useful outcomes, in academia or industry. You can frame an ambiguous problem, set priorities, and deliver without waiting for detailed instructions. \n\nYou understand that designs need to meet requirements and deadlines. You know when to investigate further and when to commit to a validated solution. \n\nYou write clear, reliable scientific code. You are comfortable with Python, or can become productive in it quickly, and use testing, version control, and code review. \n\nYou have a master’s degree in a STEM field, or equivalent experience. We welcome physicists, mathematicians, engineers, computer scientists, and researchers from other quantitative backgrounds. A PhD is not required. \n\nPrior fusion, tokamak, or stellarator experience is not required. You bring the computational attitude and willingness to learn the physics. \n  \n INTERVIEW PROCESS \n\nRecruiter Interview (30-60 min) \n\nTechnical Screening (30 min) \n\nTechnical Panel (3x60 min) \n \n At Proxima Fusion, our mission is bold: making limitless clean energy a reality. To get there, we need a high-performing, diverse team that brings different perspectives, challenges assumptions, and builds together with purpose. We know that diversity of thought and experience leads to better ideas, stronger execution, and a more resilient team. We don’t look at how you identify, what you look like, who you choose to worship or what ethnicity you are. We care about what you can bring to the table. \nFind Jobs in Germany on Arbeitnow Stellarator Architecture Plasma Modelling & Research Numerical Optimization",
+   "posted": "2026-12-17",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +3.0 (simulation, modelling)",
+    "energy data +1.2 (machine learning)",
+    "software +0.9 (python)",
+    "skill in title +0.5 (optimization)",
+    "energy domain +1 (energy, power plant)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "machine learning",
+    "modelling",
+    "optimization",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-17",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "machine learning",
+     "modelling",
+     "optimization",
+     "python",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:entwicklungsingenieur-solar-tracker-design-gn-wallerfing-359424",
    "title": "Entwicklungsingenieur Solar Tracker Design (gn)",
@@ -2746,224 +2847,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 20,
-   "fetched": 1000,
+   "days": 21,
+   "fetched": 1050,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 20,
-   "fetched": 994,
+   "days": 21,
+   "fetched": 1044,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 20,
-   "fetched": 1000,
+   "days": 21,
+   "fetched": 1050,
    "good": 3,
    "apply": 2,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 20,
-   "fetched": 43,
+   "days": 21,
+   "fetched": 47,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 20,
-   "fetched": 123,
+   "days": 21,
+   "fetched": 129,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 20,
-   "fetched": 82,
+   "days": 21,
+   "fetched": 86,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 20,
-   "fetched": 891,
+   "days": 21,
+   "fetched": 934,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 20,
-   "fetched": 40,
+   "days": 21,
+   "fetched": 42,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 20,
-   "fetched": 127,
+   "days": 21,
+   "fetched": 134,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 20,
-   "fetched": 985,
+   "days": 21,
+   "fetched": 1035,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 20,
-   "fetched": 104,
+   "days": 21,
+   "fetched": 110,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 20,
-   "fetched": 408,
+   "days": 21,
+   "fetched": 429,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 20,
-   "fetched": 64,
+   "days": 21,
+   "fetched": 68,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 20,
-   "fetched": 1000,
+   "days": 21,
+   "fetched": 1050,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 20,
-   "fetched": 1000,
+   "days": 21,
+   "fetched": 1050,
    "good": 1,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 20,
-   "fetched": 411,
+   "days": 21,
+   "fetched": 431,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 20,
-   "fetched": 169,
+   "days": 21,
+   "fetched": 176,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Arbeitnow: latest jobs": {
-   "days": 20,
-   "fetched": 18000,
-   "good": 29,
-   "apply": 11,
+   "days": 21,
+   "fetched": 18900,
+   "good": 31,
+   "apply": 12,
    "last": "2026-12-17"
   },
   "Adzuna: skipped": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: 1KOMMA5°": {
-   "days": 20,
-   "fetched": 6954,
+   "days": 21,
+   "fetched": 7289,
    "good": 7,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: gridX": {
-   "days": 20,
-   "fetched": 20,
+   "days": 21,
+   "fetched": 21,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: TWAICE": {
-   "days": 20,
-   "fetched": 60,
+   "days": 21,
+   "fetched": 63,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Entrix": {
-   "days": 20,
-   "fetched": 225,
+   "days": 21,
+   "fetched": 237,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Node Energy": {
-   "days": 20,
-   "fetched": 78,
+   "days": 21,
+   "fetched": 81,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: enspired": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: reLi Energy": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Enpal": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Tibber": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Octopus Energy": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Company: Statkraft": {
-   "days": 20,
-   "fetched": 1714,
+   "days": 21,
+   "fetched": 1802,
    "good": 8,
    "apply": 4,
    "last": "2026-12-17"
   },
   "Company: Modelon": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-17"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 20,
+   "days": 21,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3070,7 +3171,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Absolvent Energietechnik",
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
@@ -3148,7 +3249,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 89,
+   "count": 88,
    "error": null
   },
   {
