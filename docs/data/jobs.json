@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-18T14:46+00:00",
+ "updated": "2026-12-18T19:34+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:junior-data-engineer-consultant-cologne-351592",
+   "title": "(Junior) Data Engineer & Consultant (m/w/d)",
+   "company": "neonto",
+   "location": "Cologne",
+   "url": "https://www.arbeitnow.com/jobs/companies/neonto/junior-data-engineer-consultant-cologne-351592",
+   "description": "Bei uns lernst du modernste Technologien rund um Daten und KI kennen , gestaltest von Anfang an mit und wirst Teil eines dynamischen Teams .\n\n Über uns \nWir sind neonto , ein junges Startup , das Beratung und Softwareentwicklung im Bereich Daten & KI vereint. Unser Ziel: Unternehmen strategisch und praktisch dabei zu unterstützen, Nutzen aus ihren Daten zu ziehen. Wir geben Daten eine Struktur, um sie nachhaltig für KI-Anwendungen und Analytics nutzbar zu machen. \nUnser zentrales Werkzeug dabei sind Knowledge Graphs - eine Schlüsseltechnologie für KI-Enablement, die das Ziel hat, als Single Source of Truth für alle relevanten Daten im Unternehmen zu dienen. Wir arbeiten dabei intensiv mit LLMs.\n\nUnsere Kunden kommen aus Energiewirtschaft, Chemie, Pharma oder Prozessberatung - vom Stadtwerk, das seine Netz- und Betriebsdaten zusammenführen will, bis zum Großkonzern, der Datenprodukte baut. \nWir sind aktuell zwei Gründer und ein Mitarbeiter und suchen dich als nächste Verstärkung. Bei uns arbeitest du nicht nur an hochaktuellen Technologien, sondern gestaltest auch unsere Kultur, unsere Prozesse und unser Produkt von Anfang an mit. \nAufgaben \n\n Hands-on Entwicklung in nationalen und internationalen Daten- & KI-Kundenprojekten mit klarem Umsetzungsfokus \n\nAufbau und Planung von Daten- & Technologiestrategien für unsere Kunden \n\nEntwicklung von Knowledge Graphs auf Basis offener Standards (RDF, SPARQL, SHACL, OWL) \n\nIntegration von Daten aus bestehenden Systemen (z. B. Datenbanken, GIS, ERP, Dokumente) in eine zentrale Datenbasis \n\nEntwicklung von maschinenlesbaren Datenmodellen (Ontologien, Taxonomien) \n\nUmsetzung von Proof of Concepts (PoCs) und Pilotprojekten - vom ersten Workshop bis zur lauffähigen Lösung \n\nEntwicklung von Ansätzen für neurosymbolische KI (LLMs + Graph Reasoning) \n\nMitgestaltung unseres neonto-Toolstacks und der Knowledge-Graph-Applikationslandschaft \nQualifikation \n\nFließende Deutschkenntnisse (C2-Niveau) \n\nEin (bald) abgeschlossenes MINT-Masterstudium (z. B. Wirtschaftsinformatik, Informatik) \n\nErste Arbeitserfahrungen (Full-Time, Werkstudent*in, Praktikum, …) \n\nGrundlegendes Verständnis für Datenmodelle und Interesse an Datenstrategie , Datenqualität und der strukturierten Aufbereitung von Daten \n\nSicherer Umgang mit Office-Tools (insb. PowerPoint) \n\n Tiefgreifende Programmierkenntnisse in mindestens einer Programmiersprache (z. B. Python, JavaScript oder TypeScript) sowie sicherer Umgang mit Git und SQL \n\nIdealerweise: Erfahrung mit Containerisierung (Kubernetes, Cloud, Docker) \n\nSchnelle Lernfähigkeit, Lust auf neue Aufgaben und lösungsorientiertes Denken \n\n0-30% Reisetätigkeit (je nach Projekt) \n👉 Vorkenntnisse im Bereich Knowledge Graphs sind nicht erforderlich – wir schulen dich umfassend! \nBenefits \n\n Startup-Vibe: Kurze Wege, flache Hierarchien – bei uns musst du dich am Arbeitsplatz nicht verstellen. \n\n Marktübliches Gehalt: Faire Vergütung, orientiert an deiner Qualifikation und Erfahrung. \n\n Skill-Aufbau: Du baust mit unserer Hilfe Wissen in verschiedenen Wachstumstechnologien auf. Das Gelernte kannst du früh in realen Beratungsprojekten vertiefen. \n\n Mitgestaltung : Du prägst unsere Kultur, Prozesse und Arbeitsweise von Anfang an aktiv mit. \n\n Relevanz : Arbeit an der Front aktueller Daten- und KI-Trends. \n\n Events : Wir machen regelmäßige Teamevents, auch mit anderen Start-Ups. Bei uns hast du die Möglichkeit, die Kölner Gründungswelt kennenzulernen. \n\n Moderner Arbeitsplatz : Im SHIP, einem der innovativsten Arbeitsplätze Deutschlands, mit Zugang zu einem großen Startup-Netzwerk. \n\n Flexibilität : Home-Office-Möglichkeit \n\n Fitnessstudio: Lust auf eine aktive Mittagspause? Unser Büro verfügt über ein modernes Fitnessstudio. \nLust an Board zu kommen? Dann bewirb dich jetzt - wir freuen uns auf dich! \nFind Jobs in Germany on Arbeitnow Data Processing Data Engineer",
+   "posted": "2026-12-18",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.0,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +2.0 (data engineer, sql)",
+    "software +1.5 (python, git, docker, kubernetes)",
+    "skill in title +0.5 (data engineer)",
+    "energy domain +1 (energie, stadtwerk)",
+    "entry level +1.5"
+   ],
+   "flags": [],
+   "matched": [
+    "data engineer",
+    "docker",
+    "git",
+    "kubernetes",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-18",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "data engineer",
+     "docker",
+     "git",
+     "kubernetes",
+     "python",
+     "sql"
+    ],
+    "gaps": [
+     "kubernetes"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:mechanical-engineer-equipment-engineering-munich-14760",
    "title": "Mechanical Engineer - Equipment Engineering",
@@ -2847,224 +2901,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 24,
-   "fetched": 1200,
+   "days": 25,
+   "fetched": 1250,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 24,
-   "fetched": 1194,
+   "days": 25,
+   "fetched": 1244,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 24,
-   "fetched": 1200,
+   "days": 25,
+   "fetched": 1250,
    "good": 3,
    "apply": 2,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 24,
-   "fetched": 59,
+   "days": 25,
+   "fetched": 62,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 24,
-   "fetched": 144,
+   "days": 25,
+   "fetched": 149,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 24,
-   "fetched": 98,
+   "days": 25,
+   "fetched": 102,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 24,
-   "fetched": 1063,
+   "days": 25,
+   "fetched": 1106,
    "good": 1,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 24,
-   "fetched": 48,
+   "days": 25,
+   "fetched": 50,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 24,
-   "fetched": 155,
+   "days": 25,
+   "fetched": 162,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 24,
-   "fetched": 1185,
+   "days": 25,
+   "fetched": 1235,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 24,
-   "fetched": 128,
+   "days": 25,
+   "fetched": 134,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 24,
-   "fetched": 492,
+   "days": 25,
+   "fetched": 513,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 24,
-   "fetched": 80,
+   "days": 25,
+   "fetched": 84,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 24,
-   "fetched": 1200,
+   "days": 25,
+   "fetched": 1250,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 24,
-   "fetched": 1200,
+   "days": 25,
+   "fetched": 1250,
    "good": 1,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 24,
-   "fetched": 491,
+   "days": 25,
+   "fetched": 511,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 24,
-   "fetched": 198,
+   "days": 25,
+   "fetched": 206,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Arbeitnow: latest jobs": {
-   "days": 24,
-   "fetched": 21600,
-   "good": 31,
-   "apply": 12,
+   "days": 25,
+   "fetched": 22500,
+   "good": 32,
+   "apply": 13,
    "last": "2026-12-18"
   },
   "Adzuna: skipped": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: 1KOMMA5°": {
-   "days": 24,
-   "fetched": 8298,
+   "days": 25,
+   "fetched": 8636,
    "good": 7,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: gridX": {
-   "days": 24,
-   "fetched": 24,
+   "days": 25,
+   "fetched": 25,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: TWAICE": {
-   "days": 24,
-   "fetched": 72,
+   "days": 25,
+   "fetched": 74,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: Entrix": {
-   "days": 24,
-   "fetched": 273,
+   "days": 25,
+   "fetched": 285,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: Node Energy": {
-   "days": 24,
-   "fetched": 90,
+   "days": 25,
+   "fetched": 93,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: enspired": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: reLi Energy": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: Enpal": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: Tibber": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: Octopus Energy": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Company: Statkraft": {
-   "days": 24,
-   "fetched": 2061,
+   "days": 25,
+   "fetched": 2144,
    "good": 8,
    "apply": 4,
    "last": "2026-12-18"
   },
   "Company: Modelon": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-18"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 24,
+   "days": 25,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3093,7 +3147,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energiesystemmodellierung",
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -3201,7 +3255,7 @@
   {
    "source": "Company",
    "label": "TWAICE",
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
