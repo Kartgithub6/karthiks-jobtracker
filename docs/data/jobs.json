@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-18T23:01+00:00",
+ "updated": "2026-12-19T01:58+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:senior-high-voltage-systems-engineer-all-genders-munich-401031",
+   "title": "Senior High Voltage Systems Engineer (all genders)",
+   "company": "væridion",
+   "location": "Munich HQ",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-high-voltage-systems-engineer-all-genders-munich-401031",
+   "description": "Your Mission: \nVÆRIDION is a pioneering electric aircraft Original Equipment Manufacturer (OEM) dedicated to revolutionizing regional air mobility and sustainable aviation. We are committed to designing and producing cutting-edge electric conventional take-off and landing (eCTOL) aircraft that provide safe, efficient, and environmentally friendly transportation solutions. \nAs a Senior High Voltage Systems Engineer, you will significantly contribute to the design, development, and certification of the aircraft's high voltage systems. You will work as part of a multi-functional team, reporting to the HV Systems Team Lead, and covering HV system development and electrical integration, including battery systems, power electronics, HV EWIS, distribution equipment and associated sub-systems. Your daily tasks will include a variety of technical activities for the HV Electrical Systems team. \nEvery day will bring new challenges, and you will be given a healthy amount of responsibility and autonomy, always supported by the team. \n  \n Your Day-to-Day: \n\nDefine performance, functional, installation and other applicable system requirements, allocate them to components, and plan and support their validation and verification (V&V) in line with standards such as ARP4754. \n\nDefine HV system functions, architecture, sizing and specifications, and integrate the aircraft HV distribution system to meet safety and performance requirements. \n\nDevelop interface control documents (ICDs) covering physical and functional interfaces with the aircraft structure and related systems. \n\nLead technical tasks for Microliner development and certification, and create system documentation from requirements definition to demonstration of compliance. \n\nDefine aircraft-level HV electrical bonding and grounding requirements and their implementation. \n\nCoordinate HV system safety analyses and systems engineering activities, address environmental conditions including HIRF and EMI, and define lightning protection requirements for the HV propulsion electrical network based on the defined aircraft lightning zones. \n\nDefine and specify the aircraft charging interface, and break down its requirements to component level. \n\nSpecify power quality and electrical insulation requirements and draft the aircraft electrical load analysis, including tasks such as defining and maintaining a Y-capacitance budget for the propulsion electrical network and allocating limits to components. \n\nSupport integration of the HV system digital mock-up (DMU) into the aircraft 3D model. \n\nIdentify, assess and manage suppliers, and own work packages for the development, installation and integration of HV components, including fuses, switches, harnesses and grounding systems. \n\nPerform or support analyses and simulations to improve HV propulsion battery performance, reliability and integration into the propulsion system. \n\nParticipate in supplier technical and program reviews (TRM and PRM) and key milestones, including PDR, CDR, First Flight and Type Certification. \n\nDefine and plan HV equipment qualification campaigns with the Technology Department, suppliers and other stakeholders. \n\nPrepare, commission, troubleshoot and execute HV hardware and software tests, from component benches to full-scale prototypes and aircraft ground and flight tests. \n\nFollow engineering processes and standards, and contribute to design reviews supporting development and certification goals. \n  \n Your Profile: \n\nMaster’s degree or higher in electrical engineering or a related field. \n\nProven experience of at least 5 years in electrical systems design and integration within an aerospace OEM or similar industry (preferably automotive). \n\nExperience with electric aircraft is a plus, including power electronics, energy storage and electric propulsion systems. \n\nWorking knowledge of systems engineering and safety analyses per aerospace standards such as ARP4754 and ARP4761 or automotive standard such as ISO26262. Proficiency on airborne hardware and software qualification per ED-12/ED-80 (DO-178/DO-254), and practical experience with aircraft certification is a plus. \n\nPractical experience with aircraft certification process (preferably EASA/FAA Part 23 or 25). \n\nExperience working in an EASA Part 21J Design Organization, or international equivalent is preferred. \n\nAssertive and clear communication skills, results-oriented, with a strong sense of ownership. \n\nAbility to interact efficiently with customers, authorities, suppliers, and internal organizational units. \n\nProven ability to prioritize, manage, and execute multiple simultaneous tasks. \n\nSkilled in navigating early design uncertainties and driving progress through proactive proposals and collaborative idea sharing. \n\nPositive and optimistic attitude, with a collaborative approach in a multicultural team, adhering to company rules and values. \n\nExcellent verbal and written communication skills in English; proficiency in another European language is a plus. \n\nPassionate about aviation and the electrification of the aviation industry. \n We recognize that women and other under-represented groups are often overlooked in our industry. If you’re excited about this role but don’t meet every listed qualification, we still encourage you to apply. Talent and potential can’t always be captured in a checklist. \n  \n Why us? \n\nBe part of an ambitious team determined to shape the future of aviation. \n\nWe are an in-office company, but we value flexibility and trust employees to manage their schedules responsibly. This may include occasional remote work or adjusting hours to accommodate personal commitments. \n\nSubsidized EGYM Wellpass membership: your (mental) health is important for us. \n\nEnjoy a subsidized lunch with a 5€ company contribution per meal on office days. \n\nBecome a part of our success with virtual stock options. \n\nChoose the option that suits your needs: either a free charging station for your electric car or a public transport job ticket as part of the Deutschlandticket. \n\nLease a high-quality bicycle or e-bike through our JobRad program and benefit from tax advantages. Whether for your daily commute or personal use, enjoy more mobility and sustainability. \n\nPension scheme to support your long-term financial security. \n\nWork in one of our offices in Munich or Delft. Enjoy the modern Balan Campus in Munich or work inside the aerospace ecosystem at TU Delft. \n\nBoost your professional as well as personal growth executing your own ideas and independent projects. \n\nJoin our internal social events and retreats (e.g. cooking, game nights, sports). \nVÆRIDION was founded in 2021 to transform regional air travel with the Microliner, a 100% electric commercial aircraft. By delivering the most energy-efficient aircraft, we are building the future where clean, safe, and affordable electric aviation seamlessly connects people and businesses. We’re bringing together the brightest minds in aerospace, automotive engineering, and business to disrupt the aviation industry. \nFind more English Speaking Jobs in Germany on Arbeitnow Engineering",
+   "posted": "2026-12-19",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.2,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "assets +1.5 (battery, storage, flexibility)",
+    "energy domain +1 (battery, energy)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "battery",
+    "flexibility",
+    "simulation",
+    "storage"
+   ],
+   "found": "2026-12-19",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "battery",
+     "flexibility",
+     "simulation",
+     "storage"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:junior-data-engineer-consultant-cologne-351592",
    "title": "(Junior) Data Engineer & Consultant (m/w/d)",
@@ -2901,228 +2949,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 26,
-   "fetched": 1300,
+   "days": 27,
+   "fetched": 1350,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 26,
-   "fetched": 1294,
+   "days": 27,
+   "fetched": 1344,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 26,
-   "fetched": 1300,
+   "days": 27,
+   "fetched": 1350,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 26,
-   "fetched": 65,
+   "days": 27,
+   "fetched": 68,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 26,
-   "fetched": 154,
+   "days": 27,
+   "fetched": 159,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 26,
-   "fetched": 106,
+   "days": 27,
+   "fetched": 110,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 26,
-   "fetched": 1149,
+   "days": 27,
+   "fetched": 1192,
    "good": 1,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 26,
-   "fetched": 52,
+   "days": 27,
+   "fetched": 54,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 26,
-   "fetched": 169,
+   "days": 27,
+   "fetched": 175,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 26,
-   "fetched": 1285,
+   "days": 27,
+   "fetched": 1335,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 26,
-   "fetched": 140,
+   "days": 27,
+   "fetched": 146,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 26,
-   "fetched": 534,
+   "days": 27,
+   "fetched": 555,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 26,
-   "fetched": 88,
+   "days": 27,
+   "fetched": 92,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 26,
-   "fetched": 1300,
+   "days": 27,
+   "fetched": 1350,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 26,
-   "fetched": 1300,
+   "days": 27,
+   "fetched": 1350,
    "good": 1,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 26,
-   "fetched": 531,
+   "days": 27,
+   "fetched": 551,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 26,
-   "fetched": 214,
+   "days": 27,
+   "fetched": 222,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Arbeitnow: latest jobs": {
-   "days": 26,
-   "fetched": 23400,
-   "good": 32,
+   "days": 27,
+   "fetched": 24300,
+   "good": 33,
    "apply": 13,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Adzuna: skipped": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: 1KOMMA5°": {
-   "days": 26,
-   "fetched": 8974,
+   "days": 27,
+   "fetched": 9312,
    "good": 7,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: gridX": {
-   "days": 26,
-   "fetched": 26,
+   "days": 27,
+   "fetched": 27,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: TWAICE": {
-   "days": 26,
-   "fetched": 76,
+   "days": 27,
+   "fetched": 78,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: Entrix": {
-   "days": 26,
-   "fetched": 297,
+   "days": 27,
+   "fetched": 309,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: Node Energy": {
-   "days": 26,
-   "fetched": 96,
+   "days": 27,
+   "fetched": 99,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: enspired": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: reLi Energy": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: Enpal": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: Tibber": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: Octopus Energy": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: Statkraft": {
-   "days": 26,
-   "fetched": 2224,
+   "days": 27,
+   "fetched": 2304,
    "good": 8,
    "apply": 4,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Company: Modelon": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 26,
+   "days": 27,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   }
  },
  "health": [
@@ -3177,7 +3225,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energiemanagement Python",
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
