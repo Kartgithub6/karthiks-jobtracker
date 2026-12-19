@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-19T01:58+00:00",
+ "updated": "2026-12-19T07:34+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:senior-propulsion-performance-engineer-munich-488662",
+   "title": "Senior Propulsion & Performance Engineer (m/f/d)",
+   "company": "TYTAN Technologies GmbH",
+   "location": "Munich, Bayern, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-propulsion-performance-engineer-munich-488662",
+   "description": "TYTAN Technologies \n The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're looking for people who are driven by ownership, embrace challenges, and are energized by meaningful work. If you're motivated by impact and thrive in dynamic environments, you'll fit right in. \n \n At TYTAN , we aim to set a global standard in autonomous air defense with AI-driven, cost-efficient systems that counter unmanned aerial threats at scale. We protect people. We protect critical infrastructure. We protect European sovereignty. \n \n We are looking for a Senior Propulsion & Performance Engineer to make our interceptor drones faster, more agile and more predictable. You will analyze aerodynamics, stability and performance, build the aerodynamic databases and flight dynamics models our GNC and simulation teams rely on, and size and test the propulsion systems that power our interceptors. You will move between analysis, the thrust stand and flight test data, and see your models turn into better aircraft within short iteration cycles. \n \nYour roadmap to make an impact \n\n Size and analyze the propulsion system, its aerodynamic, thermal and dynamic performance \n\n Select and size propulsion components such as motors, propellers, ESCs, and batteries, or small turbojets and boosters \n\n Optimize propeller and motor matching for high thrust, fast response, and efficiency across dash and loiter conditions \n\n Analyze battery performance under high discharge rates, including voltage sag, thermal behavior, and usable capacity \n\n Plan and run propulsion tests on thrust stands, and support wind tunnel testing where needed \n\n Support aircraft design and performance analysis activities, e.g. conceptual design studies, stability and controllability analysis. \n\n Support the GNC and Simulation teams in building and validating 6-DOF flight dynamics models \n\n Analyze flight test data, use system identification to refine models, and feed results back into design \n\n Document analyses, test results, and design data for internal teams and customers \n \n\n Bachelor’s or Master’s degree in Aerospace Engineering, Mechanical Engineering, or a related field \n\n Strong knowledge of aerodynamics, flight mechanics, and aircraft performance \n\n Solid understanding of propulsion: jet engines, motors, propellers, ESCs, and lithium battery systems \n\n Experience with aerodynamic tools such as XFLR5, AVL, OpenVSP, or similar \n\n Experience with CFD (e.g., ANSYS Fluent, STAR-CCM+, OpenFOAM, or SU2) \n\n Familiarity with propeller analysis tools such as XROTOR or QPROP \n\n Programming skills in Python or MATLAB, and experience with Simulink \n\n Hands-on experience with propulsion testing, thrust stands, and data acquisition \n\n Experience analyzing flight test data and log files \n\n Analytical mindset and the ability to judge which fidelity level a question actually needs \n\n Ability to work in a fast-paced startup or defense environment with short iteration cycles \n\n Eligibility for national security clearance, and possibly EU or national citizenship \n \nNice to have \n\n Experience with small UAVs, high-performance drones, FPV racing drones, or loitering munitions \n\n Knowledge of high-speed aerodynamics or small gas turbine and rocket propulsion \n\n Experience with system identification methods \n\n Experience with wind tunnel testing \n\n Background in defense projects or military standards \n \n Why TYTAN? \n\n Build technology with real operational impact: Develop autonomous defense systems designed to protect lives and strengthen Europe’s security \n\n Shape scalable defense capabilities: Work on solutions built for mass deployment, cost efficiency, resilience, and reliable production at scale \n\n Contribute to networked air defense: Help integrate our systems into multi-layered defense architectures alongside sensors, command systems, and effectors \n\n Develop for real-world operations: Build capabilities together with end users and improve them continuously based on direct operational feedback \n\n Move fast and take ownership: Work in a focused, high-performance team where decisions are made quickly and individual contributions have immediate impact \n\n Define a new generation of defense technology: Join early and help shape the products, engineering standards, culture, and direction of a fast-growing deep-tech company \n\n Work with an international mission-driven team: Collaborate with experienced specialists united by the goal of creating sovereign and effective security capabilities for Europe \n \n Our Benefits \n\n Virtual stock options: Participate in our success through virtual stock options (VSOPs) at the company's current valuation \n\n Monthly allowances: €106/month in flexible benefits including lunch discounts and EGYM Wellpass or shopping credit \n\n Regular health care events: Health check-ups, skin screenings, mental health workshops, and an annual vitamin infusion on us \n\n Referral bonus: Earn a reward when someone you refer joins the team \n\n Regular team events: On- and off-site activities to connect and celebrate together \n\n Corporate discounts: Exclusive employee discounts across a wide range of partner brands \n\n Flexibility : Flexible working hours and hybrid work model, plus a modern Munich office built for focus and collaboration \n \n About us \n At TYTAN, it is more than just a job; it is about embracing autonomy, personal growth, and purpose. Make a lasting impact in the new era of defense! Join us to create a safer world for all. \n WE are an equal-opportunity employer committed to fairness and inclusivity. We do not prioritize any specific religion, gender, nationality, or background. Due to security clearance requirements, affiliations with countries listed under § 13 para. 1 no. 17 SÜG may affect the application process. \n Please note that we currently do not offer visa sponsorship, so we’re only able to consider candidates who already have a valid work permit. All qualified applicants are hereby encouraged to apply. \nFind Jobs in Germany on Arbeitnow Engineering",
+   "posted": "2026-12-19",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +3.0 (simulation, simulink)",
+    "software +0.9 (python)",
+    "assets +1.5 (battery, batterie, flexibility)",
+    "energy domain +1 (batterie, battery)"
+   ],
+   "flags": [
+    "senior title",
+    "mentions visa or relocation support"
+   ],
+   "matched": [
+    "batterie",
+    "battery",
+    "flexibility",
+    "python",
+    "simulation",
+    "simulink"
+   ],
+   "found": "2026-12-19",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "battery",
+     "flexibility",
+     "python",
+     "simulation",
+     "simulink"
+    ],
+    "gaps": [
+     "matlab",
+     "ansys"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:senior-high-voltage-systems-engineer-all-genders-munich-401031",
    "title": "Senior High Voltage Systems Engineer (all genders)",
@@ -2949,224 +3006,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 27,
-   "fetched": 1350,
+   "days": 28,
+   "fetched": 1400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 27,
-   "fetched": 1344,
+   "days": 28,
+   "fetched": 1394,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 27,
-   "fetched": 1350,
+   "days": 28,
+   "fetched": 1400,
    "good": 3,
    "apply": 2,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 27,
-   "fetched": 68,
+   "days": 28,
+   "fetched": 71,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 27,
-   "fetched": 159,
+   "days": 28,
+   "fetched": 164,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 27,
-   "fetched": 110,
+   "days": 28,
+   "fetched": 114,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 27,
-   "fetched": 1192,
+   "days": 28,
+   "fetched": 1235,
    "good": 1,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 27,
-   "fetched": 54,
+   "days": 28,
+   "fetched": 56,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 27,
-   "fetched": 175,
+   "days": 28,
+   "fetched": 181,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 27,
-   "fetched": 1335,
+   "days": 28,
+   "fetched": 1385,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 27,
-   "fetched": 146,
+   "days": 28,
+   "fetched": 152,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 27,
-   "fetched": 555,
+   "days": 28,
+   "fetched": 576,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 27,
-   "fetched": 92,
+   "days": 28,
+   "fetched": 96,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 27,
-   "fetched": 1350,
+   "days": 28,
+   "fetched": 1400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 27,
-   "fetched": 1350,
+   "days": 28,
+   "fetched": 1400,
    "good": 1,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 27,
-   "fetched": 551,
+   "days": 28,
+   "fetched": 571,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 27,
-   "fetched": 222,
+   "days": 28,
+   "fetched": 230,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitnow: latest jobs": {
-   "days": 27,
-   "fetched": 24300,
-   "good": 33,
+   "days": 28,
+   "fetched": 25200,
+   "good": 34,
    "apply": 13,
    "last": "2026-12-19"
   },
   "Adzuna: skipped": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: 1KOMMA5°": {
-   "days": 27,
-   "fetched": 9312,
+   "days": 28,
+   "fetched": 9650,
    "good": 7,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: gridX": {
-   "days": 27,
-   "fetched": 27,
+   "days": 28,
+   "fetched": 28,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: TWAICE": {
-   "days": 27,
-   "fetched": 78,
+   "days": 28,
+   "fetched": 80,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Entrix": {
-   "days": 27,
-   "fetched": 309,
+   "days": 28,
+   "fetched": 321,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Node Energy": {
-   "days": 27,
-   "fetched": 99,
+   "days": 28,
+   "fetched": 102,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: enspired": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: reLi Energy": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Enpal": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Tibber": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Octopus Energy": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Statkraft": {
-   "days": 27,
-   "fetched": 2304,
+   "days": 28,
+   "fetched": 2384,
    "good": 8,
    "apply": 4,
    "last": "2026-12-19"
   },
   "Company: Modelon": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 27,
+   "days": 28,
    "fetched": 0,
    "good": 0,
    "apply": 0,
