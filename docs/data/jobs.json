@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-19T13:31+00:00",
+ "updated": "2026-12-19T17:48+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:instrumentation-development-embedded-engineer-munich-458897",
+   "title": "Instrumentation Development Embedded Engineer",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/instrumentation-development-embedded-engineer-munich-458897",
+   "description": "WHO WE ARE \nProxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are developing the hardware and infrastructure needed to deliver the world’s first commercial stellarator fusion power plant. \nOur concept advances the most mature fusion technology out there, the Wendelstein 7-X stellarator, through two next-generation machines: Alpha and Stellaris. Our work combines stellarator optimization, advanced computation, machine learning, and high-temperature superconducting magnets to unlock higher-performance designs that were previously out of reach. \nTurning these designs into a functioning fusion power plant requires excellence and ownership across every discipline, from physics and engineering to software, manufacturing, law, and business functions. \n \n WHY JOIN PROXIMA FUSION \n\nYou will get to work on some of the most complex tech challenges to bring abundant, safe, clean energy to the world. \n\nYou'll get to join and learn from an exceptional selection of accomplished and driven individuals. \n\nDo your life’s best work and enjoy the journey. \n\nGet to show that big things are possible in Europe when you assemble the best talent. \n \n YOUR IMPACT \nAs the Instrumentation Development Embedded Engineer, you will own the development of high-speed control and protection systems for the Alpha fusion demonstrator, focusing on FPGA-based solutions for plasma heating hardware protection. \nYou will work across the full development lifecycle, from writing and verifying HDL code to developing software-in-the-loop and hardware-in-the-loop testing, integrating embedded software and electronics, and establishing robust development and deployment pipelines. \nYou will also help establish Proxima’s FPGA development capability beyond plasma heating, defining reusable architectures, development workflows, testing methodologies, and HDL best practices that can be adopted across other systems.\n \n WHAT YOU WILL DO \n\nDesign, implement, and maintain HDL-based control and protection systems, starting with plasma heating system protection. \n\nEstablish end-to-end FPGA development workflows, CI/CD pipelines, and SIL/HIL test environments integrated with plant design frameworks. \n\nDevelop embedded software, firmware, and low-level drivers to interface FPGAs with sensors, actuators, and other control systems. \n\nCollaborate across RF, controls, electronics, and systems teams to define system interfaces, ICDs, and verification plans.\n \n WHO YOU ARE \n\nDegree in Electronics, Embedded Systems, or equivalent practical experience. \n\nStrong proficiency in HDL (VHDL, Verilog, SystemVerilog) and software scripting (Python, C/C++). \n\nProven experience integrating FPGAs with hardware peripherals, board-level electronics, and communication interfaces. \n\nFamiliarity with modern software development practices (Git, CI, code review, automated testing). \n\nSystems-thinking approach with strong debugging skills spanning HDL, embedded firmware, and physical hardware. \n Nice to have: \n\nHigh-speed digital interfaces (multi-gigabit serial links, LVDS, SerDes, RF/instrumentation links) and PCB-level signal integrity. \n\nFPGA+processor platforms and MPSoCs (e.g., AMD/Xilinx Zynq UltraScale+). \n\nPrecision timing and synchronization (IEEE 1588 PTP, White Rabbit) \n\nNetwork protocols (Ethernet). \n\nReal-time signal processing, fast protection systems, and high-speed data acquisition in fusion or industrial environments. \n\nHDL design methodologies and techniques for reliable radiation-hardened systems. \n\nSchematic comprehension and custom PCB development. \n \n INTERVIEW PROCESS \n\nRecruiter Interview (30-60 min) \n\nTechnical Screening (30 min) \n\nTechnical Panel (3x60 min) \n\n*This role sits at \"L2\" of our framework, please inquire during the recruitment process for further information. \n At Proxima Fusion, our mission is bold: making limitless clean energy a reality. To get there, we need a high-performing, diverse team that brings different perspectives, challenges assumptions, and builds together with purpose. We know that diversity of thought and experience leads to better ideas, stronger execution, and a more resilient team. We don’t look at how you identify, what you look like, who you choose to worship or what ethnicity you are. We care about what you can bring to the table. \nFind more English Speaking Jobs in Germany on Arbeitnow Stellarator Engineering",
+   "posted": "2026-12-19",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 8.5,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +3.0 (hardware-in-the-loop, hil)",
+    "energy data +1.2 (machine learning)",
+    "software +1.5 (python, git, ci/cd)",
+    "energy domain +1 (energy, power plant)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "ci/cd",
+    "git",
+    "hardware-in-the-loop",
+    "hil",
+    "machine learning",
+    "optimization",
+    "python"
+   ],
+   "found": "2026-12-19",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "ci/cd",
+     "git",
+     "hardware-in-the-loop",
+     "hil",
+     "machine learning",
+     "optimization",
+     "python"
+    ],
+    "gaps": [
+     "c++"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
    "title": "Trainee - Planungsingenieur:in Fernwärme",
@@ -3051,224 +3108,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 29,
-   "fetched": 1450,
+   "days": 30,
+   "fetched": 1500,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 29,
-   "fetched": 1444,
+   "days": 30,
+   "fetched": 1494,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 29,
-   "fetched": 1450,
+   "days": 30,
+   "fetched": 1500,
    "good": 3,
    "apply": 2,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 29,
-   "fetched": 74,
+   "days": 30,
+   "fetched": 77,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 29,
-   "fetched": 169,
+   "days": 30,
+   "fetched": 174,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 29,
-   "fetched": 118,
+   "days": 30,
+   "fetched": 122,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 29,
-   "fetched": 1278,
+   "days": 30,
+   "fetched": 1321,
    "good": 1,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 29,
-   "fetched": 58,
+   "days": 30,
+   "fetched": 60,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 29,
-   "fetched": 187,
+   "days": 30,
+   "fetched": 193,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 29,
-   "fetched": 1435,
+   "days": 30,
+   "fetched": 1485,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 29,
-   "fetched": 158,
+   "days": 30,
+   "fetched": 164,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 29,
-   "fetched": 597,
+   "days": 30,
+   "fetched": 618,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 29,
-   "fetched": 100,
+   "days": 30,
+   "fetched": 104,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 29,
-   "fetched": 1450,
+   "days": 30,
+   "fetched": 1500,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 29,
-   "fetched": 1450,
+   "days": 30,
+   "fetched": 1500,
    "good": 1,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 29,
-   "fetched": 591,
+   "days": 30,
+   "fetched": 611,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 29,
-   "fetched": 238,
+   "days": 30,
+   "fetched": 246,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitnow: latest jobs": {
-   "days": 29,
-   "fetched": 26100,
-   "good": 35,
-   "apply": 13,
+   "days": 30,
+   "fetched": 27000,
+   "good": 36,
+   "apply": 14,
    "last": "2026-12-19"
   },
   "Adzuna: skipped": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: 1KOMMA5°": {
-   "days": 29,
-   "fetched": 9988,
+   "days": 30,
+   "fetched": 10326,
    "good": 7,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: gridX": {
-   "days": 29,
-   "fetched": 29,
+   "days": 30,
+   "fetched": 30,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: TWAICE": {
-   "days": 29,
-   "fetched": 82,
+   "days": 30,
+   "fetched": 84,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Entrix": {
-   "days": 29,
-   "fetched": 333,
+   "days": 30,
+   "fetched": 345,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Node Energy": {
-   "days": 29,
-   "fetched": 105,
+   "days": 30,
+   "fetched": 108,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: enspired": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: reLi Energy": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Enpal": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Tibber": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Octopus Energy": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Statkraft": {
-   "days": 29,
-   "fetched": 2464,
+   "days": 30,
+   "fetched": 2544,
    "good": 8,
    "apply": 4,
    "last": "2026-12-19"
   },
   "Company: Modelon": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 29,
+   "days": 30,
    "fetched": 0,
    "good": 0,
    "apply": 0,
