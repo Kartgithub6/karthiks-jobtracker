@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-19T07:34+00:00",
+ "updated": "2026-12-19T13:31+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
+   "title": "Trainee - Planungsingenieur:in Fernwärme",
+   "company": "Ingenieurbüro Fokus Versorgung GmbH",
+   "location": "Neustadt am Rübenberge",
+   "url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
+   "description": "Fernwärme gestalten – von der ersten Netzphilosophie bis zur fertigen Trasse. \n\nWer ganze Städte mit Wärme versorgen will, lernt das bei uns überall - auf der Baustelle, im Büro, vor Ort bei Kunden und beim mobilen Arbeiten am privaten Schreibtisch: Als Trainee bei der Fokus Versorgung GmbH läufst du überall mit, von der Netzplanung über die Netzberechnung bis zur Bauüberwachung, und fährst mit erfahrenen Ingenieuren direkt zu Kunden und auf Baustellen. Dabei darfst du eigene Interessenschwerpunkte proaktiv erkunden und mitgestalten, denn bei uns zählen kurze Wege und selbstständiges Denken.\n\n Wir bieten Dir: \n\n• Einblicke in alle Bereiche des Unternehmens\n\n• eigene Projekte von Anfang an\n\n• umfangreiche Entwicklungsmöglichkeiten in einem aufstrebenden Unternehmen\n\n• Du bist ein wertvolles Mitglied eines erfolgreichen Teams\n\n• Echte Mitsprache bei der Optimierung von Betriebsabläufen\n\n• Attraktives Gehalt \n\n• 30 Tage Urlaub\n\n• bis zu 4 Tage mobiles Arbeiten pro Woche\n\n• Übernahmegarantie in Festanstellung bei konstant guten Leistungen\n\n Aufgaben: \n\n• Planen von Fernwärmeleitungen nach HOAI LP 1-9\n\n• Rohrstatikberechnung mit Rohr2\n\n• Durchführen von Vorortterminen / Angebotsterminen\n\n• Leistungsverzeichnisse erstellen\n\n• Erstellen von Kostenschätzungen\n\n• Projektmanagement und -Kommunikation\n\n• Planungsberichte erstellen\n\n• Begleitung zur Bauüberwachung\n\n Qualifikationsprofil: \n\n• Du hat einen Bachelor/ Master in Bauingenieur/Maschinenbau/Versorgungstechnik oder vergleichsweise\n\n• Du denkst in kosteneffizienten Lösungen\n\n• Du hast ausgeprägte Problemlösungsfähigkeiten\n\n• Du arbeitest selbstständig und eigenverantwortlich\n\n• Du kommunizierst klar und direkt\n\n• Du hast einen Führerschein der Klasse B\n\n• Du hast gute Deutschkenntnisse (mind. C2 Niveau)\nFind more English Speaking Jobs in Germany on Arbeitnow Building Supply Safety Services Engineering",
+   "posted": "2026-12-19",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.3,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimierung)",
+    "assets +0.9 (fernwärme)",
+    "energy domain +1 (fernwärme)",
+    "entry level +1.5"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "fernwärme",
+    "optimierung"
+   ],
+   "found": "2026-12-19",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "fernwärme",
+     "optimierung"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:senior-propulsion-performance-engineer-munich-488662",
    "title": "Senior Propulsion & Performance Engineer (m/f/d)",
@@ -3006,224 +3051,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 28,
-   "fetched": 1400,
+   "days": 29,
+   "fetched": 1450,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 28,
-   "fetched": 1394,
+   "days": 29,
+   "fetched": 1444,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 28,
-   "fetched": 1400,
+   "days": 29,
+   "fetched": 1450,
    "good": 3,
    "apply": 2,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 28,
-   "fetched": 71,
+   "days": 29,
+   "fetched": 74,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 28,
-   "fetched": 164,
+   "days": 29,
+   "fetched": 169,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 28,
-   "fetched": 114,
+   "days": 29,
+   "fetched": 118,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 28,
-   "fetched": 1235,
+   "days": 29,
+   "fetched": 1278,
    "good": 1,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 28,
-   "fetched": 56,
+   "days": 29,
+   "fetched": 58,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 28,
-   "fetched": 181,
+   "days": 29,
+   "fetched": 187,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 28,
-   "fetched": 1385,
+   "days": 29,
+   "fetched": 1435,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 28,
-   "fetched": 152,
+   "days": 29,
+   "fetched": 158,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 28,
-   "fetched": 576,
+   "days": 29,
+   "fetched": 597,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 28,
-   "fetched": 96,
+   "days": 29,
+   "fetched": 100,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 28,
-   "fetched": 1400,
+   "days": 29,
+   "fetched": 1450,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 28,
-   "fetched": 1400,
+   "days": 29,
+   "fetched": 1450,
    "good": 1,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 28,
-   "fetched": 571,
+   "days": 29,
+   "fetched": 591,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 28,
-   "fetched": 230,
+   "days": 29,
+   "fetched": 238,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Arbeitnow: latest jobs": {
-   "days": 28,
-   "fetched": 25200,
-   "good": 34,
+   "days": 29,
+   "fetched": 26100,
+   "good": 35,
    "apply": 13,
    "last": "2026-12-19"
   },
   "Adzuna: skipped": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: 1KOMMA5°": {
-   "days": 28,
-   "fetched": 9650,
+   "days": 29,
+   "fetched": 9988,
    "good": 7,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: gridX": {
-   "days": 28,
-   "fetched": 28,
+   "days": 29,
+   "fetched": 29,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: TWAICE": {
-   "days": 28,
-   "fetched": 80,
+   "days": 29,
+   "fetched": 82,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Entrix": {
-   "days": 28,
-   "fetched": 321,
+   "days": 29,
+   "fetched": 333,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Node Energy": {
-   "days": 28,
-   "fetched": 102,
+   "days": 29,
+   "fetched": 105,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: enspired": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: reLi Energy": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Enpal": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Tibber": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Octopus Energy": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Company: Statkraft": {
-   "days": 28,
-   "fetched": 2384,
+   "days": 29,
+   "fetched": 2464,
    "good": 8,
    "apply": 4,
    "last": "2026-12-19"
   },
   "Company: Modelon": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-19"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 28,
+   "days": 29,
    "fetched": 0,
    "good": 0,
    "apply": 0,
