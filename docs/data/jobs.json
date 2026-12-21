@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-21T02:29+00:00",
+ "updated": "2026-12-21T09:27+00:00",
  "jobs": [
+  {
+   "id": "smartrecruiters:statkraft1:744000168175919",
+   "title": "Summer Internship 2027 – ‘New Renewables Cost of Energy’ team",
+   "company": "Statkraft",
+   "location": "Oslo, no",
+   "url": "https://jobs.smartrecruiters.com/statkraft1/744000168175919",
+   "sr": [
+    "statkraft1",
+    "744000168175919"
+   ],
+   "description": "For over 130 years, Statkraft has been a pioneer in renewable energy. As Europe's largest producer of renewable power, we're working to renew the way the world is powered.  \n Do you want to spend your summer building a greener future?  \nThrough our Summer Internship Program, you'll gain practical experience, work alongside experienced colleagues, and contribute to meaningful projects in renewable energy. ‘New Renewables Cost of Energy’ team has a global remit to support our solar, wind and BESS projects in estimating and analysing costs and lifetime cost of energy. By defining standardised approaches, we enable projects to undertake techno-economic optimization of projects and support Statkraft in prioritising its capital investments.  \nTo achieve this we develop and maintain cost databases, cost estimation tools and analytical methodologies, which are used by projects internationally.  We work with a wide range of project functions including project managers, engineers, procurement managers and project controllers.  \nAs a summer intern, you will help us explore and implement innovative AI and digital solutions as part of a continuous improvement process for this toolkit.  \nWe are looking for an enthusiastic AI and Computer Science student to help us rethink and evolve how these tools work, exploring how emerging AI technologies can enable a smarter, faster and more effective toolkit. \n What will you work on?  \nYou will have the opportunity to explore and develop practical applications of AI within our ‘cost of energy’ toolkit. Your work will cover some of the aspects outlined below. The final scope will be confirmed closer to the time of your internship and will be aligned with current operational priorities:  \nAI innovation: Identifying and evaluating opportunities to apply generative AI, intelligent agents, machine learning and automation to cost-analysis workflows \nCost data management: Exploring how AI can help identify, extract, interpret and standardise cost information from diverse sources, such as supplier quotations, project budgets and cost estimates, to support the development and maintenance of reliable cost databases \nIntelligent estimation tools: Developing concepts and prototypes to improve capital cost estimation, maintenance cost estimation and cost-of-energy calculations \nQuality management - Investigating approaches to ensuring data quality, source traceability and appropriate validation of AI-generated outputs \nEngineering integration: Investigating how AI can support the interconnecting of engineering design workflows and cost of energy workflows, helping projects to simultaneously evaluate design alternatives and understand implications on cost and investment returns \nPrototyping and implementation: Turning promising ideas into practical digital solutions, demonstrating their potential value and identifying opportunities for further development We are looking for students who:  \nAre in their third to fifth year of university studies in Artificial Intelligence, Computer Science, Machine Learning, Data Science, Software Engineering or a closely related discipline. Students graduating in 2027 are also welcome to apply \nAre passionate about renewable energy and sustainability \nHave strong programming skills, particularly in Python, and knowledge of modern AI technologies, frameworks and development approaches \nAre curious about emerging AI capabilities, including large language models, AI agents, intelligent data retrieval and workflow automation \nEnjoy exploring new technologies and translating innovative ideas into practical, working solutions \nHave an interest in engineering, numerical analysis, cost modelling or the economics of renewable energy. Prior experience in the energy sector is beneficial but not required \nAre motivated, curious, and enjoy working with others Duration: Planned internship period: June 21 - August 13, 2027 (8 weeks)\n\n Vacation: Up to two weeks of optional vacation, to be agreed individually with your hiring manager\n\n Location: Oslo  \n Application Deadline and Contact Information  \n Application deadline: January 15, 2027  \nInterested in joining us this summer? Apply through our recruitment portal by January 15, 2027.  \nFor questions about the recruitment process, contact careers@statkraft.com.  \n We look forward to hearing from you!  \n Statkraft offers competitive terms of employment and benefits schemes, and we’re a trusted employer that puts the safety of our people first. We believe that a safe and healthy working environment is a matter of choice, not chance.  \n Statkraft manages critical infrastructure and services in several countries. The applicant must be eligible for background check before hire.   \n Our vision is to renew the way the world is powered. To navigate the complex journey ahead, we need every voice at the table. We therefore work actively to be a diverse and inclusive workplace and welcome all applicants regardless of background, gender, age, sexual orientation, religious belief, ethnicity, nationality or disability.",
+   "posted": "2026-12-21",
+   "source": "Statkraft careers",
+   "src_group": "Company",
+   "query": "Statkraft",
+   "energy_company": true,
+   "score": 7.6,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +1.8 (modelling)",
+    "energy data +1.2 (machine learning)",
+    "software +0.9 (python)",
+    "assets +0.9 (bess)",
+    "energy domain +2 (bess, energy, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "internship",
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "bess",
+    "machine learning",
+    "modelling",
+    "optimization",
+    "python"
+   ],
+   "found": "2026-12-21",
+   "queries": [
+    "Company: Statkraft"
+   ],
+   "cv": {
+    "mirror": [
+     "bess",
+     "machine learning",
+     "modelling",
+     "optimization",
+     "python"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:instrumentation-development-embedded-engineer-munich-458897",
    "title": "Instrumentation Development Embedded Engineer",
@@ -3108,224 +3169,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 38,
-   "fetched": 1900,
+   "days": 39,
+   "fetched": 1950,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 38,
-   "fetched": 1894,
+   "days": 39,
+   "fetched": 1944,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 38,
-   "fetched": 1900,
+   "days": 39,
+   "fetched": 1950,
    "good": 3,
    "apply": 2,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 38,
-   "fetched": 101,
+   "days": 39,
+   "fetched": 104,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 38,
-   "fetched": 214,
+   "days": 39,
+   "fetched": 219,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 38,
-   "fetched": 154,
+   "days": 39,
+   "fetched": 158,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 38,
-   "fetched": 1665,
+   "days": 39,
+   "fetched": 1709,
    "good": 1,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 38,
-   "fetched": 76,
+   "days": 39,
+   "fetched": 78,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 38,
-   "fetched": 241,
+   "days": 39,
+   "fetched": 247,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 38,
-   "fetched": 1885,
+   "days": 39,
+   "fetched": 1935,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 38,
-   "fetched": 212,
+   "days": 39,
+   "fetched": 217,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 38,
-   "fetched": 786,
+   "days": 39,
+   "fetched": 807,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 38,
-   "fetched": 136,
+   "days": 39,
+   "fetched": 140,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 38,
-   "fetched": 1900,
+   "days": 39,
+   "fetched": 1950,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 38,
-   "fetched": 1900,
+   "days": 39,
+   "fetched": 1950,
    "good": 1,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 38,
-   "fetched": 771,
+   "days": 39,
+   "fetched": 791,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 38,
-   "fetched": 310,
+   "days": 39,
+   "fetched": 318,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitnow: latest jobs": {
-   "days": 38,
-   "fetched": 34200,
+   "days": 39,
+   "fetched": 35100,
    "good": 36,
    "apply": 14,
    "last": "2026-12-21"
   },
   "Adzuna: skipped": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: 1KOMMA5°": {
-   "days": 38,
-   "fetched": 13030,
+   "days": 39,
+   "fetched": 13365,
    "good": 7,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: gridX": {
-   "days": 38,
-   "fetched": 38,
+   "days": 39,
+   "fetched": 39,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: TWAICE": {
-   "days": 38,
-   "fetched": 100,
+   "days": 39,
+   "fetched": 102,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Entrix": {
-   "days": 38,
-   "fetched": 441,
+   "days": 39,
+   "fetched": 453,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Node Energy": {
-   "days": 38,
-   "fetched": 132,
+   "days": 39,
+   "fetched": 135,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: enspired": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: reLi Energy": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Enpal": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Tibber": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Octopus Energy": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Statkraft": {
-   "days": 38,
-   "fetched": 3184,
-   "good": 8,
-   "apply": 4,
+   "days": 39,
+   "fetched": 3275,
+   "good": 9,
+   "apply": 5,
    "last": "2026-12-21"
   },
   "Company: Modelon": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 38,
+   "days": 39,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3372,7 +3433,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 43,
+   "count": 44,
    "error": null
   },
   {
@@ -3396,7 +3457,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Data Scientist Energie",
-   "count": 6,
+   "count": 5,
    "error": null
   },
   {
@@ -3450,7 +3511,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 338,
+   "count": 335,
    "error": null
   },
   {
@@ -3510,7 +3571,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 80,
+   "count": 91,
    "error": null
   },
   {
