@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-21T09:27+00:00",
+ "updated": "2026-12-21T19:20+00:00",
  "jobs": [
+  {
+   "id": "ba:15158-2026291947-S",
+   "refnr": "15158-2026291947-S",
+   "title": "Senior Compliance Officer – Autobidder / Energy Trading (m/w/d)",
+   "company": "Tesla Germany GmbH",
+   "location": "Berlin, BERLIN, DEUTSCHLAND",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15158-2026291947-S",
+   "description": "### What to Expect\n\nTesla is seeking a Senior Compliance Officer to support the scaling up of our battery trading & optimization function into European electricity markets with  Autobidder. Autobidder is our in-house developed advanced algorithmic trading platform which maximizes the value of storage by forecasting prices, analyzing market trends, and optimizing operations in real time. In this role, you will strengthen Tesla’s internal policies and procedures to ensure our commercial operations are in good standing with market rules and governing regulatory obligations. You’ll collaborate closely with engineering, policy, finance, and commercial teams to secure and maintain the necessary market licenses and registrations, while navigating complex regulatory environments. This position is highly cross-functional and critical to Tesla’s expansion into new energy markets. We’re looking for a driven professional with strong market knowledge, proven regulatory experience, and the ability to thrive in dynamic, evolving environments. \n\n### What You’ll Do\n\n* Define requirements and partner with commercial teams to design business processes, systems, and operations to ensure compliance with applicable legal and regulatory obligations and market rules including REMIT. \n* Develop and oversee compliance and risk management frameworks, including reporting, audits, and responses to regulatory or operator requests. \n* Maintain Tesla’s standing with regulatory authorities and system operators; escalate risks and support dispute resolution for fines or penalties. \n* Monitor and interpret policy and regulatory developments; collaborate with Policy & Legal teams to proactively engage stakeholders and shape market design for energy storage assets. \n* Coordinate with global Tesla teams (Policy, Engineering, Product, Commercial, Legal) to build scalable business functions aligned with Tesla’s fast-paced execution culture. \n\n### What You’ll Bring\n\n* 5+ years of compliance experience in European electricity markets\n* Ability to interpret and apply complex regulatory frameworks, and to communicate them effectively to both technical and non-technical stakeholders \n* Strong understanding of European electricity markets and energy trading \n* Experience with developing compliance and risk management frameworks, internal policies and procedures to address compliance obligations related to operating in electricity markets \n* Strong problem-solving, analytical, and decision-making skills, with the ability to operate effectively in ambiguity \n* Excellent collaboration and communication skills, with fluency in English and another European language such as German or French\n* A proactive, curious mindset with a bias for action\n\nTesla is an Equal Opportunity / Affirmative Action employer committed to diversity in the workplace. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, disability, protected veteran status, gender identity or any other factor protected by applicable federal, state or local laws.\n\nTesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.\n\nPrivacy is a top priority for Tesla. We build it into our products and view it as an essential part of our business. To understand more about the data we collect and process as part of your application, please view our Tesla Talent Privacy Notice.\n\n\nApply at: https://www.tesla.com/careers/search/job/291947?source=BA",
+   "posted": "2026-12-21",
+   "source": "Arbeitsagentur",
+   "query": "Energy Optimization",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "energy data +1.2 (forecast)",
+    "assets +1.5 (battery, storage)",
+    "energy domain +1 (battery, energy)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "battery",
+    "forecast",
+    "optimization",
+    "storage"
+   ],
+   "found": "2026-12-21",
+   "queries": [
+    "Arbeitsagentur: Energy Optimization"
+   ],
+   "cv": {
+    "mirror": [
+     "battery",
+     "forecast",
+     "optimization",
+     "storage"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-software-engineer-device-connectivity-go-berlin-228572",
+   "title": "(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)",
+   "company": "1KOMMA5˚",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-software-engineer-device-connectivity-go-berlin-228572",
+   "description": "1KOMMA5° \n\nAt 1KOMMA5° , we pursue a clear vision: Living on wind and sunlight forever for free . To make this a reality, we are building the energy system of the future with Heartbeat AI. Want to be part of it? \n\nWe bring together regional craftsmanship and scalable software: We don't think of solar, batteries, heat pumps, and e-mobility as isolated components, but control them as an intelligent, integrated overall system in our virtual power plant. Directly connected to the electricity market – in real time, fully automated. This way, energy is used when it is available from renewables and particularly cost-effective. By 2030, our goal is to transition 1.5 million households to renewable energies. Over 3,000 people are working towards this every day, at more than 80 locations worldwide, from Finland to Australia. \n\n Want to take responsibility and build solutions that truly matter? Apply now and help us shape the energy world of tomorrow. \n\nLearn about our Product & Tech team! \n\nDeine Position \n\nAt 1KOMMA5°, we connect and manage tens of thousands of distributed energy devices at scale. As a (Senior) Software Engineer - Device Connectivity, you will play a crucial role in integrating OEM devices, such as PV inverters, batteries, charging infrastructure, and heat pumps, into our cutting-edge Heartbeat platform. Your role involves implementing communication protocols, developing software modules on IoT gateway and controller devices, and conducting testing of our energy management system in our lab in Berlin. You will also be providing expert level support for both internal and external stakeholders. Collaborating with cross-functional teams, you'll contribute to the entire product lifecycle. \n\nKey responsibilities include but are not limited to: \n \n\nOwn the technical integration of inverters, batteries, charging infrastructure, and heat pumps into our Heartbeat energy management system, driving projects end-to-end to deliver solutions on time. \n\nEnsure seamless communication and interoperability between different OEM devices. \n\nImplement communication protocols such as Modbus TCP, OCPP, MQTT, EEbus. \n\nDevelop, deploy, and maintain services on our IoT gateway using Go programming. \n\nDiagnose network issues across LAN/WAN, VPN, firewalls, and protocols, and turn that understanding into resilient edge services. \n\nConduct testing of our energy management system in our lab in Berlin. \n\nCollaborate with cross-functional teams to ensure software meets performance and reliability standards. \n\nProvide expert-level support to both internal and external stakeholders. \n\nFoster a culture of experiment-driven innovation within the team \n \n\nDein Profil \n \n\nBachelor's or Master's degree in Computer Science, Electrical/Electronics Engineering, Control Engineering or related field. \n\nProven experience in IoT development and integration, with a focus on integrating diverse OEM devices. \n\nHands-on experience in the development of software modules for IoT devices. \n\nExperience with Go programming is highly preferred. \n\nProficiency in communication protocols such as Modbus TCP, OCPP, and MQTT. \n\nSolid understanding of local area networks (TCP/IP, LAN/WLAN) and experience with device discovery and scanning mechanisms within home networks. \n\nFamiliarity with DevOps practices and tools, including continuous integration and deployment (CI/CD) pipelines. \n\nPrior exposure to energy management systems is desirable. \n\nOutstanding, proactive communication skills: you excel at engaging stakeholders and initiating cross-team collaboration \n\nExcellent troubleshooting and problem-solving skills. \n\nExperience quickly finding your way around in cross-functional teams in a fast pace, interdisciplinary working environment \n\nAn agile and result-oriented mindset and you consider yourself a team player \n\nVery good knowledge of spoken and written English, German is a plus\nBonus points for: \n\nExperience in network or systems administration (routing, firewalls, DNS, DHCP) in a production environment. \n\nFamiliarity with cloud platforms (ideally Google cloud) and their integration in IoT solutions. \n\nPrevious experience in providing support to international stakeholders. \n\nCertifications related to IoT and energy management\nWe are an ambitious and dynamic company with a talented team. We require our engineers to be imaginative, enthusiastic, and willing to tackle new challenges as we strive to provide everyone with renewable energy technologies. \n \n\nBenefits \n \n\nYou are part of an international, dynamic, and highly motivated team of people who have proven to make things happen \n\nYou move in flat hierarchies and have short decision-making paths. You can learn a lot quickly and get involved at different levels \n\nYou will be welcomed by a friendly and familiar team \n\nYou are part of the energy transition and recognize in your daily work what purpose it serves \n\nYou can work in one of our offices in Hamburg, Berlin or Munich \n\nYou create a healthy balance alongside your work and enjoy all the benefits of the EGYM Wellpass \n\nBenefits and discounts are yours with Futurebens \n\nWhether city bike or e-bike - be flexible with our job bike leasing and do something good for the environment at the same time \n \nFind more English Speaking Jobs in Germany on Arbeitnow Embedded Systems Firmware Development",
+   "posted": "2026-12-21",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.3,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +0.9 (ci/cd)",
+    "assets +1.5 (batterie, heat pump, pv, energy management)",
+    "energy domain +2 (batterie, e-mobility, energie)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "batterie",
+    "ci/cd",
+    "energy management",
+    "heat pump",
+    "pv",
+    "virtual power plant"
+   ],
+   "found": "2026-12-21",
+   "queries": [
+    "Arbeitnow: latest jobs",
+    "Company: 1KOMMA5°"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "ci/cd",
+     "energy management",
+     "heat pump",
+     "pv",
+     "virtual power plant"
+    ],
+    "gaps": [
+     "go"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "smartrecruiters:statkraft1:744000168175919",
    "title": "Summer Internship 2027 – ‘New Renewables Cost of Energy’ team",
@@ -3169,224 +3274,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 39,
-   "fetched": 1950,
+   "days": 40,
+   "fetched": 2000,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 39,
-   "fetched": 1944,
-   "good": 0,
+   "days": 40,
+   "fetched": 1993,
+   "good": 1,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 39,
-   "fetched": 1950,
+   "days": 40,
+   "fetched": 2000,
    "good": 3,
    "apply": 2,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 39,
-   "fetched": 104,
+   "days": 40,
+   "fetched": 107,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 39,
-   "fetched": 219,
+   "days": 40,
+   "fetched": 224,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 39,
-   "fetched": 158,
+   "days": 40,
+   "fetched": 162,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 39,
-   "fetched": 1709,
+   "days": 40,
+   "fetched": 1754,
    "good": 1,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 39,
-   "fetched": 78,
+   "days": 40,
+   "fetched": 81,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 39,
-   "fetched": 247,
+   "days": 40,
+   "fetched": 253,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 39,
-   "fetched": 1935,
+   "days": 40,
+   "fetched": 1985,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 39,
-   "fetched": 217,
+   "days": 40,
+   "fetched": 221,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 39,
-   "fetched": 807,
+   "days": 40,
+   "fetched": 828,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 39,
-   "fetched": 140,
+   "days": 40,
+   "fetched": 144,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 39,
-   "fetched": 1950,
+   "days": 40,
+   "fetched": 2000,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 39,
-   "fetched": 1950,
+   "days": 40,
+   "fetched": 2000,
    "good": 1,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 39,
-   "fetched": 791,
+   "days": 40,
+   "fetched": 811,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 39,
-   "fetched": 318,
+   "days": 40,
+   "fetched": 326,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Arbeitnow: latest jobs": {
-   "days": 39,
-   "fetched": 35100,
-   "good": 36,
+   "days": 40,
+   "fetched": 36000,
+   "good": 37,
    "apply": 14,
    "last": "2026-12-21"
   },
   "Adzuna: skipped": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: 1KOMMA5°": {
-   "days": 39,
-   "fetched": 13365,
-   "good": 7,
+   "days": 40,
+   "fetched": 13701,
+   "good": 8,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: gridX": {
-   "days": 39,
-   "fetched": 39,
+   "days": 40,
+   "fetched": 40,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: TWAICE": {
-   "days": 39,
-   "fetched": 102,
+   "days": 40,
+   "fetched": 104,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Entrix": {
-   "days": 39,
-   "fetched": 453,
+   "days": 40,
+   "fetched": 465,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Node Energy": {
-   "days": 39,
-   "fetched": 135,
+   "days": 40,
+   "fetched": 138,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: enspired": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: reLi Energy": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Enpal": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Tibber": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Octopus Energy": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Company: Statkraft": {
-   "days": 39,
-   "fetched": 3275,
+   "days": 40,
+   "fetched": 3362,
    "good": 9,
    "apply": 5,
    "last": "2026-12-21"
   },
   "Company: Modelon": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-21"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 39,
+   "days": 40,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3403,7 +3508,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 50,
+   "count": 49,
    "error": null
   },
   {
@@ -3433,13 +3538,13 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 44,
+   "count": 45,
    "error": null
   },
   {
    "source": "Arbeitsagentur",
    "label": "Digital Twin Energie",
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
@@ -3457,7 +3562,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Data Scientist Energie",
-   "count": 5,
+   "count": 4,
    "error": null
   },
   {
@@ -3511,7 +3616,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 335,
+   "count": 336,
    "error": null
   },
   {
@@ -3571,7 +3676,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 91,
+   "count": 87,
    "error": null
   },
   {
