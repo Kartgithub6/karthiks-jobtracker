@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-22T08:35+00:00",
+ "updated": "2026-12-22T16:31+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:field-value-engineer-munster-411655",
+   "title": "Field Value Engineer (m/f/x)",
+   "company": "RIZM",
+   "location": "Münster",
+   "url": "https://www.arbeitnow.com/jobs/companies/rizm/field-value-engineer-munster-411655",
+   "description": "01 · Why this role exists \n Invest in Values. Produce in Freedom. Boost Europe. \nEurope can reindustrialize if AI, energy markets and industrial processes come together. Some of Europe's largest industrial companies already make their energy decisions with RIZM's Agentic Energy OS, at sites of BMW, BSH and more. \nAs a Field Value Engineer you don't roll out a finished product. You bring our AI agent RIZMO onto industrial sites, teach it how a plant really works and turn that into measurable savings in € per ton. You iterate on customer feedback in hours, not quarters. The site teaches the engine. You are the teacher. \n02 · What you'll do \n\n Build the Digital Twin: Model a customer’s whole energy system (power, gas, steam, heat, waste heat, self-generation, batteries) and calibrate it to reality with meter and OPC UA data. \n\n Find the value: Build business cases and scenarios yourself, e.g. an e-boiler or Power-to-Heat investment against the status quo. \n\n Work with the agent: Review what RIZMO calculates, catch contradictions in the source data before they reach an optimization, and decide what goes to the customer. \n\n Sit with the customer: With the operator, the plant manager and the CFO. You pick up requirements they can’t put into words yet. \n\n Automate yourself away: Every workaround you find goes back into the product, so the next site needs less manual work. \n\n Own the result: Your success is measured in lower €/unit at the customer, not in closed tickets. \n03 · What you bring \nA strong spike in one of these three areas, real curiosity for the other two: \n\n Energy: You understand energy systems, thermodynamics and production processes. Day-ahead, intraday and balancing markets mean something to you. \n\n Applied AI: You build with AI every day and treat hallucinations as an engineering problem. \n\n Commercial ownership: You can talk to a CFO and build a business case that holds. \n\n Speed: You iterate fast and treat customer feedback as the most important input. This one is non-negotiable. \n\n Background: Studies in engineering, energy, physics, industrial engineering or similar. Junior to senior, the level is decided in the process, not by your title. \n\n Languages: German at least B2 (much of the on-site work happens in German) and good English. \n04 · Why you should apply now \nWe are a small team building something big. You'll have real impact from week one. \n\n Real customers: Large industrial sites across Europe, not a pilot in a slide deck. \n\n Career path: Start hands-on at customer sites, then grow into a mid or senior role, closer to the engine room or deeper with our industrial customers. \n\n Compensation: €60k–90k base plus an uncapped bonus of €5–50k. \n\n Founders: You work directly with them. \n\n Tools: A full AI and Claude setup from day one. \n05 · One click, then what? \nFor now it's just one small step: press Apply. Here is a sneak peek at what comes next. \n Your application: Send us your CV and, instead of a classic cover letter, a few honest sentences on these two questions. \n\nWhich energy saving at an industrial site are you proudest of, or would you most like to find? Give us a number in € or kWh. \n\nWhere have you used AI to do something faster or better than you could have done by hand? \n After that: \n\n Intro call: 15–20 minutes on video to get to know each other. \n\n Take-home challenge: A real energy case from industry. \n\n Case presentation: You walk us through your solution. \n\n Day with the founders: At our office. Then we decide together. \nFind more English Speaking Jobs in Germany on Arbeitnow Power Engineering and Environmental Engineering",
+   "posted": "2026-12-22",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 9.1,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +1.8 (digital twin)",
+    "energy data +2.0 (day-ahead, intraday)",
+    "assets +0.9 (batterie)",
+    "energy domain +2 (batterie, energy, energy system)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "batterie",
+    "day-ahead",
+    "digital twin",
+    "intraday",
+    "optimization"
+   ],
+   "found": "2026-12-22",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "day-ahead",
+     "digital twin",
+     "intraday",
+     "optimization"
+    ],
+    "gaps": [
+     "opc ua"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "ba:15158-2026291947-S",
    "refnr": "15158-2026291947-S",
@@ -3274,224 +3329,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 42,
-   "fetched": 2100,
+   "days": 43,
+   "fetched": 2150,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 42,
-   "fetched": 2089,
+   "days": 43,
+   "fetched": 2138,
    "good": 1,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 42,
-   "fetched": 2100,
+   "days": 43,
+   "fetched": 2150,
    "good": 3,
    "apply": 2,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 42,
-   "fetched": 113,
+   "days": 43,
+   "fetched": 116,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 42,
-   "fetched": 234,
+   "days": 43,
+   "fetched": 239,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 42,
-   "fetched": 170,
+   "days": 43,
+   "fetched": 174,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 42,
-   "fetched": 1848,
+   "days": 43,
+   "fetched": 1897,
    "good": 1,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 42,
-   "fetched": 87,
+   "days": 43,
+   "fetched": 90,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 42,
-   "fetched": 265,
+   "days": 43,
+   "fetched": 271,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 42,
-   "fetched": 2084,
+   "days": 43,
+   "fetched": 2134,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 42,
-   "fetched": 229,
+   "days": 43,
+   "fetched": 233,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 42,
-   "fetched": 870,
+   "days": 43,
+   "fetched": 891,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 42,
-   "fetched": 152,
+   "days": 43,
+   "fetched": 156,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 42,
-   "fetched": 2100,
+   "days": 43,
+   "fetched": 2150,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 42,
-   "fetched": 2100,
+   "days": 43,
+   "fetched": 2150,
    "good": 1,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 42,
-   "fetched": 851,
+   "days": 43,
+   "fetched": 870,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 42,
-   "fetched": 342,
+   "days": 43,
+   "fetched": 350,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Arbeitnow: latest jobs": {
-   "days": 42,
-   "fetched": 37800,
-   "good": 37,
-   "apply": 14,
+   "days": 43,
+   "fetched": 38700,
+   "good": 38,
+   "apply": 15,
    "last": "2026-12-22"
   },
   "Adzuna: skipped": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: 1KOMMA5°": {
-   "days": 42,
-   "fetched": 14373,
+   "days": 43,
+   "fetched": 14710,
    "good": 8,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: gridX": {
-   "days": 42,
-   "fetched": 42,
+   "days": 43,
+   "fetched": 43,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: TWAICE": {
-   "days": 42,
-   "fetched": 108,
+   "days": 43,
+   "fetched": 110,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: Entrix": {
-   "days": 42,
-   "fetched": 489,
+   "days": 43,
+   "fetched": 501,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: Node Energy": {
-   "days": 42,
-   "fetched": 144,
+   "days": 43,
+   "fetched": 146,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: enspired": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: reLi Energy": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: Enpal": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: Tibber": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: Octopus Energy": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Company: Statkraft": {
-   "days": 42,
-   "fetched": 3539,
+   "days": 43,
+   "fetched": 3628,
    "good": 9,
    "apply": 5,
    "last": "2026-12-22"
   },
   "Company: Modelon": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-22"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 42,
+   "days": 43,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3508,7 +3563,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 48,
+   "count": 49,
    "error": null
   },
   {
@@ -3592,7 +3647,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 20,
+   "count": 19,
    "error": null
   },
   {
@@ -3616,7 +3671,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 336,
+   "count": 337,
    "error": null
   },
   {
@@ -3640,7 +3695,7 @@
   {
    "source": "Company",
    "label": "Node Energy",
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
