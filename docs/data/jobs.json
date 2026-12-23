@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-23T15:56+00:00",
+ "updated": "2026-12-23T21:08+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:machine-learning-engineer-southampton-83007",
+   "title": "Machine Learning Engineer",
+   "company": "SKAIY",
+   "location": "Southampton",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/skaiy/machine-learning-engineer-southampton-83007",
+   "description": "Southampton – Hybrid (3 days a week onsite) \nAre you looking for a career that’s good for you AND the planet? \nIf you’re an ambitious Machine Learning Engineer who wants to put your strong mathematical skills to work solving one of the biggest challenges of our time, we’d love you to join our team. \nProducing more renewable energy won’t solve the climate crisis on its own. Without being able to predict when and how much power it will generate, we remain reliant on fossil-fuel backup to cover unexpected shortfalls and keep the grid stable. \nThat’s the problem we’re solving at SKAIY. Our combination of deployed hardware and advanced AI tracks approaching clouds and predicts their impact on solar generation, giving energy operators the foresight to balance supply, optimise storage and reduce reliance on fossil-fuel backup. Every improvement in forecast accuracy helps make solar power cheaper to trade and easier to integrate into the grid, allowing more renewable generation to displace gas-fired power. \nOur technology is being successfully trialled with major energy operators, with systems already running on some of the UK’s largest solar farms. We’ve just secured £2.4 million in funding, backed by investors including Ascension Ventures, ACF Investors and Green Angel Ventures, alongside support from Innovate UK. Now we’re looking for talented Machine Learning Engineers to help build the next generation of real-time renewable energy intelligence. \nAs we expand our pilots across Europe, you’ll help turn research models into reliable, high-performance products operating in the real world. We’re hiring with our future leaders in mind. For ambitious people coming out of a Master’s or PhD, this is an opportunity to join at the ground floor, take ownership early and help build the company. As you prove yourself and the team grows, you’ll have the opportunity to take on more responsibility, help shape our technical direction and play a central role in SKAIY’s future. \nYou’ll join a team of seven at Southampton Science Park, working closely with our founders: Dr Tasmiat Rahman, a Southampton Associate Professor specialising in solar forecasting and AI, and Duncan Grierson, a climate tech entrepreneur and investor with 25 years’ experience. It’s an opportunity to deepen your technical expertise while learning how to turn research into products, and build a business around them. \nWhat you’ll work on \nOur sky cameras, sensors and edge AI sit on the solar farm itself. You’ll work across the full machine learning lifecycle: combining imagery, satellite feeds and the solar farm’s power output data, training models on powerful cloud GPUs and deploying them on our edge devices to make forecasts in real time. \n\nDevelop the models: Build, train and evolve multimodal forecasting models, including Vision Transformers and time-series architectures such as ConvLSTM, to predict solar generation and quantify uncertainty. \n\nProve what works: Design rigorous experiments, explore architectures and tune hyperparameters to reduce forecasting error, including RMSE. Evaluate whether improvements hold up in live conditions and help decide which model changes to deploy. \n\nTake models from cloud to edge: Train large-scale models on cloud GPUs, then optimise them for real-time, low-latency inference on edge devices. You’ll tackle practical constraints around computing power, speed and reliability. \n\nBuild the data foundations: Work with the team to design high-volume pipelines that process imagery, satellite and sensor feeds, and electricity generation time-series, handling noisy measurements and gaps in the data. \n\nTurn research into products: Deliver bespoke forecasts for each customer, helping energy operators and traders make better decisions about generation, storage and electricity trading. \nWhat you’ll bring \nYou might be finishing a Master’s or PhD, working as a postdoc, or have a few years’ experience in industry. We’re looking for strong mathematical and statistical skills, the ability to apply them in code and the ambition to help build a company. \nYou’ll bring: \n\nAround one to four years’ experience developing deep learning models, gained through industry work or postgraduate study and research. \n\nStrong proficiency in Python and PyTorch. \n\nAn excellent academic record in mathematics, physics, computer science, engineering or a related quantitative discipline, backed by evidence of strong mathematical reasoning. \n\nA rigorous approach to designing experiments and evaluating models. \n\nConfidence working with imperfect, real-world data and finding robust ways to handle noisy measurements and missing readings. \n\nEnthusiasm for the early stages of a startup: testing ideas, iterating quickly and taking ownership as the technology develops. \n\nA drive to reduce carbon emissions and tackle climate change through your work. \nA Master’s or PhD would be welcome, but isn’t essential. Experience with probabilistic forecasting, weather or energy data, cloud-to-edge deployment or open-source contributions would also be useful. You don’t need an energy industry background. \nWhat you’ll get \nAlongside a competitive salary, depending on experience, we offer: \n\nNegotiable equity, giving you a share in the company’s long-term success. \n\nHybrid working, with three days a week in our Southampton office. \n\n25 days’ annual leave plus bank holidays. \n\nA dedicated training and development budget. \n\nHigh-performance computing equipment and the tools you need. \n\nThe opportunity to become one of SKAIY’s future leaders, with progression driven by your contribution and ability to take on responsibility. \nWant to put your mathematical skills to work on something that matters? Apply with the button on this page. \nFind more English Speaking Jobs in United Kingdom on Arbeitnow Data Scientist",
+   "posted": "2026-12-23",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.4,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +2.0 (forecast, time-series, energy data, data scientist)",
+    "software +0.9 (python)",
+    "assets +0.9 (storage)",
+    "skill in title +0.5 (machine learning)",
+    "energy domain +2 (energy, grid, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "data scientist",
+    "energy data",
+    "forecast",
+    "machine learning",
+    "python",
+    "storage",
+    "time-series"
+   ],
+   "found": "2026-12-23",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "data scientist",
+     "energy data",
+     "forecast",
+     "machine learning",
+     "python",
+     "storage",
+     "time-series"
+    ],
+    "gaps": [
+     "pytorch"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:softwareentwickler-c-net-pruf-und-produktionssysteme-kleinostheim-309481",
    "title": "Softwareentwickler C#/.NET – Prüf- und Produktionssysteme (m/w/d)",
@@ -3532,224 +3591,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 47,
-   "fetched": 2350,
+   "days": 48,
+   "fetched": 2400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 47,
-   "fetched": 2325,
+   "days": 48,
+   "fetched": 2372,
    "good": 1,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 47,
-   "fetched": 2350,
+   "days": 48,
+   "fetched": 2400,
    "good": 3,
    "apply": 2,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 47,
-   "fetched": 128,
+   "days": 48,
+   "fetched": 131,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 47,
-   "fetched": 259,
+   "days": 48,
+   "fetched": 264,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 47,
-   "fetched": 190,
+   "days": 48,
+   "fetched": 194,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 47,
-   "fetched": 2094,
+   "days": 48,
+   "fetched": 2144,
    "good": 2,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 47,
-   "fetched": 102,
+   "days": 48,
+   "fetched": 105,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 47,
-   "fetched": 295,
+   "days": 48,
+   "fetched": 301,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 47,
-   "fetched": 2334,
+   "days": 48,
+   "fetched": 2384,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 47,
-   "fetched": 249,
+   "days": 48,
+   "fetched": 253,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 47,
-   "fetched": 975,
+   "days": 48,
+   "fetched": 996,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 47,
-   "fetched": 172,
+   "days": 48,
+   "fetched": 176,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 47,
-   "fetched": 2350,
+   "days": 48,
+   "fetched": 2400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 47,
-   "fetched": 2350,
+   "days": 48,
+   "fetched": 2400,
    "good": 1,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 47,
-   "fetched": 946,
+   "days": 48,
+   "fetched": 966,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 47,
-   "fetched": 382,
+   "days": 48,
+   "fetched": 390,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitnow: latest jobs": {
-   "days": 47,
-   "fetched": 42300,
-   "good": 41,
-   "apply": 16,
+   "days": 48,
+   "fetched": 43200,
+   "good": 42,
+   "apply": 17,
    "last": "2026-12-23"
   },
   "Adzuna: skipped": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: 1KOMMA5°": {
-   "days": 47,
-   "fetched": 16061,
+   "days": 48,
+   "fetched": 16405,
    "good": 8,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: gridX": {
-   "days": 47,
-   "fetched": 47,
+   "days": 48,
+   "fetched": 48,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: TWAICE": {
-   "days": 47,
-   "fetched": 118,
+   "days": 48,
+   "fetched": 120,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Entrix": {
-   "days": 47,
-   "fetched": 549,
+   "days": 48,
+   "fetched": 561,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Node Energy": {
-   "days": 47,
-   "fetched": 154,
+   "days": 48,
+   "fetched": 156,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: enspired": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: reLi Energy": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Enpal": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Tibber": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Octopus Energy": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Statkraft": {
-   "days": 47,
-   "fetched": 3986,
+   "days": 48,
+   "fetched": 4077,
    "good": 9,
    "apply": 5,
    "last": "2026-12-23"
   },
   "Company: Modelon": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 47,
+   "days": 48,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3766,7 +3825,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 46,
+   "count": 47,
    "error": null
   },
   {
@@ -3850,7 +3909,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 19,
+   "count": 20,
    "error": null
   },
   {
@@ -3874,7 +3933,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 340,
+   "count": 344,
    "error": null
   },
   {
