@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-23T08:28+00:00",
+ "updated": "2026-12-23T15:56+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:softwareentwickler-c-net-pruf-und-produktionssysteme-kleinostheim-309481",
+   "title": "Softwareentwickler C#/.NET – Prüf- und Produktionssysteme (m/w/d)",
+   "company": "Smart Battery Solutions GmbH",
+   "location": "Kleinostheim",
+   "url": "https://www.arbeitnow.com/jobs/companies/smart-battery-solutions-gmbh/softwareentwickler-c-net-pruf-und-produktionssysteme-kleinostheim-309481",
+   "description": "Die Smart Battery Solutions GmbH (SBS) ist ein stark wachsendes, hochinnovatives, eigentümergeführtes mittelständisches Unternehmen in der Batteriebranche mit derzeit knapp 100 Mitarbeitern. Seit über 15 Jahren agiert SBS als führender Batteriehersteller in Deutschland und steht für leistungsstarke, innovative Batterien und ein 360° Service Konzept. Als starker Partner für Batterieentwicklung, Batteriefertigung und Batterieservice in Deutschland liefern wir den gesamten Product-Life-Cycle von Lithium-Ionen-Batterien für die verschiedensten Anwendungsbereiche und Branchen.\n\nIn Züge des Wachstums unseres Unternehmens suchen wir am Standort Kleinostheim einen \n\n\n Softwareentwickler C#/.NET \n Prüf- und Produktionssysteme (m/w/d) \n\nder Software nicht nur schreibt, sondern sie auch in der Produktion zum Laufen bringt.\n\nDEINE AUFGABEN:\n\n \nWeiterentwicklung der Software unserer Prüfstationen in C#/.NET: neue Prüfabläufe, Bedienoberflächen und Batterietypen \nMitgestaltung unseres Servicetools SBI (Smart Battery Interface) – damit lesen wir und unsere Kunden Batterien aus, analysieren sie, ändern Parameter und spielen neue Firmware auf \nAnbindung von Mess- und Prüftechnik: Netzteile, Lasten, Datenerfassung, Scanner, Etikettendrucker und mehr \nInbetriebnahme neuer Produkte und Prüfstationen in unserer Produktion vor Ort \nUnterstützung der Produktion vor Ort: Ursachenfindung und Behebung von Störungen an Prüfstationen, die mit der Software zusammenhängen \nSicherstellung einer vollständigen und rückverfolgbaren Dokumentation jeder Prüfung \nTest und Dokumentation neuer Softwarestände sowie deren sicheres Ausrollen \n\nDU BIETEST UNS:\n\n \nAbgeschlossenes Studium in Informatik, Elektrotechnik, Mechatronik oder eine vergleichbare Qualifikation \nBerufserfahrung in der Softwareentwicklung mit C#/.NET und sicherer Umgang mit Git \nFreude daran, deine Software auch vor Ort an unseren Prüfstationen in der Produktion zu betreuen \nInteresse an Hardware sowie Mess- und Prüftechnik \nStrukturierte und lösungsorientierte Fehlersuche, auch wenn es schnell gehen muss \nGute Deutsch- und Englischkenntnisse \nWünschenswert : WPF, Blazor, MAUI, Docker, CI/CD-Pipelines über Jenkins, Bussysteme (z. B. I2C oder CAN), Mess- und Prüftechnik (VISA/SCPI), SQL-Datenbanken (z. B. PostgreSQL), Code-Reviews und automatisierte Tests sowie Grundwissen zu Lithium-Ionen-Batterien \n\n \n\nWIR BIETEN DIR:\n\n \nSoftware mit Wirkung: Unsere Batterien laufen über die Prüfstände, deren Software du mitentwickelst \nAbwechslung zwischen Schreibtisch, Prüfstand und Produktion \nEin kleines, engagiertes Team mit kurzen Wegen und Raum für eigene IdeenGeförderte Altersvorsorge \n30 Tage Urlaub \nRabatt-Aktionen unseres „Corporate Benefits“ Programms \nEine Gutscheinkarte mit einer monatlichen Aufladung in Höhe von 50 EUR netto nach der Probezeit \nPersönliche Förderung und Weiterentwicklungsmöglichkeiten \nEine moderne, gesunde Arbeitsumgebung mit Steh- und Sitz-Arbeitsplätzen \nKostenfreie Getränke \nEine entspannte Atmosphäre mit „Du-Kultur“, kurzen Kommunikationswegen und hilfsbereiten Kollegen \nBusiness-Bike oder Roller Leasing \n\n \nFind Jobs in Germany on Arbeitnow Software Development",
+   "posted": "2026-12-23",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.1,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +2.0 (postgresql, sql)",
+    "software +1.5 (git, docker, ci/cd)",
+    "assets +1.5 (battery, batterie)",
+    "energy domain +1 (batterie, battery)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "batterie",
+    "battery",
+    "ci/cd",
+    "docker",
+    "git",
+    "postgresql",
+    "sql"
+   ],
+   "found": "2026-12-23",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "battery",
+     "ci/cd",
+     "docker",
+     "git",
+     "postgresql",
+     "sql"
+    ],
+    "gaps": [
+     "c#"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "ba:10000-1209139323-S",
+   "refnr": "10000-1209139323-S",
+   "title": "Professur (W2): Energieinformatik",
+   "company": "Hochschule Esslingen",
+   "location": "Esslingen am Neckar, BADEN_WUERTTEMBERG, DEUTSCHLAND",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209139323-S",
+   "description": "Die Hochschule Esslingen steht für exzellente, praxisorientierte Lehre und innovative Forschung in den Bereichen Technik, Wirtschaft und Soziales. Im Herzen der Region Stuttgart bieten wir ein großes Netzwerk an Partnern im In- und Ausland. Unsere Erfolge zeigen sich in zahlreichen Rankings der besten deutschen Hochschulen für angewandte Wissenschaften. \n\n### Professur (W2): Energieinformatik\n\nFakultät für Angewandte Naturwissenschaften, Energie- und Gebäudetechnik | Kennziffer NG-P-2605\n\nMöchten Sie die Energiewende aktiv mitgestalten, die digitale Transformation des Energiesektors vorantreiben und Studierende an der Schnittstelle von Energietechnik und angewandter Informatik ausbilden? \n\n**Ihre Tätigkeiten**\nWir suchen eine engagierte Persönlichkeit für das Lehrgebiet\nEnergieinformatik\n. Zu Ihren Aufgaben gehört die Vermittlung der Kenntnisse und Methoden der Energieinformatik im Rahmen von Vorlesungen, Übungen und Softwarepraktika in den Bachelor- und Masterstudiengängen der Fakultät. Sie gestalten den neuen Bachelorstudiengang Energieversorgung (EVB) ab dem Wintersemester 27/28 maßgeblich mit und übernehmen Kernlehrveranstaltungen wie Informatik für Energiesysteme, KI-Anwendungen in der Energie- und Gebäudetechnik sowie Simulation und Systemtheorie. Sie betreuen Projekt- und Abschlussarbeiten. Eigenständige Forschungsvorhaben und das Einwerben von Drittmittelprojekten sind gewünscht. \n\n**Sie bringen mit**\n• umfassende Kenntnisse von in der Energietechnik angewendeten Informatik\n• ausgewiesene Expertise in Künstlicher Intelligenz, Machine Learning und Data Science im Umfeld der Energiewirtschaft und Energieversorgung\n• fundierte Kenntnisse in Simulationsumgebungen für Energiesysteme (Versorgungsnetze, Sektorenkopplung, digitale Zwillinge); Erfahrungen in digitaler Netzplanung und Cloud-Diensten\n• ausgeprägtes Interesse an einer praxisorientierten und didaktisch hochwertigen Lehre\n• abgeschlossenes Hochschulstudium, pädagogische Eignung, Befähigung zur wissenschaftlichen Arbeit (in der Regel durch eine Promotion nachgewiesen) und 5-jährige Berufserfahrung, davon 3 Jahre außerhalb des Hochschulbereichs (§47 Landeshochschulgesetz BW)\n• Bereitschaft zur Laborleitung sowie Übernahme von (Grundlagen-)vorlesungen in fachlich benachbarten Gebieten an unseren Standorten\n• Bereitschaft, sich in der akademischen Selbstverwaltung und Weiterentwicklung der Fakultät sowie Hochschule einzubringen\n\n**Wir bieten**\n• Lehre in den zukunftsweisenden Studiengängen Energieversorgung (Bachelor) und Energie- und Gebäudesysteme (Master)\n• hervorragende Forschungsperspektiven mit hochschuleigenem Forschungsanreizprogrammen\n• Kooperationen mit namhaften Industrie- und Wirtschaftspartnern\n• Möglichkeiten zum internationalen Austausch und zur Mitarbeit in Fachgremien\n• Vereinbarkeit von Beruf und Familie im Rahmen der familiengerechten Hochschule und des Dual-Career-Netzwerks\n• Option der teilweisen Lehr-Freistellung zur didaktischen Weiterbildung (GHD-Zertifikat)\n• gute Verkehrsanbindung mit zentraler Lage, inkl. JobBike BW und Zuschuss zum JobTicket BW\n• Fort- und Weiterbildungsangebote innerhalb der Personalentwicklung sowie betriebliches Gesundheitsmanagement\n\n**Interesse?** \nWir freuen uns auf Ihre Bewerbung (inkl. Anschreiben, Lebenslauf, Zeugnissen sowie Nachweisen zu Berufspraxis, Lehrerfahrung und Forschung etc.) bis zum 31.01.2027 über\nhttps://recruitingapp-5456.de.umantis.com/Jobs/1?DesignID=10007&CompanyID=22\n\nBitte geben Sie die Kennziffer NG-P-2605 an. Vielen Dank! \n\nDer Vorlesungsbetrieb findet in Esslingen und Göppingen statt. Bei entsprechender Eignung werden schwerbehinderte Bewerberinnen und Bewerber bevorzugt berücksichtigt. Die Hochschule Esslingen setzt sich für eine Erhöhung des Frauenanteils im Lehr- und Forschungspersonal ein und lädt qualifizierte Frauen besonders herzlich ein, sich zu bewerben. Interessierte Bewerberinnen können sich bei Fragen vorab an den\n**Gleichstellungsbeauftragten Prof. Dr.-Ing. Thomas Rothermel,** [**Thomas.Rothermel@hs-esslingen.de**](mailto:Thomas.Rothermel@hs-esslingen.de), wenden.\n\nWenden Sie sich bei Fragen zur Stelle gerne an:\n\nVorsitz Berufungskommission\nProf. Philipp Akkawi\n\n[philipp.akkawi@hs-esslingen.de](mailto:philipp.akkawi@hs-esslingen.de)\n+49-711-397-3471\n\nPersonalmanagement\nSonja Müller\n\n[sonja.mueller@hs-esslingen.de](mailto:sonja.mueller@hs-esslingen.de)\n+49-711-397-3664\n\nEinblicke in die Fakultät Angewandte Naturwissenschaften, Energie- und Gebäudetechnik:\n[https://www.hs-esslingen.de/angewandte-naturwissenschaften-energie-und-gebaeudetechnik](https://www.hs-esslingen.de/angewandte-naturwissenschaften-energie-und-gebaeudetechnik)\nInformationen zur Professur und zu Berufungsverfahren finden Sie unter\n[https://www.hs-esslingen.de/stellenangebote/](https://www.hs-esslingen.de/stellenangebote/) sowie in den FAQ: [https://www.hs-esslingen.de/he-personal/faq](https://www.hs-esslingen.de/he-personal/faq).\n\nInformationen zu Erhebung von personenbezogenen Daten finden Sie hier:\n[https://www.hs-esslingen.de/datenschutz/](https://www.hs-esslingen.de/datenschutz/).\n.",
+   "posted": "2026-12-23",
+   "source": "Arbeitsagentur",
+   "query": "Simulation Energie",
+   "score": 5.5,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "energy data +1.2 (machine learning)",
+    "energy domain +1 (energie, energiesystem)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "machine learning",
+    "simulation"
+   ],
+   "found": "2026-12-23",
+   "queries": [
+    "Arbeitsagentur: Simulation Energie"
+   ],
+   "cv": {
+    "mirror": [
+     "machine learning",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:post-doctorant-artificial-intelligence-for-sustainable-renewable-energy-production-and-storage-in-subsurface-reservoirs-palaiseau-143762",
    "title": "Post-doctorant : « Artificial Intelligence for Sustainable Renewable Energy Production and Storage in Subsurface Reservoirs”",
@@ -3430,224 +3532,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 46,
-   "fetched": 2300,
+   "days": 47,
+   "fetched": 2350,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 46,
-   "fetched": 2279,
+   "days": 47,
+   "fetched": 2325,
    "good": 1,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 46,
-   "fetched": 2300,
+   "days": 47,
+   "fetched": 2350,
    "good": 3,
    "apply": 2,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 46,
-   "fetched": 125,
+   "days": 47,
+   "fetched": 128,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 46,
-   "fetched": 254,
+   "days": 47,
+   "fetched": 259,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 46,
-   "fetched": 186,
+   "days": 47,
+   "fetched": 190,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 46,
-   "fetched": 2044,
-   "good": 1,
+   "days": 47,
+   "fetched": 2094,
+   "good": 2,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 46,
-   "fetched": 99,
+   "days": 47,
+   "fetched": 102,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 46,
-   "fetched": 289,
+   "days": 47,
+   "fetched": 295,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 46,
-   "fetched": 2284,
+   "days": 47,
+   "fetched": 2334,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 46,
-   "fetched": 245,
+   "days": 47,
+   "fetched": 249,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 46,
-   "fetched": 954,
+   "days": 47,
+   "fetched": 975,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 46,
-   "fetched": 168,
+   "days": 47,
+   "fetched": 172,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 46,
-   "fetched": 2300,
+   "days": 47,
+   "fetched": 2350,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 46,
-   "fetched": 2300,
+   "days": 47,
+   "fetched": 2350,
    "good": 1,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 46,
-   "fetched": 927,
+   "days": 47,
+   "fetched": 946,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 46,
-   "fetched": 374,
+   "days": 47,
+   "fetched": 382,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Arbeitnow: latest jobs": {
-   "days": 46,
-   "fetched": 41400,
-   "good": 40,
-   "apply": 15,
+   "days": 47,
+   "fetched": 42300,
+   "good": 41,
+   "apply": 16,
    "last": "2026-12-23"
   },
   "Adzuna: skipped": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: 1KOMMA5°": {
-   "days": 46,
-   "fetched": 15721,
+   "days": 47,
+   "fetched": 16061,
    "good": 8,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: gridX": {
-   "days": 46,
-   "fetched": 46,
+   "days": 47,
+   "fetched": 47,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: TWAICE": {
-   "days": 46,
-   "fetched": 116,
+   "days": 47,
+   "fetched": 118,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Entrix": {
-   "days": 46,
-   "fetched": 537,
+   "days": 47,
+   "fetched": 549,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Node Energy": {
-   "days": 46,
-   "fetched": 152,
+   "days": 47,
+   "fetched": 154,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: enspired": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: reLi Energy": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Enpal": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Tibber": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Octopus Energy": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Company: Statkraft": {
-   "days": 46,
-   "fetched": 3895,
+   "days": 47,
+   "fetched": 3986,
    "good": 9,
    "apply": 5,
    "last": "2026-12-23"
   },
   "Company: Modelon": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-23"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 46,
+   "days": 47,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3694,7 +3796,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 49,
+   "count": 50,
    "error": null
   },
   {
@@ -3772,7 +3874,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 337,
+   "count": 340,
    "error": null
   },
   {
@@ -3832,7 +3934,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 89,
+   "count": 91,
    "error": null
   },
   {
