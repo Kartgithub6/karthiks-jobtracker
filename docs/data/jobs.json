@@ -1,6 +1,229 @@
 {
- "updated": "2026-12-24T08:27+00:00",
+ "updated": "2026-12-24T15:51+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:full-stack-engineer-london-402507",
+   "title": "Full Stack Engineer",
+   "company": "Spruce",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/full-stack-engineer-london-402507",
+   "description": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, complex and painful. Our mission is to change that: to make it wildly easier and more profitable to run a renewables installation business, and get homes off fossil fuels way faster. \nIn under three years we've become the leading platform for heat pump installers in the UK and Ireland, with around half of all heat pump installations now being managed on Spruce. We've just launched our solar and battery product, and we're building on that to go after even bigger opportunities: every other type of job these installers do, the rest of how they run their business, and a bunch of new countries. \nWe're now on the hunt for truly brilliant engineers to help us move faster and go further. \n  \n🌲 About Spruce \n\nAlmost 20% of the UK's carbon emissions comes from heating homes – there's simply no way to reach net zero without phasing out gas and oil boilers. The alternatives are ready: heat pumps, with their almost-magical ability to turn 1 kW of electricity into 3-5 kW of heat (🤯), and solar and batteries to power them. But getting them installed is slow, inefficient, and just so painful. This makes it hard for installers to grow their businesses and puts off gas engineers from making the switch. Perhaps most critically, it means you can't currently offer a heat pump when someone's boiler breaks and they urgently need heating. \n\nWe're fixing this. We've built a platform for heat pump, solar and battery installers to manage the whole installation journey from initial enquiry through to final compliance paperwork, freeing up their time to focus on what really matters: doing high-quality installations, providing great customer service, and scaling their business. Despite only getting started at the beginning of 2024, we're having a massive impact on installation businesses: halving the time they spend on each job and doubling their sales conversion rates. \n\nWe raised a chunky Seed round last year from top-tier investors and this year have doubled the team and grown revenue 4x. We've expanded into Ireland and are increasingly becoming the operating system for the whole home renewables supply chain. If you can picture a combination of ServiceTitan, Procore, and AutoCAD, you might get a sense of where we're headed… \n  \n🥖 The Role \nYou'll work closely with a small, high-calibre team of engineers, designers and domain experts to build and scale the tools that power our installer software, owning and delivering complex features end-to-end from day one. \nThe problem space is deep and varied, including: \n\nHeat loss modelling and hydronic system design \n\n2D and 3D floor-plan tooling using LiDAR and computer vision \n\nLarge-scale data ingestion and geospatial analysis \n\nOffline-first, collaborative PWAs \n\nHardware integrations (Bluetooth measurement tools, sensors, monitoring systems) \nThis is not CRUD-only work. You'll be working on meaningful production problems from day one that blend physical reality, real-world constraints, and serious impact. \n  \n🥞 Tech Stack \nOur tech stack strives for simplicity, symmetry and efficiency. Our hard problems come from the real world instead of self-made architectural problems. \nYou don't need to know all of the below, but you do need an appetite for full stack mastery and owning the problem end to end: \n\nDocker, Docker Compose \n\nPostgreSQL, PostGIS, Atlas migrations \n\nNode, Prisma \n\nReact, TypeScript, Konva, Tailwind \n  \n🫵 About You \nWe look for the same five things in everyone at Spruce: curiosity; intense drive, ambition and work ethic; a high degree of personal agency and ownership; deep humility and a growth mindset; and excellent craft. \nWe're hiring at mid-level: you've probably been shipping production code for a few years. We care less about titles and more about impact, judgment, and intent. You'll likely have experience with: \n\nModern JavaScript / TypeScript and frontend frameworks \n\nBackend development and API design \n\nRelational databases and data modelling \nBut more importantly, you are: \n\n Product-minded – you want to understand real users and real problems, not just tickets; \n\n Impact-driven – you balance technical quality with momentum and know when \"good enough\" is exactly right; \n\n Comfortable with ownership – you take responsibility for outcomes, not just code; \n\n Candid and collaborative – you challenge ideas openly, receive feedback well, and optimise for the team over ego; \n\n Already using AI intensively – you use it every day to make yourself disproportionately more effective, and you can show us how. \n… and you'll hopefully also love heat pumps! 🤓 \n  \n🌟 Our offer \n\n💰 £50–100k salary, depending on experience \n\n🍰 Equity (options) in the company \n\n🏡 Hybrid working: 2 days in-person a week (London or Bristol), with full-team meetups every fortnight \n\n🏖️ 33 days holiday (25 plus bank holidays) and opportunity to work from abroad for another 30 days each year \n\n🏥 Private Medical Cover (Vitality) \n\n👧 Workplace Nursery Benefit scheme ( YellowNest ) \n\n🧑‍🍼 Enhanced Parental Leave \n\n🚲 Cycle to Work scheme \n\n👨‍👩‍👧‍👦 Brilliant team to learn from and massive opportunity to grow \n  \n🧑‍💻 Working at Spruce \n\nWe're currently a close-knit team of 35, split between London and Bristol. We spend 2–3 days each week working together in-person in both locations, and get everyone together every fortnight. \n\nYou'll have genuine influence from day one. The best idea wins regardless of seniority. We expect you to challenge everything, ask \"why?\" multiple levels deep, and push back when something doesn't make sense. \n\nWe want everyone to spend time with installers on-site, feel their pain points, then rapidly suggest and implement solutions based on real feedback rather than assumptions. \n\nWe move fast and ship imperfect things, learning from users rather than trying to perfect in isolation. When things break, we focus on how we fix it and what we can learn – and never blame. You'll own your outcomes whilst knowing the team has your back. \n\nFeedback is constant, direct, and kind – we'll tell you when something isn't working and expect the same honesty (and empathy) back. \nFind more English Speaking Jobs in United Kingdom on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 9.1,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "energy data +1.2 (postgresql)",
+    "software +1.5 (docker, backend)",
+    "assets +1.5 (battery, batterie, heat pump)",
+    "energy domain +2 (batterie, battery, heat pump)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "battery",
+    "docker",
+    "heat pump",
+    "modelling",
+    "postgresql"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "battery",
+     "docker",
+     "heat pump",
+     "modelling",
+     "postgresql"
+    ],
+    "gaps": [
+     "go",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:product-engineer-london-13069",
+   "title": "Product Engineer",
+   "company": "Spruce",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/product-engineer-london-13069",
+   "description": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, complex and painful. Our mission is to change that: to make it wildly easier and more profitable to run a renewables installation business, and get homes off fossil fuels way faster. \nIn under three years we've become the leading platform for heat pump installers in the UK and Ireland, with around half of all heat pump installations now being managed on Spruce. We've just launched our solar and battery product, and we're building on that to go after even bigger opportunities: every other type of job these installers do, the rest of how they run their business, and a bunch of new countries. \nWe're now on the hunt for truly brilliant product engineers to help us move faster and go further. \n  \n🌲 About Spruce \n\nAlmost 20% of the UK's carbon emissions comes from heating homes – there's simply no way to reach net zero without phasing out gas and oil boilers. The alternatives are ready: heat pumps, with their almost-magical ability to turn 1 kW of electricity into 3-5 kW of heat (🤯), and solar and batteries to power them. But getting them installed is slow, inefficient, and just so painful. This makes it hard for installers to grow their businesses and puts off gas engineers from making the switch. Perhaps most critically, it means you can't currently offer a heat pump when someone's boiler breaks and they urgently need heating. \n\nWe're fixing this. We've built a platform for heat pump, solar and battery installers to manage the whole installation journey from initial enquiry through to final compliance paperwork, freeing up their time to focus on what really matters: doing high-quality installations, providing great customer service, and scaling their business. Despite only getting started at the beginning of 2024, we're having a massive impact on installation businesses: halving the time they spend on each job and doubling their sales conversion rates. \n\nWe raised a chunky Seed round last year from top-tier investors and this year have doubled the team and grown revenue 4x. We've expanded into Ireland and are increasingly becoming the operating system for the whole home renewables supply chain. If you can picture a combination of ServiceTitan, Procore, and AutoCAD, you might get a sense of where we're headed… \n  \n🥖 The Role \nYou'll work closely with a small, high-calibre team of engineers, designers and domain experts to build and scale the tools that power our installer software, owning and delivering complex features end-to-end from day one. \nThe problem space is deep and varied, including: \n\nHeat loss modelling and hydronic system design \n\n2D and 3D floor-plan tooling using LiDAR and computer vision \n\nLarge-scale data ingestion and geospatial analysis \n\nOffline-first, collaborative PWAs \n\nHardware integrations (Bluetooth measurement tools, sensors, monitoring systems) \nThis is not CRUD-only work. You'll be working on meaningful production problems from day one that blend physical reality, real-world constraints, and serious impact. \n  \n🥞 Tech Stack \nOur tech stack strives for simplicity, symmetry and efficiency. Our hard problems come from the real world instead of self-made architectural problems. \nYou don't need to know all of the below, but you do need an appetite for full stack mastery and owning the problem end to end: \n\nDocker, Docker Compose \n\nPostgreSQL, PostGIS, Atlas migrations \n\nNode, Prisma \n\nReact, TypeScript, Konva, Tailwind \n  \n🫵 About You \nWe look for the same five things in everyone at Spruce: curiosity; intense drive, ambition and work ethic; a high degree of personal agency and ownership; deep humility and a growth mindset; and excellent craft. \nWe're hiring at mid-level: you've probably been shipping production code for a few years. We care less about titles and more about impact, judgment, and intent. You'll likely have experience with: \n\nModern JavaScript / TypeScript and frontend frameworks \n\nBackend development and API design \n\nRelational databases and data modelling \nBut more importantly, you are: \n\n Product-minded – you want to understand real users and real problems, not just tickets; \n\n Impact-driven – you balance technical quality with momentum and know when \"good enough\" is exactly right; \n\n Comfortable with ownership – you take responsibility for outcomes, not just code; \n\n Candid and collaborative – you challenge ideas openly, receive feedback well, and optimise for the team over ego; \n\n Already using AI intensively – you use it every day to make yourself disproportionately more effective, and you can show us how. \n… and you'll hopefully also love heat pumps! 🤓 \n  \n🌟 Our offer \n\n💰 £50–100k salary, depending on experience \n\n🍰 Equity (options) in the company \n\n🏡 Hybrid working: 2 days in-person a week (London or Bristol), with full-team meetups every fortnight \n\n🏖️ 33 days holiday (25 plus bank holidays) and opportunity to work from abroad for another 30 days each year \n\n🏥 Private Medical Cover (Vitality) \n\n👧 Workplace Nursery Benefit scheme ( YellowNest ) \n\n🧑‍🍼 Enhanced Parental Leave \n\n🚲 Cycle to Work scheme \n\n👨‍👩‍👧‍👦 Brilliant team to learn from and massive opportunity to grow \n  \n🧑‍💻 Working at Spruce \n\nWe're currently a close-knit team of 35, split between London and Bristol. We spend 2–3 days each week working together in-person in both locations, and get everyone together every fortnight. \n\nYou'll have genuine influence from day one. The best idea wins regardless of seniority. We expect you to challenge everything, ask \"why?\" multiple levels deep, and push back when something doesn't make sense. \n\nWe want everyone to spend time with installers on-site, feel their pain points, then rapidly suggest and implement solutions based on real feedback rather than assumptions. \n\nWe move fast and ship imperfect things, learning from users rather than trying to perfect in isolation. When things break, we focus on how we fix it and what we can learn – and never blame. You'll own your outcomes whilst knowing the team has your back. \n\nFeedback is constant, direct, and kind – we'll tell you when something isn't working and expect the same honesty (and empathy) back. \nFind more English Speaking Jobs in United Kingdom on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 9.1,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "energy data +1.2 (postgresql)",
+    "software +1.5 (docker, backend)",
+    "assets +1.5 (battery, batterie, heat pump)",
+    "energy domain +2 (batterie, battery, heat pump)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "battery",
+    "docker",
+    "heat pump",
+    "modelling",
+    "postgresql"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "battery",
+     "docker",
+     "heat pump",
+     "modelling",
+     "postgresql"
+    ],
+    "gaps": [
+     "go",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:data-analyst-bristol-85741",
+   "title": "Data Analyst",
+   "company": "Spruce",
+   "location": "Bristol",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/data-analyst-bristol-85741",
+   "description": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, complex and painful. Our mission is to change that: to make it wildly easier and more profitable to run a renewables installation business, and get homes off fossil fuels way faster. \nIn under three years we've become the leading platform for heat pump installers in the UK and Ireland, with around half of all heat pump installations now being managed on Spruce. We've just launched our solar and battery product, and we're building on that to go after even bigger opportunities: every other type of job these installers do, the rest of how they run their business, and a bunch of new countries. \nWe're now looking for a Data Analyst to join Spruce: someone who is always thinking about how to improve the process, cares deeply about getting the detail right, and wants to help build the data that powers everything our installers do. \n  \n🌲 About Spruce \n\nAlmost 20% of the UK's carbon emissions comes from heating homes – there's simply no way to reach net zero without phasing out gas and oil boilers. The alternatives are ready: heat pumps, with their almost-magical ability to turn 1 kW of electricity into 3-5 kW of heat (🤯), and solar and batteries to power them. But getting them installed is slow, inefficient, and just so painful. This makes it hard for installers to grow their businesses and puts off gas engineers from making the switch. Perhaps most critically, it means you can't currently offer a heat pump when someone's boiler breaks and they urgently need heating. \n\nWe're fixing this. We've built a platform for heat pump, solar and battery installers to manage the whole installation journey from initial enquiry through to final compliance paperwork, freeing up their time to focus on what really matters: doing high-quality installations, providing great customer service, and scaling their business. Despite only getting started at the beginning of 2024, we're having a massive impact on installation businesses: halving the time they spend on each job and doubling their sales conversion rates. \n\nWe raised a chunky Seed round last year from top-tier investors and this year have doubled the team and grown revenue 4x. We've expanded into Ireland and are increasingly becoming the operating system for the whole home renewables supply chain. If you can picture a combination of ServiceTitan, Procore, and AutoCAD, you might get a sense of where we're headed… \n  \n🥖 The Role \nOur product runs on data: heat pump specs, radiator tables, solar panels, customer metrics. You'll shape how that data is gathered, checked and used, and you'll keep finding smarter ways to do it as we grow. \nYou'll work closely with Spruce's other Data Analyst, and together you'll make sure the product and commercial teams have the data they need to thrive. No two days will be the same, but your work will include: \n\n Automating and innovating – finding new ways to automate our data pipelines and processes, with AI tools at the heart of it, so we can handle a huge and growing amount of data without the busywork. You'll have real freedom to try new tools and ideas. \n\n Heat pump product data – owning our heat pump database: bringing new products on board, building relationships with manufacturers, fixing issues that installers flag, and making sure the platform always matches what's on the market. \n\n Solar and battery data – shaping the data behind our fast-growing solar product (panels, inverters, batteries, mounting kits) as we become the operating system for the whole home renewables supply chain. \n\n Metrics and insight – maintaining and building upon our reporting tooling, producing reports for investors, and digging into product and commercial data to uncover insights that shape what we build and how we grow. \nYou'll also spend time with installers on-site: it's how you'll understand which product data installers actually rely on, and where the gaps bite. \n  \n🫵 About You \nWe look for the same five things in everyone at Spruce: curiosity; intense drive, ambition and work ethic; a high degree of personal agency and ownership; deep humility and a growth mindset; and excellent craft. \nYou'll have 2–3 years' experience in a data analyst role, and you'll ideally be: \n\n Relentlessly proactive – you get things done, naturally take responsibility, and are always making the tooling better; \n\n An Excel wizard – Power Query holds no fear for you, and you can wrangle messy data into something clean and useful; \n\n Curious about code – you've played with Python or similar, and you find yourself thinking “surely this could be automated”. SQL would be a bonus but you can learn it here; \n\n Great at making data easy to use – you can turn numbers into clear dashboards and answers that anyone in the team can pick up and act on; \n\n AI pilled – you use AI tools to automate everything and love learning how to get more out of them; \n\n Comfortable with technical detail – a STEM background helps, but what really matters is that you're happy digging deep into the weeds of a manufacturer's datasheet and won't be content until you make sense of it; \n\n Good at planning and pivoting – you can map out a piece of work, but you're just as happy changing direction when priorities shift (they will); \n\n Bristol-based, or close enough – we'd strongly prefer someone who can be in the Bristol office 2–3 days a week. \n…and you'll hopefully also love heat pumps and all things solar! 🤓 \n  \n🌟 Our offer \n\n💰 Salary £35-45k, depending on experience \n\n🍰 Equity (options) in the company \n\n🏡 Hybrid working: 2–3 days in-person a week in Bristol, with full-team meetups every fortnight \n\n🏖️ 33 days holiday (25 plus bank holidays) and opportunity to work from abroad for another 30 days each year \n\n🏥 Private Medical Cover (Vitality) \n\n👧 Workplace Nursery Benefit scheme ( YellowNest ) \n\n🧑‍🍼 Enhanced Parental Leave \n\n🚲 Cycle to Work scheme \n\n👨‍👩‍👧‍👦 Brilliant team to learn from and massive opportunity to grow \n  \n🧑‍💻 Working at Spruce \n\nWe're currently a close-knit team of 35, split between London and Bristol. We spend 2–3 days each week working together in-person in both locations, and get everyone together every fortnight. \n\nYou'll have genuine influence from day one. The best idea wins regardless of seniority. We expect you to challenge everything, ask \"why?\" multiple levels deep, and push back when something doesn't make sense. \n\nWe want everyone to spend time with installers on-site, feel their pain points, then rapidly suggest and implement solutions based on real feedback rather than assumptions. \n\nWe move fast and ship imperfect things, learning from users rather than trying to perfect in isolation. When things break, we focus on how we fix it and what we can learn – and never blame. You'll own your outcomes whilst knowing the team has your back. \n\nFeedback is constant, direct, and kind – we'll tell you when something isn't working and expect the same honesty (and empathy) back. \nFind Jobs in United Kingdom on Arbeitnow Product",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.7,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +1.2 (sql)",
+    "software +0.9 (python)",
+    "assets +1.5 (battery, batterie, heat pump)",
+    "energy domain +2 (batterie, battery, heat pump)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "batterie",
+    "battery",
+    "heat pump",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "battery",
+     "heat pump",
+     "python",
+     "sql"
+    ],
+    "gaps": [
+     "go"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:aerodynamics-engineer-all-genders-munich-335229",
+   "title": "Aerodynamics Engineer (all genders)",
+   "company": "væridion",
+   "location": "Munich HQ",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/aerodynamics-engineer-all-genders-munich-335229",
+   "description": "Your Mission: \nWe are looking for an Aerodynamics Engineer to join the Flight Physics team. You will further evolve aerodynamic characterization of the Microliner aircraft. Responsibilities include performing trade studies, expanding aerodynamic databases, and contributing to testing campaigns in both laboratory and flight environments. Your work will directly contribute to detailed design of specific aerodynamic features on the aircraft. \nYou will work closely with Propulsion, Structures, Systems, and Certification teams for data exchange, planning of compliance demonstration campaigns, and further requirement capturing. \n  \n Your Day-to-Day: \n\nConduct comprehensive simulation campaigns using in-house and commercial tools: from pre-processing and execution to post-processing, dataset management and interpretation/visualisation. \n\nConduct systematic mesh refinement and grid independence studies to ensure numerical rigor, solution convergence, and high-quality data generation. \n\nPerform uncertainty quantification and validation activities against analytical and wind tunnel test data to ensure reliable and robust aerodynamic databases. \n\nPerform transient CFD simulations of the propeller-airframe configuration for loads calculations, vibration analysis, and installation effects. \n\nPerform flow simulations of the cabin and cockpit compartments to optimize ECS performance. \n\nSet-up and further development of simulation toolchains. \n\nParticipate on activities related to aircraft design and analysis. \n\nClosely collaborate with your colleagues specialized in flight dynamics, loads, aeroelasticity, and aerodynamics. \n\nCreate and maintain documentation. \n\nEnsure consistent data as part of aircraft baselining. \n\nSupport and participate in design reviews. \n\nPrepare and manage simulations. \n  \n Your Profile: \n\nMaster’s and/or PhD degree in Aerospace Engineering, or equivalent. \n\nMinimum 4 years of hands-on experience aerodynamic simulation, preferably within CS 23 aircraft programs operating under a DOA environment or international equivalent. \n\nDemonstrated experience in CFD simulations; ANSYS Fluent is a plus. \n\nSolid understanding of propulsion aerodynamics. \n\nDemonstrated experience in internal flow calculations and low Reynolds number flows. \n\nProficiency in coding (Matlab or alternatively Python). \n\nProficiency in PLM; Dassault’s 3DX platform is a plus. \n\nExperience across the full product development lifecycle, from conceptual and preliminary design through detailed design, verification, validation, and certification (CS 23 or CS 25) is a plus. \n\nExcellent written and verbal communication skills in English; additional European languages are an asset. \n\nSelf-driven, solution-oriented professional with strong ownership mindset and the ability to operate effectively in a dynamic development environment. \n\nStrong personal motivation for aviation and the advancement of electric aircraft technologies. \n We recognize that women and other under-represented groups are often overlooked in our industry. If you’re excited about this role but don’t meet every listed qualification, we still encourage you to apply. Talent and potential can’t always be captured in a checklist. \n  \n Why us? \n\nBe part of an ambitious team determined to shape the future of aviation. \n\nWe are an in-office company, but we value flexibility and trust employees to manage their schedules responsibly. This may include occasional remote work or adjusting hours to accommodate personal commitments. \n\nSubsidized EGYM Wellpass membership: your (mental) health is important for us. \n\nEnjoy a subsidized lunch with a 5€ company contribution per meal on office days. \n\nBecome a part of our success with virtual stock options. \n\nChoose the option that suits your needs: either a free charging station for your electric car or a public transport job ticket as part of the Deutschlandticket. \n\nLease a high-quality bicycle or e-bike through our JobRad program and benefit from tax advantages. Whether for your daily commute or personal use, enjoy more mobility and sustainability. \n\nPension scheme to support your long-term financial security. \n\nWork in one of our offices in Munich or Delft. Enjoy the modern Balan Campus in Munich or work inside the aerospace ecosystem at TU Delft. \n\nBoost your professional as well as personal growth executing your own ideas and independent projects. \n\nJoin our internal social events and retreats (e.g. cooking, game nights, sports). \nVÆRIDION was founded in 2021 to transform regional air travel with the Microliner, a 100% electric commercial aircraft. By delivering the most energy-efficient aircraft, we are building the future where clean, safe, and affordable electric aviation seamlessly connects people and businesses. We’re bringing together the brightest minds in aerospace, automotive engineering, and business to disrupt the aviation industry. \nFind Jobs in Germany on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.1,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "software +0.9 (python)",
+    "assets +0.9 (flexibility)",
+    "energy domain +1 (energy, grid)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "flexibility",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "flexibility",
+     "python",
+     "simulation"
+    ],
+    "gaps": [
+     "matlab",
+     "ansys"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:energy-markets-france-cdd-paris-338639",
    "title": "Energy Markets - France (CDD)",
@@ -3918,224 +4141,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 50,
-   "fetched": 2500,
+   "days": 51,
+   "fetched": 2550,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 50,
-   "fetched": 2465,
+   "days": 51,
+   "fetched": 2511,
    "good": 1,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 50,
-   "fetched": 2500,
+   "days": 51,
+   "fetched": 2550,
    "good": 3,
    "apply": 2,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 50,
-   "fetched": 137,
+   "days": 51,
+   "fetched": 140,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 50,
-   "fetched": 274,
+   "days": 51,
+   "fetched": 279,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 50,
-   "fetched": 202,
+   "days": 51,
+   "fetched": 206,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 50,
-   "fetched": 2241,
+   "days": 51,
+   "fetched": 2287,
    "good": 2,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 50,
-   "fetched": 111,
+   "days": 51,
+   "fetched": 114,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 50,
-   "fetched": 313,
+   "days": 51,
+   "fetched": 319,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 50,
-   "fetched": 2484,
+   "days": 51,
+   "fetched": 2534,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 50,
-   "fetched": 261,
+   "days": 51,
+   "fetched": 265,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 50,
-   "fetched": 1038,
+   "days": 51,
+   "fetched": 1059,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 50,
-   "fetched": 184,
+   "days": 51,
+   "fetched": 188,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 50,
-   "fetched": 2500,
+   "days": 51,
+   "fetched": 2550,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 50,
-   "fetched": 2500,
+   "days": 51,
+   "fetched": 2550,
    "good": 1,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 50,
-   "fetched": 1010,
+   "days": 51,
+   "fetched": 1034,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 50,
-   "fetched": 406,
+   "days": 51,
+   "fetched": 414,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitnow: latest jobs": {
-   "days": 50,
-   "fetched": 45000,
-   "good": 48,
-   "apply": 20,
+   "days": 51,
+   "fetched": 45900,
+   "good": 52,
+   "apply": 23,
    "last": "2026-12-24"
   },
   "Adzuna: skipped": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: 1KOMMA5°": {
-   "days": 50,
-   "fetched": 17093,
+   "days": 51,
+   "fetched": 17437,
    "good": 8,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: gridX": {
-   "days": 50,
-   "fetched": 50,
+   "days": 51,
+   "fetched": 51,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: TWAICE": {
-   "days": 50,
-   "fetched": 124,
+   "days": 51,
+   "fetched": 126,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Entrix": {
-   "days": 50,
-   "fetched": 585,
+   "days": 51,
+   "fetched": 597,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Node Energy": {
-   "days": 50,
-   "fetched": 160,
+   "days": 51,
+   "fetched": 162,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: enspired": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: reLi Energy": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Enpal": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Tibber": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Octopus Energy": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Statkraft": {
-   "days": 50,
-   "fetched": 4257,
+   "days": 51,
+   "fetched": 4346,
    "good": 9,
    "apply": 5,
    "last": "2026-12-24"
   },
   "Company: Modelon": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 50,
+   "days": 51,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -4182,7 +4405,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 47,
+   "count": 46,
    "error": null
   },
   {
@@ -4320,7 +4543,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 90,
+   "count": 89,
    "error": null
   },
   {

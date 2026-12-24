@@ -1,223 +1,223 @@
 {
  "Arbeitsagentur: Energieoptimierung": {
-  "days": 50,
-  "fetched": 2500,
+  "days": 51,
+  "fetched": 2550,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Energy Optimization": {
-  "days": 50,
-  "fetched": 2465,
+  "days": 51,
+  "fetched": 2511,
   "good": 1,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Optimierung Energiesysteme": {
-  "days": 50,
-  "fetched": 2500,
+  "days": 51,
+  "fetched": 2550,
   "good": 3,
   "apply": 2,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Energiesystemmodellierung": {
-  "days": 50,
-  "fetched": 137,
+  "days": 51,
+  "fetched": 140,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Energy System Modelling": {
-  "days": 50,
-  "fetched": 274,
+  "days": 51,
+  "fetched": 279,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Modelica": {
-  "days": 50,
-  "fetched": 202,
+  "days": 51,
+  "fetched": 206,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Simulation Energie": {
-  "days": 50,
-  "fetched": 2241,
+  "days": 51,
+  "fetched": 2287,
   "good": 2,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Digital Twin Energie": {
-  "days": 50,
-  "fetched": 111,
+  "days": 51,
+  "fetched": 114,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Energiemanagement Python": {
-  "days": 50,
-  "fetched": 313,
+  "days": 51,
+  "fetched": 319,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Energy Data Engineer": {
-  "days": 50,
-  "fetched": 2484,
+  "days": 51,
+  "fetched": 2534,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Data Scientist Energie": {
-  "days": 50,
-  "fetched": 261,
+  "days": 51,
+  "fetched": 265,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Batteriespeicher Software": {
-  "days": 50,
-  "fetched": 1038,
+  "days": 51,
+  "fetched": 1059,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Prognose Energie": {
-  "days": 50,
-  "fetched": 184,
+  "days": 51,
+  "fetched": 188,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Operations Research": {
-  "days": 50,
-  "fetched": 2500,
+  "days": 51,
+  "fetched": 2550,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Energy Software Engineer": {
-  "days": 50,
-  "fetched": 2500,
+  "days": 51,
+  "fetched": 2550,
   "good": 1,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Junior Energie Ingenieur": {
-  "days": 50,
-  "fetched": 1010,
+  "days": 51,
+  "fetched": 1034,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitsagentur: Absolvent Energietechnik": {
-  "days": 50,
-  "fetched": 406,
+  "days": 51,
+  "fetched": 414,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Arbeitnow: latest jobs": {
-  "days": 50,
-  "fetched": 45000,
-  "good": 48,
-  "apply": 20,
+  "days": 51,
+  "fetched": 45900,
+  "good": 52,
+  "apply": 23,
   "last": "2026-12-24"
  },
  "Adzuna: skipped": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: 1KOMMA5°": {
-  "days": 50,
-  "fetched": 17093,
+  "days": 51,
+  "fetched": 17437,
   "good": 8,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: gridX": {
-  "days": 50,
-  "fetched": 50,
+  "days": 51,
+  "fetched": 51,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: TWAICE": {
-  "days": 50,
-  "fetched": 124,
+  "days": 51,
+  "fetched": 126,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: Entrix": {
-  "days": 50,
-  "fetched": 585,
+  "days": 51,
+  "fetched": 597,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: Node Energy": {
-  "days": 50,
-  "fetched": 160,
+  "days": 51,
+  "fetched": 162,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: enspired": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: reLi Energy": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: Enpal": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: Tibber": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: Octopus Energy": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Company: Statkraft": {
-  "days": 50,
-  "fetched": 4257,
+  "days": 51,
+  "fetched": 4346,
   "good": 9,
   "apply": 5,
   "last": "2026-12-24"
  },
  "Company: Modelon": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
   "last": "2026-12-24"
  },
  "Watchlist: Salesforce AI Builder": {
-  "days": 50,
+  "days": 51,
   "fetched": 0,
   "good": 0,
   "apply": 0,
