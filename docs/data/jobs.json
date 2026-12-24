@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-24T15:51+00:00",
+ "updated": "2026-12-24T21:07+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:aerodynamics-engineer-all-genders-munich-335229",
+   "title": "Aerodynamics Engineer (all genders)",
+   "company": "væridion",
+   "location": "Munich HQ",
+   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/aerodynamics-engineer-all-genders-munich-335229",
+   "description": "Your Mission: \nWe are looking for an Aerodynamics Engineer to join the Flight Physics team. You will further evolve aerodynamic characterization of the Microliner aircraft. Responsibilities include performing trade studies, expanding aerodynamic databases, and contributing to testing campaigns in both laboratory and flight environments. Your work will directly contribute to detailed design of specific aerodynamic features on the aircraft. \nYou will work closely with Propulsion, Structures, Systems, and Certification teams for data exchange, planning of compliance demonstration campaigns, and further requirement capturing. \n  \n Your Day-to-Day: \n\nConduct comprehensive simulation campaigns using in-house and commercial tools: from pre-processing and execution to post-processing, dataset management and interpretation/visualisation. \n\nConduct systematic mesh refinement and grid independence studies to ensure numerical rigor, solution convergence, and high-quality data generation. \n\nPerform uncertainty quantification and validation activities against analytical and wind tunnel test data to ensure reliable and robust aerodynamic databases. \n\nPerform transient CFD simulations of the propeller-airframe configuration for loads calculations, vibration analysis, and installation effects. \n\nPerform flow simulations of the cabin and cockpit compartments to optimize ECS performance. \n\nSet-up and further development of simulation toolchains. \n\nParticipate on activities related to aircraft design and analysis. \n\nClosely collaborate with your colleagues specialized in flight dynamics, loads, aeroelasticity, and aerodynamics. \n\nCreate and maintain documentation. \n\nEnsure consistent data as part of aircraft baselining. \n\nSupport and participate in design reviews. \n\nPrepare and manage simulations. \n  \n Your Profile: \n\nMaster’s and/or PhD degree in Aerospace Engineering, or equivalent. \n\nMinimum 4 years of hands-on experience aerodynamic simulation, preferably within CS 23 aircraft programs operating under a DOA environment or international equivalent. \n\nDemonstrated experience in CFD simulations; ANSYS Fluent is a plus. \n\nSolid understanding of propulsion aerodynamics. \n\nDemonstrated experience in internal flow calculations and low Reynolds number flows. \n\nProficiency in coding (Matlab or alternatively Python). \n\nProficiency in PLM; Dassault’s 3DX platform is a plus. \n\nExperience across the full product development lifecycle, from conceptual and preliminary design through detailed design, verification, validation, and certification (CS 23 or CS 25) is a plus. \n\nExcellent written and verbal communication skills in English; additional European languages are an asset. \n\nSelf-driven, solution-oriented professional with strong ownership mindset and the ability to operate effectively in a dynamic development environment. \n\nStrong personal motivation for aviation and the advancement of electric aircraft technologies. \n We recognize that women and other under-represented groups are often overlooked in our industry. If you’re excited about this role but don’t meet every listed qualification, we still encourage you to apply. Talent and potential can’t always be captured in a checklist. \n  \n Why us? \n\nBe part of an ambitious team determined to shape the future of aviation. \n\nWe are an in-office company, but we value flexibility and trust employees to manage their schedules responsibly. This may include occasional remote work or adjusting hours to accommodate personal commitments. \n\nSubsidized EGYM Wellpass membership: your (mental) health is important for us. \n\nEnjoy a subsidized lunch with a 5€ company contribution per meal on office days. \n\nBecome a part of our success with virtual stock options. \n\nChoose the option that suits your needs: either a free charging station for your electric car or a public transport job ticket as part of the Deutschlandticket. \n\nLease a high-quality bicycle or e-bike through our JobRad program and benefit from tax advantages. Whether for your daily commute or personal use, enjoy more mobility and sustainability. \n\nPension scheme to support your long-term financial security. \n\nWork in one of our offices in Munich or Delft. Enjoy the modern Balan Campus in Munich or work inside the aerospace ecosystem at TU Delft. \n\nBoost your professional as well as personal growth executing your own ideas and independent projects. \n\nJoin our internal social events and retreats (e.g. cooking, game nights, sports). \nVÆRIDION was founded in 2021 to transform regional air travel with the Microliner, a 100% electric commercial aircraft. By delivering the most energy-efficient aircraft, we are building the future where clean, safe, and affordable electric aviation seamlessly connects people and businesses. We’re bringing together the brightest minds in aerospace, automotive engineering, and business to disrupt the aviation industry. \nFind more English Speaking Jobs in Germany on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.1,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "software +0.9 (python)",
+    "assets +0.9 (flexibility)",
+    "energy domain +1 (energy, grid)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "flexibility",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "flexibility",
+     "python",
+     "simulation"
+    ],
+    "gaps": [
+     "matlab",
+     "ansys"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-control-engineer-nyon-395746",
+   "title": "Senior Control Engineer",
+   "company": "Eh Energy",
+   "location": "Nyon",
+   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/senior-control-engineer-nyon-395746",
+   "description": "About EH Energy \nEH Energy is developing cutting-edge fuel cell technology for heavy duty mobility and large-scale stationary power applications. Our uniquely redesigned product is a significantly more compact fuel cell with high power density and lower costs of production. Faced with the challenges of climate change and the transition to a decentralised energy system, EHG seeks to provide high performance and cost-effective fuel cell solutions to our clients and partners. \nTo help bring this vision to life, we are looking for a Senior Control Engineer to coordinate our efforts in designing control strategies for containerized systems integrating our fuel cell technology alongside equipment such as gas reformers, batteries, and climate control units. You will coordinate the control team and play a key role in shaping how these complex, multi-equipment systems operate safely and efficiently in the field. \n \n Please note we would require you to be onsite, full-time in Switzerland . For details on the visa requirements for relocating to this exceptional Swiss canton, please get in touch and a member of our team will be happy to advise. \n  \n Key Responsibilities: \n\nCoordinate the control engineering activities and define the control architecture and technical roadmap for our fuel cell and containerized power systems \n\nDevelop control strategies, models and algorithms for test-benches, fuel cell system and containerized power supply systems using Matlab/Simulink and Siemens PLCs \n\nCoordinate the transition of prototype control algorithms from Simulink to industrial-quality code in TIA Portal Step 7 \n\nImplement, tune and validate controllers for thermal, air, fuel and power subsystems \n\nDefine and own control requirements, state machines and safety/diagnostic logic \n\nDrive the continuous improvement (performance, efficiency and robustness) of our products \n\nDefine and oversee model-in-the-loop (MIL) testing and validation procedures \n\nManage the complete software life cycle, from requirements through release and maintenance, including dataset management \n\nEstablish coding standards, conduct code reviews and ensure compliance with industrial and certification requirements \n\nCoordinate and develop the control team, including task planning and prioritization \n\nAct as the main control interface with embedded, test and electrical engineering, as well as external partners and suppliers \n  \n Skills and Experience Required: \n\nBSc/MSc in control, electrical, mechatronic or automation engineering is mandatory \n\nMinimum 7 years of experience in control engineering, including at least 2 years in a technical lead or senior role \n\n Skill 1 : Strong experience in process control engineering, particularly with containerized power supply systems; knowledge of programming and implementing safety PLCs is a strong plus \n\n Skill 2 : Strong experience with TIA Portal (Step 7, WinCC, Test Suite), with the ability to structure code to industrial standards and meet certification requirements \n\nExperience with functional safety (e.g. IEC 61508, ISO 13849), including SIL/PL determination and implementation of safety functions \n\nExperience across the complete V-model development cycle, including hazard and risk assessment, requirements definition, safety requirements specification (SRS), verification and validation, and dataset management \n\nExperience with stationary and maritime power applications, with a focus on the US and EU markets and their respective standards and certification requirements \n\nProven team player, with the ability to: \n (i) Coordinate and mentor the control team by clearly explaining your code and helping the team adopt robust industrial methods: you will take the responsibility in developing Skill 1 and Skill 2 across the team \n (ii) Collaborate effectively within interdisciplinary teams \n\nSolid knowledge of control theory, state machines and system identification \n\nStrong experience with MATLAB/Simulink and model-based design is a plus \n\nProfessional working language is in English. \n  \n Start date: Immediately \nFind more English Speaking Jobs in Switzerland on Arbeitnow Engineering Services",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.2,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulink)",
+    "assets +0.9 (batterie)",
+    "energy domain +2 (batterie, energy, energy system)"
+   ],
+   "flags": [
+    "senior title",
+    "check location, not recognised"
+   ],
+   "matched": [
+    "batterie",
+    "simulink"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "simulink"
+    ],
+    "gaps": [
+     "matlab"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:full-stack-engineer-london-402507",
    "title": "Full Stack Engineer",
@@ -164,55 +260,6 @@
     ],
     "gaps": [
      "go"
-    ],
-    "checklist": [
-     "Use the posting's own job title in your CV tagline, if it is honest",
-     "Put the top three matched terms in your first HEXOS or thesis bullets",
-     "Every bullet has a named tool and an outcome you measured",
-     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
-     "German B1 stated plainly. Work authorisation goes in the cover letter",
-     "Two pages, single column, dates as MM/YYYY"
-    ]
-   }
-  },
-  {
-   "id": "arbeitnow:aerodynamics-engineer-all-genders-munich-335229",
-   "title": "Aerodynamics Engineer (all genders)",
-   "company": "væridion",
-   "location": "Munich HQ",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/aerodynamics-engineer-all-genders-munich-335229",
-   "description": "Your Mission: \nWe are looking for an Aerodynamics Engineer to join the Flight Physics team. You will further evolve aerodynamic characterization of the Microliner aircraft. Responsibilities include performing trade studies, expanding aerodynamic databases, and contributing to testing campaigns in both laboratory and flight environments. Your work will directly contribute to detailed design of specific aerodynamic features on the aircraft. \nYou will work closely with Propulsion, Structures, Systems, and Certification teams for data exchange, planning of compliance demonstration campaigns, and further requirement capturing. \n  \n Your Day-to-Day: \n\nConduct comprehensive simulation campaigns using in-house and commercial tools: from pre-processing and execution to post-processing, dataset management and interpretation/visualisation. \n\nConduct systematic mesh refinement and grid independence studies to ensure numerical rigor, solution convergence, and high-quality data generation. \n\nPerform uncertainty quantification and validation activities against analytical and wind tunnel test data to ensure reliable and robust aerodynamic databases. \n\nPerform transient CFD simulations of the propeller-airframe configuration for loads calculations, vibration analysis, and installation effects. \n\nPerform flow simulations of the cabin and cockpit compartments to optimize ECS performance. \n\nSet-up and further development of simulation toolchains. \n\nParticipate on activities related to aircraft design and analysis. \n\nClosely collaborate with your colleagues specialized in flight dynamics, loads, aeroelasticity, and aerodynamics. \n\nCreate and maintain documentation. \n\nEnsure consistent data as part of aircraft baselining. \n\nSupport and participate in design reviews. \n\nPrepare and manage simulations. \n  \n Your Profile: \n\nMaster’s and/or PhD degree in Aerospace Engineering, or equivalent. \n\nMinimum 4 years of hands-on experience aerodynamic simulation, preferably within CS 23 aircraft programs operating under a DOA environment or international equivalent. \n\nDemonstrated experience in CFD simulations; ANSYS Fluent is a plus. \n\nSolid understanding of propulsion aerodynamics. \n\nDemonstrated experience in internal flow calculations and low Reynolds number flows. \n\nProficiency in coding (Matlab or alternatively Python). \n\nProficiency in PLM; Dassault’s 3DX platform is a plus. \n\nExperience across the full product development lifecycle, from conceptual and preliminary design through detailed design, verification, validation, and certification (CS 23 or CS 25) is a plus. \n\nExcellent written and verbal communication skills in English; additional European languages are an asset. \n\nSelf-driven, solution-oriented professional with strong ownership mindset and the ability to operate effectively in a dynamic development environment. \n\nStrong personal motivation for aviation and the advancement of electric aircraft technologies. \n We recognize that women and other under-represented groups are often overlooked in our industry. If you’re excited about this role but don’t meet every listed qualification, we still encourage you to apply. Talent and potential can’t always be captured in a checklist. \n  \n Why us? \n\nBe part of an ambitious team determined to shape the future of aviation. \n\nWe are an in-office company, but we value flexibility and trust employees to manage their schedules responsibly. This may include occasional remote work or adjusting hours to accommodate personal commitments. \n\nSubsidized EGYM Wellpass membership: your (mental) health is important for us. \n\nEnjoy a subsidized lunch with a 5€ company contribution per meal on office days. \n\nBecome a part of our success with virtual stock options. \n\nChoose the option that suits your needs: either a free charging station for your electric car or a public transport job ticket as part of the Deutschlandticket. \n\nLease a high-quality bicycle or e-bike through our JobRad program and benefit from tax advantages. Whether for your daily commute or personal use, enjoy more mobility and sustainability. \n\nPension scheme to support your long-term financial security. \n\nWork in one of our offices in Munich or Delft. Enjoy the modern Balan Campus in Munich or work inside the aerospace ecosystem at TU Delft. \n\nBoost your professional as well as personal growth executing your own ideas and independent projects. \n\nJoin our internal social events and retreats (e.g. cooking, game nights, sports). \nVÆRIDION was founded in 2021 to transform regional air travel with the Microliner, a 100% electric commercial aircraft. By delivering the most energy-efficient aircraft, we are building the future where clean, safe, and affordable electric aviation seamlessly connects people and businesses. We’re bringing together the brightest minds in aerospace, automotive engineering, and business to disrupt the aviation industry. \nFind Jobs in Germany on Arbeitnow Engineering",
-   "posted": "2026-12-24",
-   "source": "Arbeitnow",
-   "query": "latest jobs",
-   "score": 6.1,
-   "verdict": "Worth a look",
-   "reasons": [
-    "simulation +1.8 (simulation)",
-    "software +0.9 (python)",
-    "assets +0.9 (flexibility)",
-    "energy domain +1 (energy, grid)",
-    "no level stated +1"
-   ],
-   "flags": [],
-   "matched": [
-    "flexibility",
-    "python",
-    "simulation"
-   ],
-   "found": "2026-12-24",
-   "queries": [
-    "Arbeitnow: latest jobs"
-   ],
-   "cv": {
-    "mirror": [
-     "flexibility",
-     "python",
-     "simulation"
-    ],
-    "gaps": [
-     "matlab",
-     "ansys"
     ],
     "checklist": [
      "Use the posting's own job title in your CV tagline, if it is honest",
@@ -4141,224 +4188,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 51,
-   "fetched": 2550,
+   "days": 52,
+   "fetched": 2600,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 51,
-   "fetched": 2511,
+   "days": 52,
+   "fetched": 2557,
    "good": 1,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 51,
-   "fetched": 2550,
+   "days": 52,
+   "fetched": 2600,
    "good": 3,
    "apply": 2,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 51,
-   "fetched": 140,
+   "days": 52,
+   "fetched": 143,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 51,
-   "fetched": 279,
+   "days": 52,
+   "fetched": 284,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 51,
-   "fetched": 206,
+   "days": 52,
+   "fetched": 210,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 51,
-   "fetched": 2287,
+   "days": 52,
+   "fetched": 2333,
    "good": 2,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 51,
-   "fetched": 114,
+   "days": 52,
+   "fetched": 117,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 51,
-   "fetched": 319,
+   "days": 52,
+   "fetched": 325,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 51,
-   "fetched": 2534,
+   "days": 52,
+   "fetched": 2584,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 51,
-   "fetched": 265,
+   "days": 52,
+   "fetched": 269,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 51,
-   "fetched": 1059,
+   "days": 52,
+   "fetched": 1080,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 51,
-   "fetched": 188,
+   "days": 52,
+   "fetched": 192,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 51,
-   "fetched": 2550,
+   "days": 52,
+   "fetched": 2600,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 51,
-   "fetched": 2550,
+   "days": 52,
+   "fetched": 2600,
    "good": 1,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 51,
-   "fetched": 1034,
+   "days": 52,
+   "fetched": 1058,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 51,
-   "fetched": 414,
+   "days": 52,
+   "fetched": 422,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitnow: latest jobs": {
-   "days": 51,
-   "fetched": 45900,
-   "good": 52,
+   "days": 52,
+   "fetched": 46800,
+   "good": 54,
    "apply": 23,
    "last": "2026-12-24"
   },
   "Adzuna: skipped": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: 1KOMMA5°": {
-   "days": 51,
-   "fetched": 17437,
+   "days": 52,
+   "fetched": 17781,
    "good": 8,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: gridX": {
-   "days": 51,
-   "fetched": 51,
+   "days": 52,
+   "fetched": 52,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: TWAICE": {
-   "days": 51,
-   "fetched": 126,
+   "days": 52,
+   "fetched": 128,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Entrix": {
-   "days": 51,
-   "fetched": 597,
+   "days": 52,
+   "fetched": 609,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Node Energy": {
-   "days": 51,
-   "fetched": 162,
+   "days": 52,
+   "fetched": 164,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: enspired": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: reLi Energy": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Enpal": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Tibber": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Octopus Energy": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Statkraft": {
-   "days": 51,
-   "fetched": 4346,
+   "days": 52,
+   "fetched": 4435,
    "good": 9,
    "apply": 5,
    "last": "2026-12-24"
   },
   "Company: Modelon": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 51,
+   "days": 52,
    "fetched": 0,
    "good": 0,
    "apply": 0,
