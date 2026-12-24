@@ -1,6 +1,333 @@
 {
- "updated": "2026-12-24T01:43+00:00",
+ "updated": "2026-12-24T08:27+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:energy-markets-france-cdd-paris-338639",
+   "title": "Energy Markets - France (CDD)",
+   "company": "Axle Careers",
+   "location": "France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/axle-careers/energy-markets-france-cdd-paris-338639",
+   "description": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control hundreds of thousands of energy assets. \nWe’re building in a legacy industry and moving gigawatt-hours of electrons in the real world, but we operate at lightning speed, and we’re growing the team to meet customer demand. \nWe’re proud to be supported by world-leading investors, including Energize Capital and Accel. \nRead more about what we’re building here . \nFrance is one of the most important flexibility markets in Europe. This role is critical to accelerating Axle’s growth in France. \n \nAbout the role \nAxle has quickly become the leader in our operational markets, and we’re now looking to expand our reach in France. \nAt the core of our market expansion plans is market analysis. To maximise future revenue, we spend a lot of time understanding the value of flexibility in power markets around the world. \nWe are looking for a technical individual (data scientist, analyst or engineer) with strong knowledge of the French electricity markets and an instinct for commercial value. \nYou will become Axle’s internal expert on French power markets: understanding the market rules, modelling the value, and building relationships with system operators and regulators. We’re scrappy about method and rigorous about conclusions. \nYou will speak fluent French and English. Other European languages will also be an asset. \n \nWhat you will be doing \n\nDeveloping a deep understanding of French energy markets and grid dynamics to understand how trading, compensation, penalties and cash flow work \n\nJumping on the phone with grid operators, regulators and market stakeholders to validate hypotheses and make sense of data \n\nBuilding and optimising models of wholesale/NEBCO, capacity, balancing, ancillary services and local flexibility markets in France to forecast what different assets can earn \n\nSizing the revenue opportunity across markets and products to shape where we expand next \n\nBuilding and evaluating different strategies for cycling a battery or load-shifting an EV charger \n\nMonitoring and shaping energy regulation to accelerate the growth of flexibility. \nThis is an opportunity to gain unique domain expertise and build the quantitative case for first-of-a-kind projects across the world. \n \nWhat we think you need to be successful \n\nDeep quantitative and modelling ability (Python, SQL) \n\nExceptional communication and the ability to turn data into actionable commercial insights \n\nComfort moving fast and making decisions in an evolving environment \n\nDeep knowledge of French electricity markets (NEBCO, Mécanisme de Capacité, Mécanisme d’Ajustement, ancillary services…) \n\nRelationships with regulators, grid operators and other stakeholders (CRE, DGEC, RTE, Enedis, etc.) are a plus \n \nWhat’s in it for you \nThis is a 12 month fixed-term contract (CDD). Compensation is highly competitive and dependent on experience. \nWe operate with a deliberately flat structure and aim to keep pay equitable across the company, with a 1:1 median ratio between founder and team compensation. \nBi-annual retreats to strengthen team connection & shared purpose. \nYou’ll be based in France. To maximise collaboration, we ask that you spend ~1 week per month working from our London office. \nThe opportunity to directly shape the future of energy markets and accelerate the transition to a low-carbon world. \nWe are extremely keen to build a diverse team, and we’re particularly eager to hear from candidates who don't fit the traditional role stereotypes. If you’re motivated by our mission, please do reach out, even if you feel you might not ‘check all the boxes’. \n \nInterview process \n\nInitial interview \n\nTake-home exercise \n\nFinal interview (in-person) \n\nOffer, references, and welcome to the team! \nFind more English Speaking Jobs in France on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 9.1,
+   "verdict": "Apply",
+   "reasons": [
+    "simulation +1.8 (modelling)",
+    "energy data +2.0 (forecast, data scientist, sql)",
+    "software +0.9 (python)",
+    "assets +1.5 (battery, batterie, flexibility)",
+    "energy domain +2 (batterie, battery, decarbon)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "batterie",
+    "battery",
+    "data scientist",
+    "flexibility",
+    "forecast",
+    "modelling",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "battery",
+     "data scientist",
+     "flexibility",
+     "forecast",
+     "modelling",
+     "python",
+     "sql"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:data-science-london-452094",
+   "title": "Data Science",
+   "company": "Axle Careers",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/data-science-london-452094",
+   "description": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control hundreds of thousands of energy assets. \nWe’re building in a legacy industry and moving gigawatt-hours of electrons in the real world, but we operate at lightning speed, and we’re growing the team to meet customer demand. \nWe’re proud to be supported by world-leading investors, including Energize Capital and Accel. \nRead more about what we’re building here . \nAbout the role \nWe're hiring full stack data scientists who love to get into the nitty gritty of the domain, have an instinct for commercial value, and own the entire process from data exploration to production. \n\nBuilding, optimising, and deploying models that operate reliably at scale \n\nDeveloping a deep understanding of energy markets, grid dynamics, and trading strategies \n\nTaking ownership of the full lifecycle of your work, from research and prototyping through to production \n\nWriting clean, production-quality code and contributing to robust, scalable systems \n\nWorking beyond notebooks, turning ideas into real-world, productionised solutions \n \nIt’d be nice if you could bring: \n\nKnowledge of the electricity system, specifically power trading \n\nComfort speaking to clients (we’re a small team and wear many hats) \n\nFamiliarity with time-series data \n \nTech stack \n🐍 We build in Python + React for the frontend (less relevant for this role) \n🐋 Everything we build lives in Docker, for minimal cross-platform faff and maximal reproducibility.\n🤖 Unlimited Claude Code tokens - we are aggressive users and explorers of AI, and encourage everybody to reconsider their workflows regularly \n☁️ We deploy on GCP \n \n \nWhat's in it for you \nA meaningful slice of equity in Axle, alongside a competitive salary, with total compensation ranging from £75k–£200k (base salary + equity). \nWe operate with a deliberately flat structure and aim to keep pay equitable across the company, with a 1:1 median ratio between founder and team compensation. \nEnhanced parental leave to support you through life's meaningful moments. \nBi-annual retreats to strengthen team connection & shared purpose. \nHybrid working - We have a dog-friendly office around Farringdon. To maximize collaboration, we ask that you spend 2-3 days a week in the office. \nThe opportunity to directly shape the future of energy markets and accelerate the transition to a low-carbon world. \n \nWe are extremely keen to build a diverse company, and we’re particularly eager to hear from candidates who don't fit the traditional role stereotypes. If you’re motivated by our mission, please do reach out, even if you feel you might not ‘check all the boxes’. \n \nInterview process \n\nInitial interview \n\nTake-home exercise \n\nFinal interview (in-person) \n\nOffer, references, and welcome to the team! \nCompensation: £75K – £200K \n • Total compensation (base salary + equity) £75K – £200K \nFind Jobs in United Kingdom on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.5,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +2.0 (time-series, data scientist)",
+    "software +1.5 (python, docker)",
+    "assets +0.9 (batterie)",
+    "energy domain +2 (batterie, decarbon, energy)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "batterie",
+    "data scientist",
+    "docker",
+    "python",
+    "time-series"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "data scientist",
+     "docker",
+     "python",
+     "time-series"
+    ],
+    "gaps": [
+     "gcp",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:software-engineer-london-283894",
+   "title": "Software Engineer",
+   "company": "Axle Careers",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/software-engineer-london-283894",
+   "description": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control hundreds of thousands of energy assets. \nWe’re building in a legacy industry and moving gigawatt-hours of electrons in the real world, but we operate at lightning speed, and we’re growing the team to meet customer demand. \nWe’re proud to be supported by world-leading investors, including Energize Capital and Accel. \nRead more about what we’re building here . \nAbout the role \nSoftware Engineers at Axle build the core infrastructure for connecting to distributed energy devices, orchestrating them, and allowing them to participate in electricity markets. \nThis is a generalist Software Engineering role, encompassing product-engineering, devops, and data engineering. We encourage engineers to own as much of the problem-space as they can: you’ll spend time talking to clients, getting feedback from users, and working closely with market operators. \nAt Axle, we work in a deliberately flat structure. That means fewer layers, faster decisions, and more ownership for everyone. \n \nSoftware engineering at Axle looks like \n\nForming a deep understanding of the domain & the business, so you have enough context to execute independently at speed \n\nFocusing on outcomes, not process, and taking ownership for the end product you ship into the world \n\nManaging your own time and those of others to adapt to changing scope and deadlines, delivering 80% of the value in 20% of the time \n \nTech stack \n🐍 We build in Python + React for the frontend \n🐋 Everything we build lives in Docker, for minimal cross-platform faff and maximal reproducibility.\n🤖 Unlimited Claude Code tokens - we are aggressive users and explorers of AI, and encourage everybody to reconsider their workflows regularly \n☁️ We deploy on GCP \n \nWhat's in it for you \nA meaningful slice of equity in Axle, alongside a competitive salary, with total compensation ranging from £75k–£200k (base salary + equity). \nWe operate with a deliberately flat structure and aim to keep pay equitable across the company, with a 1:1 median ratio between founder and team compensation. \nEnhanced parental leave to support you through life's meaningful moments. \nBi-annual retreats to strengthen team connection & shared purpose. \nHybrid working - We have a dog-friendly office around Farringdon. To maximize collaboration, we ask that you spend 2-3 days a week in the office. \nThe opportunity to directly shape the future of energy markets and accelerate the transition to a low-carbon world. \n \nWe are extremely keen to build a diverse company, and we’re particularly eager to hear from candidates who don't fit the traditional role stereotypes. If you’re motivated by our mission, please do reach out, even if you feel you might not ‘check all the boxes’. \n \nInterview process \n\nInitial interview \n\nRemote pair programming \n\nFinal interview (in-person) \n\nOffer, references, and welcome to the team! \nCompensation: £75K – £200K \n • Total Compensation (salary + equity) £75K – £200K \nFind more English Speaking Jobs in United Kingdom on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.7,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +1.2 (data engineer)",
+    "software +1.5 (python, docker)",
+    "assets +0.9 (batterie)",
+    "energy domain +2 (batterie, decarbon, energy)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "batterie",
+    "data engineer",
+    "docker",
+    "python"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "data engineer",
+     "docker",
+     "python"
+    ],
+    "gaps": [
+     "gcp",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-flight-dynamics-engineer-all-genders-munich-bavaria-237633",
+   "title": "Senior Flight Dynamics Engineer (All Genders)",
+   "company": "Skdse",
+   "location": "Munich, Bavaria",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-flight-dynamics-engineer-all-genders-munich-bavaria-237633",
+   "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span style=\"font-family: helvetica, arial, sans-serif;\">WHY JOIN US</span></strong></span></p>\n<ul>\n<li style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">The software and systems you work on directly protect personnel and defend European and national sovereignty.</span></li>\n<li style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">You will work alongside industry-leading minds on autonomous systems, advanced propulsion, and secure cyber platforms.</span></li>\n<li style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We foster a fast-paced, collaborative environment where bold ideas are supported by serious R&amp;D backing.</span></li>\n</ul></div><p><span style=\"font-size: 12pt;\"><strong>ABOUT THE TEAM</strong></span></p>\n<p><span style=\"font-size: 12pt;\">The Flight Science team at STARK is dedicated to developing high-fidelity simulation models for our autonomous aerial systems. We work closely with the Flight Control team as well as program engineering teams across various projects. Our mission is to maximize simulation accuracy and support multidisciplinary engineering efforts across deployable platforms.</span></p>\n<p><span style=\"font-size: 12pt;\"><strong>YOUR MISSION</strong></span></p>\n<p><span style=\"font-size: 12pt;\">As Senior Flight Dynamics Engineer, you will own the evolution of our simulation model architecture and flight dynamics models to maximize simulation fidelity. You will analyze flight test data for system identification, build programs to replicate product–environment interactions, and mentor team members in model development best practices.</span></p>\n<p><span style=\"font-size: 12pt;\"><strong>WHAT YOU WILL DO AT STARK</strong></span></p>\n<ul>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Develop and refine 6-DOF flight dynamics and aerodynamics models (including stability and control derivatives, trim, and linearization) to improve simulation accuracy and performance.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Model and integrate aircraft subsystems, including (electric) propulsion, ESCs, battery dynamics, and actuator models, into our closed-loop 6-DOF simulation environment.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Analyze flight test data to perform system identification and validate model behavior.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Analyze aircraft performance aspects including flight envelope evaluation, range, endurance, climb/glide capabilities, and mission energy consumption.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Define and evolve the overall model architecture within the simulation environment.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Coach and mentor team members working alongside you on model development.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Investigate and resolve engineering challenges related to simulation performance and model fidelity.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Automate requirements validation within simulation workflows to systematically verify system design compliance.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Link configuration optimization routines directly to requirement validation frameworks to streamline trade studies and system performance tuning.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Build and maintain simulation programs to replicate product–environment interactions without real-world testing.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Develop models primarily in MATLAB/Simulink, with integration of C code where required.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Collaborate closely with the GNC team and program engineering teams to support simulation-related needs across projects.</span></li>\n</ul>\n<p><span style=\"font-size: 12pt;\"><strong>WHAT YOU BRING TO THE MISSION</strong></span></p>\n<ul>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Bachelor’s or Master's degree in Aerospace Engineering or similar relevant areas of expertise.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">6+ years of experience in similar positions.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Proven experience in dynamic systems modeling and aircraft simulation.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Strong proficiency in MATLAB and Simulink.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Expertise in data analysis and system identification, extracting system behavior and parameters from test data.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Hands-on experience modeling and integrating aircraft subsystems (e.g., propulsion, batteries, and actuators) into 6-DOF flight simulations.&nbsp;</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Solid background in aircraft performance analysis, covering flight envelope evaluation, climb/glide performance, and mission-level energy/power calculations.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Demonstrated capability in automated verification environments and tying optimization algorithms to performance requirements.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Demonstrated contribution to projects that reached a tested or operational stage.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Excellent communication skills in English (German is considered a plus).</span></li>\n</ul>\n<p><span style=\"font-size: 12pt;\"><strong>NICE TO HAVE</strong></span></p>\n<ul>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Experience with deployment and integration of simulation models (CI/CD).</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Programming skills (e.g., C, Python, or other languages) for task automation and model enhancement.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Strong reporting and documentation skills to communicate complex technical insights clearly.</span></li>\n<li style=\"font-size: 12pt;\"><span style=\"font-size: 12pt;\">Familiarity with systems engineering frameworks, automated trade study toolchains, or model-based systems engineering (MBSE).</span></li>\n</ul><div class=\"content-conclusion\"><p><span style=\"font-size: 12pt;\"><span style=\"font-family: helvetica, arial, sans-serif;\">If you're interested in building the future of European Defence with us, and you see yourself reflected on the description above, please send us your <strong>CV in English</strong>. We're looking forward to meeting you!</span></span></p>\n<p>&nbsp;</p>\n<p><span style=\"font-size: 12pt;\"><strong>SECURITY CLEARANCE</strong></span></p>\n<p><span style=\"font-size: 12pt;\">Due to the nature of our work in the defence sector, candidates must be eligible to obtain and maintain the appropriate security clearance required for this position. Details will be provided during the recruitment process.</span></p>\n<p>&nbsp;</p>\n<p><span style=\"font-size: 12pt;\"><strong>EQUAL OPPORTUNITY</strong></span></p>\n<p><span style=\"font-size: 12pt;\">We are an equal-opportunity employer committed to fostering a diverse and inclusive workplace. All qualified applicants will receive consideration for employment without regard to race, colour, religion, sex, national origin, disability, or any other characteristic protected by applicable law.</span></p></div>\nFind Jobs in Germany on Arbeitnow Flight Science",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 6.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +3.0 (simulation, simulink, modeling)",
+    "software +1.5 (python, ci/cd)",
+    "assets +1.5 (battery, batterie)",
+    "energy domain +2 (batterie, battery, energy)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "batterie",
+    "battery",
+    "ci/cd",
+    "modeling",
+    "optimization",
+    "python",
+    "simulation",
+    "simulink"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "battery",
+     "ci/cd",
+     "modeling",
+     "optimization",
+     "python",
+     "simulation",
+     "simulink"
+    ],
+    "gaps": [
+     "matlab"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:solutions-engineer-london-53877",
+   "title": "Solutions Engineer",
+   "company": "Axle Careers",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/solutions-engineer-london-53877",
+   "description": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control hundreds of thousands of energy assets. \nWe’re building in a legacy industry and moving gigawatt-hours of electrons in the real world, but we operate at lightning speed, and we’re growing the team to meet customer demand. \nWe’re proud to be supported by world-leading investors, including Energize Capital and Accel. \nRead more about what we’re building here . \n About the role \nSolutions Engineers at Axle build the integrations and technical infrastructure that enable our customers to connect distributed energy devices, orchestrate them, and participate in electricity markets. \nThis is a generalist engineering role, encompassing core software engineering, customer implementation, and solution design. You will work closely with our customers to understand their technical requirements, build integrations, solve complex technical challenges, and help shape our product based on real world feedback. \nWe encourage engineers to own as much of the problem space as they can. You will spend time talking to customers, getting feedback from users, and working closely with market operators, while collaborating with Product to deliver scalable engineering solutions. \nAt Axle, we work in a deliberately flat structure. That means fewer layers, faster decisions, and more ownership for everyone. \n  \n Solutions Engineering at Axle looks like \n\nForming a deep understanding of our domain, our platform, and our customers' technical challenges, so you have enough context to execute at speed. \n\nBuilding and maintaining integrations with customer systems, distributed energy devices, and third-party platforms. \n\nWorking closely with customers to troubleshoot technical issues, support implementations, and design scalable solutions. \n\nSteering customers towards a more direct launch plan and a better user experience. \n\nCollaborating closely with our Product team to turn customer feedback into product improvements. \n\nFocus on outcomes rather than process, taking ownership of the quality and impact of the final product you deliver. \n\nManage your own time and support others to adapt to changing scope and deadlines, to deliver 80% of the value in 20% of the time \n \n What we’re looking for \n\n3+ years of software engineering experience, ideally building integrations or customer-facing technical solutions. \n\nA track record of working directly with customers: scoping requirements, leading implementations, and owning the technical relationship. \n \n Tech stack \n🐍 We build in Python + React for the frontend \n🐋 Everything we build lives in Docker, for minimal cross-platform faff and maximal reproducibility.\n🤖 Unlimited Claude Code tokens - we are aggressive users and explorers of AI, and encourage everybody to reconsider their workflows regularly \n☁️ We deploy on GCP \n \n What's in it for you \nA meaningful slice of equity in Axle, alongside a competitive salary, with total compensation ranging from £75k–£200k (base salary + equity). \nWe operate with a deliberately flat structure and aim to keep pay equitable across the company, with a 1:1 median ratio between founder and team compensation. \nEnhanced parental leave to support you through life's meaningful moments. \nBi-annual retreats to strengthen team connection & shared purpose. \nHybrid working - We have a dog-friendly office around Farringdon. To maximize collaboration, we ask that you spend 2-3 days a week in the office. \nThe opportunity to directly shape the future of energy markets and accelerate the transition to a low-carbon world. \n  \nWe are extremely keen to build a diverse company, and we’re particularly eager to hear from candidates who don't fit the traditional role stereotypes. If you’re motivated by our mission, please do reach out, even if you feel you might not ‘check all the boxes’. \n  \n Interview process \n\nInitial interview \n\nRemote pair programming \n\nFinal interview (in-person) \n\nOffer, references, and welcome to the team! \nFind Jobs in United Kingdom on Arbeitnow Engineering",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.5,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +1.5 (python, docker)",
+    "assets +0.9 (batterie)",
+    "energy domain +2 (batterie, decarbon, energy)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "batterie",
+    "docker",
+    "python"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "docker",
+     "python"
+    ],
+    "gaps": [
+     "gcp",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:senior-software-engineer-device-connectivity-go-germany-70668",
+   "title": "(Senior) Software Engineer - Device Connectivity (Go)",
+   "company": "Jobgether",
+   "location": "Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-software-engineer-device-connectivity-go-germany-70668",
+   "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a (Senior) Software Engineer - Device Connectivity (Go) (m/f/d) based in Germany. \n\nAs a (Senior) Software Engineer specializing in Device Connectivity, you will help build and scale the technology connecting distributed energy devices to an intelligent energy management platform. You will be responsible for integrating equipment such as solar inverters, batteries, electric vehicle charging infrastructure, and heat pumps into a unified system. Working primarily with Go and IoT technologies, you will develop reliable edge services and ensure seamless communication across devices from different manufacturers. You will contribute throughout the product lifecycle, from technical integration and implementation to testing and support. In close collaboration with interdisciplinary teams, you will help improve system performance, reliability, and interoperability. This role offers the opportunity to contribute directly to the development of scalable solutions supporting the transition to renewable energy. \n \n Accountabilities: \n\n\n\nYou will take ownership of device connectivity projects, ensuring that hardware and software components communicate reliably within a large-scale energy management ecosystem. Your responsibilities will include: \n\n\n\n\n\n\n\n\nLead the technical integration of solar inverters, batteries, charging infrastructure, and heat pumps into the energy management platform. \n \n \n \n\n\n\n\n\n\n\nManage integration projects end-to-end, ensuring solutions are delivered on time and meet technical requirements. \n \n \n \n\n\n\n\n\n\n\nImplement and maintain communication protocols, including Modbus TCP, OCPP, MQTT, and EEbus. \n \n \n \n\n\n\n\n\n\n\nDevelop, deploy, and maintain software services on IoT gateways and controller devices using Go. \n \n \n \n\n\n\n\n\n\n\nEnsure interoperability and reliable communication between devices from different original equipment manufacturers (OEMs). \n \n \n \n\n\n\n\n\n\n\nDiagnose and resolve network connectivity issues involving LAN/WAN environments, VPNs, firewalls, and communication protocols. \n \n \n \n\n\n\n\n\n\n\nDesign resilient edge services based on a strong understanding of network infrastructure and device connectivity. \n \n \n \n\n\n\n\n\n\n\nConduct integration and system testing in a dedicated laboratory environment in Berlin. \n \n \n \n\n\n\n\n\n\n\nCollaborate with cross-functional teams throughout the product lifecycle to ensure software quality, performance, and reliability. \n \n \n \n\n\n\n\n\n\n\nProvide advanced technical support and guidance to internal teams and external stakeholders. \n \n \n \n\n\n\n\n\n\n\nEncourage experimentation, technical innovation, and continuous improvement within the engineering team. \n \n \n \n\n\n Requirements: \n\nThe ideal candidate has a strong background in software engineering and IoT device integration, with practical experience developing reliable connectivity solutions for diverse hardware environments. You should combine technical expertise with proactive communication, analytical thinking, and the ability to work effectively in a fast-paced, interdisciplinary team. \n\n\n\n\n\n\n\n\nBachelor's or Master's degree in Computer Science, Electrical or Electronics Engineering, Control Engineering, or a related field. \n \n \n \n\n\n\n\n\n\n\nProven experience in IoT development and integration, particularly with devices from multiple OEMs. \n \n \n \n\n\n\n\n\n\n\nHands-on experience developing software modules for IoT devices, gateways, or controllers. \n \n \n \n\n\n\n\n\n\n\nStrong Go programming skills are highly preferred. \n \n \n \n\n\n\n\n\n\n\nPractical knowledge of communication protocols such as Modbus TCP, OCPP, and MQTT; familiarity with EEbus is an advantage. \n \n \n \n\n\n\n\n\n\n\nSolid understanding of networking fundamentals, including TCP/IP, LAN, and WLAN. \n \n \n \n\n\n\n\n\n\n\nExperience with device discovery and scanning mechanisms in home network environments. \n \n \n \n\n\n\n\n\n\n\nFamiliarity with DevOps practices and tools, including continuous integration and continuous deployment (CI/CD) pipelines. \n \n \n \n\n\n\n\n\n\n\nExcellent troubleshooting and problem-solving abilities, particularly in complex connectivity environments. \n \n \n \n\n\n\n\n\n\n\nStrong communication skills and the ability to proactively engage stakeholders and coordinate across teams. \n \n \n \n\n\n\n\n\n\n\nAbility to adapt quickly within cross-functional, interdisciplinary teams and a fast-paced working environment. \n \n \n \n\n\n\n\n\n\n\nAgile, results-oriented mindset, with a collaborative and team-focused approach. \n \n \n \n\n\n\n\n\n\n\nVery good written and spoken English; German language skills are an advantage. \n \n \n \n\n\nAdditional experience that would be considered a plus: \n\n\n\n\n\n\n\n\nNetwork or systems administration experience in production environments, including routing, firewalls, DNS, and DHCP. \n \n \n \n\n\n\n\n\n\n\nFamiliarity with cloud platforms, preferably Google Cloud, and their integration with IoT solutions. \n \n \n \n\n\n\n\n\n\n\nExperience supporting international stakeholders. \n \n \n \n\n\n\n\n\n\n\nCertifications related to IoT or energy management. \n \n \n \n\n\n\n\n\n\n\nPrevious exposure to energy management systems. \n \n \n \n\n\n Benefits: \n\n\n\n\n\n\n\n\nOpportunity to contribute directly to the development of technologies supporting the global transition to renewable energy. \n \n \n \n\n\n\n\n\n\n\nWork within an international, dynamic, and highly motivated team. \n \n \n \n\n\n\n\n\n\n\nFlat organizational structures and short decision-making paths. \n \n \n \n\n\n\n\n\n\n\nOpportunities to learn quickly, take ownership, and contribute across different levels of the organization. \n \n \n \n\n\n\n\n\n\n\nFriendly and collaborative team environment. \n \n \n \n\n\n\n\n\n\n\nChoice of working from offices in Berlin, Hamburg, or Munich. \n \n \n \n\n\n\n\n\n\n\nAccess to EGYM Wellpass to support health and wellbeing. \n \n \n \n\n\n\n\n\n\n\nDiscounts and special offers through FutureBens. \n \n \n \n\n\n\n\n\n\n\nJob bike leasing options, including city bikes and e-bikes. \n \n \n \n\n \n How Jobgether works: \n\nWe use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team. \n\nWe appreciate your interest and wish you the best! \n\n  Why Apply Through Jobgether?   \n\n  \n\n Data Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time. \n\n  \n\n  \n\n#LI-CL1 \nFind Jobs in Germany on Arbeitnow IT",
+   "posted": "2026-12-24",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.3,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +0.9 (ci/cd)",
+    "assets +1.5 (batterie, heat pump, energy management)",
+    "energy domain +2 (batterie, energy, heat pump)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "batterie",
+    "ci/cd",
+    "energy management",
+    "heat pump"
+   ],
+   "found": "2026-12-24",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "ci/cd",
+     "energy management",
+     "heat pump"
+    ],
+    "gaps": [
+     "go"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:machine-learning-engineer-southampton-83007",
    "title": "Machine Learning Engineer",
@@ -3591,224 +3918,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 49,
-   "fetched": 2450,
+   "days": 50,
+   "fetched": 2500,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 49,
-   "fetched": 2419,
+   "days": 50,
+   "fetched": 2465,
    "good": 1,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 49,
-   "fetched": 2450,
+   "days": 50,
+   "fetched": 2500,
    "good": 3,
    "apply": 2,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 49,
-   "fetched": 134,
+   "days": 50,
+   "fetched": 137,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 49,
-   "fetched": 269,
+   "days": 50,
+   "fetched": 274,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 49,
-   "fetched": 198,
+   "days": 50,
+   "fetched": 202,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 49,
-   "fetched": 2194,
+   "days": 50,
+   "fetched": 2241,
    "good": 2,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 49,
-   "fetched": 108,
+   "days": 50,
+   "fetched": 111,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 49,
-   "fetched": 307,
+   "days": 50,
+   "fetched": 313,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 49,
-   "fetched": 2434,
+   "days": 50,
+   "fetched": 2484,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 49,
-   "fetched": 257,
+   "days": 50,
+   "fetched": 261,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 49,
-   "fetched": 1017,
+   "days": 50,
+   "fetched": 1038,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 49,
-   "fetched": 180,
+   "days": 50,
+   "fetched": 184,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 49,
-   "fetched": 2450,
+   "days": 50,
+   "fetched": 2500,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 49,
-   "fetched": 2450,
+   "days": 50,
+   "fetched": 2500,
    "good": 1,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 49,
-   "fetched": 986,
+   "days": 50,
+   "fetched": 1010,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 49,
-   "fetched": 398,
+   "days": 50,
+   "fetched": 406,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Arbeitnow: latest jobs": {
-   "days": 49,
-   "fetched": 44100,
-   "good": 42,
-   "apply": 17,
+   "days": 50,
+   "fetched": 45000,
+   "good": 48,
+   "apply": 20,
    "last": "2026-12-24"
   },
   "Adzuna: skipped": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: 1KOMMA5°": {
-   "days": 49,
-   "fetched": 16749,
+   "days": 50,
+   "fetched": 17093,
    "good": 8,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: gridX": {
-   "days": 49,
-   "fetched": 49,
+   "days": 50,
+   "fetched": 50,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: TWAICE": {
-   "days": 49,
-   "fetched": 122,
+   "days": 50,
+   "fetched": 124,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Entrix": {
-   "days": 49,
-   "fetched": 573,
+   "days": 50,
+   "fetched": 585,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Node Energy": {
-   "days": 49,
-   "fetched": 158,
+   "days": 50,
+   "fetched": 160,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: enspired": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: reLi Energy": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Enpal": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Tibber": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Octopus Energy": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Company: Statkraft": {
-   "days": 49,
-   "fetched": 4167,
+   "days": 50,
+   "fetched": 4257,
    "good": 9,
    "apply": 5,
    "last": "2026-12-24"
   },
   "Company: Modelon": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-24"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 49,
+   "days": 50,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -3825,7 +4152,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 47,
+   "count": 46,
    "error": null
   },
   {
@@ -3855,7 +4182,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 50,
+   "count": 47,
    "error": null
   },
   {
@@ -3909,7 +4236,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Junior Energie Ingenieur",
-   "count": 20,
+   "count": 24,
    "error": null
   },
   {
