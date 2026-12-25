@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-25T01:35+00:00",
+ "updated": "2026-12-25T08:42+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:stage-decarbonation-des-mobilites-modelisation-multimodale-et-simulation-multi-agents-pour-le-deploiement-dun-service-de-vehicules-intermediaires-187477",
+   "title": "STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F",
+   "company": "CESI",
+   "location": "Labège, Occitanie, France",
+   "url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-decarbonation-des-mobilites-modelisation-multimodale-et-simulation-multi-agents-pour-le-deploiement-dun-service-de-vehicules-intermediaires-187477",
+   "description": "Offre de stage à CESI TOULOUE \n Abstract \nTo address the decarbonization challenges of urban and peri-urban mobility, light intermediate vehicles (VELIs) are emerging as a credible alternative to private cars for short- to medium-distance trips (2 to 10 km) as well as feeder trips to public transit. However, deploying an initial fleet of shared VELIs within a metropolitan district faces a major scientific hurdle: the lack of prior usage data. This internship aims to model latent demand, simulate the operational dynamics of a constrained fleet, and optimize station siting exclusively using Open Data. First, the existing transport supply is modeled as a multilayer graph (integrating OpenStreetMap networks, GTFS feeds, and a theoretical grid of stations) to extract travel time and distance matrices for both direct and intermodal trips via shortest-path algorithms. In parallel, cross-referencing INSEE socio-demographic data (Filosofi, IRIS) with trip-generating hubs (BPE, Sirene) enables the generation of a synthetic population using EqaSim, calibrated against EMC² household travel surveys. The attractiveness of VELIs is then evaluated through a generalized utility function incorporating decomposed travel times, monetary cost, elevation (IGN), and weather conditions. Finally, these matrices are disaggregated within a multi-agent simulator (GAMA) to model real-time competition for available vehicles - initially via a constrained Logit choice model, and subsequently through deep and recurrent reinforcement learning (Deep RL / RNN) to capture stockout anticipation and identify deployment scenarios that maximize modal shift. \n Résumé \nFace aux enjeux de décarbonation des mobilités urbaines et périurbaines, les véhicules intermédiaires légers (vélis) s'imposent comme une alternative crédible à la voiture individuelle pour les trajets de courte à moyenne distance (2 à 10 km) et le rabattement vers les transports collectifs. Le déploiement d'une première flotte de vélis en autopartage au sein d'un quartier métropolitain se heurte toutefois à un verrou scientifique majeur : l'absence de données d'usage préalable. Ce stage vise à modéliser la demande latente, simuler la dynamique d'une flotte limitée et optimiser l'implantation des stations exclusivement à partir de données ouvertes (Open Data). Dans un premier temps, l'offre existante est modélisée sous la forme d'un graphe multicouche (réseaux OpenStreetMap, flux GTFS et maillage théorique de stations) afin d'extraire par plus court chemin les matrices de temps et de distances des trajets directs et intermodaux. Parallèlement, le croisement des données socio-démographiques INSEE (Filosofi, IRIS) et des pôles générateurs de déplacements (BPE, Sirene) permet de générer via EqaSim une population synthétique calibrée sur les enquêtes mobilités EMC², puis d'évaluer l'attractivité du véli via une fonction d'utilité intégrant temps décomposés, coût monétaire, dénivelé (IGN) et météo. Enfin, ces matrices sont désagrégées dans un simulateur multi-agents (GAMA) pour modéliser la compétition en temps réel autour des véhicules disponibles, d'abord via un choix Logit contraint, puis par apprentissage par renforcement profond et récurrent (Deep RL / RNN) afin de capter l'anticipation des ruptures de stock et d'identifier les scénarios de déploiement maximisant le report modal. \n Research Work \nDecarbonizing the transport sector remains one of the most pressing challenges for urban and peri-urban areas. While active modes (walking, cycling) and high-capacity public transit effectively address dense urban cores and long-distance corridors, a significant mobility gap persists for short- to medium-distance trips (2 to 10 km) and first-/last-mile feeder trips to transit hubs, particularly in lower-density or peri-urban districts. In this context, light intermediate vehicles (VELIs) - bridging the gap between electrically assisted bicycles and conventional automobiles - have emerged as a promising alternative [Goascoz26]. Featuring an enclosed cabin, low energy consumption, and a reduced spatial footprint, VELIs offer weather protection and carrying capacity while avoiding the weight and emissions of private cars. Deploying these vehicles through station-based carsharing systems can accelerate their adoption. However, launching a novel mobility service within a metropolitan district faces a critical scientific and operational bottleneck: the absence of historical ridership or usage data. Traditional transport planning models rely on revealed-preference surveys or operational logs from existing services, which cannot capture behavioral responses to an unprecedented vehicle class [Ortúzar24]. Addressing this challenge requires combining activity-based synthetic population generation, multimodal network modeling, and context-aware agent-based simulation driven exclusively by Open Data. \nThe core scientific question addressed by this internship is how to model latent demand, simulate the real-time operational dynamics of a capacity-constrained fleet, and identify optimal station locations for a newly introduced shared light intermediate vehicle (VELI) service without any prior historical usage data. To answer this question, the candidate will develop a modular, transferable modeling pipeline applied to a target district of a French metropolis, relying exclusively on Open Data. First, the existing transport supply will be represented as a multilayer graph combining OpenStreetMap networks (roads, cycling paths, pedestrian walkways) with GTFS public transit schedules, enriched with a theoretical grid of candidate VELI stations and intermodal transfer edges to extract travel time and distance matrices for both direct and intermodal trips via multi-criteria shortest-path algorithms [Kermali26]. In parallel, latent demand will be reconstructed by cross-referencing INSEE socio-demographic data (Filosofi, IRIS) with trip-generating hubs (BPE, Sirene) to generate a synthetic population using EqaSim, calibrated against EMC² household travel surveys [Hörl21]. Segmented into behavioral archetypes, this population will evaluate VELI attractiveness through a generalized utility function incorporating decomposed travel times, monetary cost, terrain elevation (IGN), and weather conditions. Finally, these disaggregate matrices will be fed into a multi-agent simulator GAMA [Taillandier19] to model real-time competition for available vehicles and parking docks - initially via a constrained Logit choice rule, and subsequently through Deep and Recurrent Reinforcement Learning (Deep RL / RNN) policies trained per archetype to capture stockout anticipation and activity-chain adaptation, ultimately enabling the optimization of station siting and fleet sizing scenarios. \n \n Prior works in the laboratory \nThis internship builds directly upon ongoing research within CESI Lineact Team SIM at the intersection of urban mobility modeling, complex networks, and artificial intelligence. Over recent years, the team has established robust open-data pipelines for generating disaggregate synthetic populations using EqaSim and coupling them with spatial multi-agent environments such as GAMA [Sahbani24, Bru26]. Previous studies have demonstrated the relevance of multilayer graph representations for assessing intermodal accessibility and evaluating emerging shared mobility services [Kermali26]. In parallel, recent investigations by the team have explored integrating Deep Reinforcement Learning and Recurrent Neural Networks (Deep RL / RNN) into agent-based frameworks to model sequential decision-making under uncertainty, providing a solid methodological foundation for this project. \n \n Work program \nThe 6-month internship is structured into four sequential work packages (WP): \n• WP1 – State of the Art & Multimodal Graph (Month 1): Literature review on VELIs and modeling; extraction of OSM, GTFS, and IGN data to build the multilayer network and baseline travel time matrices (D1). \n• WP2 – Synthetic Population & Utility Calibration (Months 2–3): Generation of an EqaSim synthetic population (INSEE, BPE, Sirene, EMC²), archetype segmentation, generalized utility calibration, and spatial demand mapping (D2). \n• WP3 – Multi-Agent Simulation & Deep RL (Months 3–5): Implementation of the GAMA simulator with a constrained Logit baseline, followed by archetype-specific Deep RL / RNN policy training for stockout anticipation (D3). \n• WP4 – Scenario Optimization & Synthesis (Month 6): Multi-scenario evaluation (station siting, fleet sizing), industrial recommendations, and Master’s thesis writing (D4). \n \n Expected scientific/technical production \n• D1 (WP1): Open-source Python pipeline for multilayer graph generation and intermodal shortest-path matrix computation. \n• D2 (WP2): Calibrated EqaSim synthetic population dataset and GIS cartography of latent VELI demand basins. \n• D3 (WP3): Operational GAMA multi-agent simulation model coupling constrained Logit and trained Deep RL / RNN behavioral modules. \n• D4 (WP4): Master’s thesis and a quantified deployment blueprint (optimal station coordinates, dock capacities, initial vehicle allocation, and modal shift KPIs). \nTechnically, this work contributes a reproducible Open Data framework coupling discrete choice econometrics and Deep RL/RNN for emerging mobility services. Operationally, it provides our industrial partner with a decision-support digital twin delivering an optimal station rollout plan and a transferable simulation architecture. \n \n Context \n Lab presentation \nCESI LINEACT (UR 7527), Laboratory for Digital Innovation for Businesses and Learning to Support the Competitiveness of Territories, anticipates and accompanies the technological mutations of sectors and services related to industry and construction. The historical proximity of CESI with companies is a determining element for our research activities. It has led us to focus our efforts on applied research close to companies and in partnership with them. A human-centered approach coupled with the use of technologies, as well as territorial networking and links with training, have enabled the construction of cross-cutting research; it puts humans, their needs and their uses, at the center of its issues and addresses the technological angle through these contributions. Its research is organized according to four interdisciplinary scientific departments: \n• SET - The Societal and Educational Transformations research department conducts interdisciplinary research on the evolution of human needs and behaviors in the context of technological, economic, social, and environmental transitions. Our case studies may be drawn from any of the application areas covered by CESI LINEACT: industry, sustainable cities, digital services, and the education of the future. We analyze human and organizational processes to contribute to the development of individuals, teams and organizations, as well as to sustainable inclusion and innovation. \n• TWAINS - The Trustworthy and interactive AI and digital systems research department conducts research in the applied fields of industry, digital services, sustainable cities, and digital health, and is dedicated to the design, validation, and integration of heterogeneous cyber-physical or robotic systems that combine security and privacy with the ability to perceive and understand their environment using explainable artificial intelligence to extract high-level models. Thus, these systems’ dynamic updating of the digital twin, combined with natural and transparent human-system interactions, particularly in extended realities (XR), enables humans to control these CPS, make informed decisions, and collaborate with the robotic agents operating within them. \n• SIM - The Sustainable Industries and Mobilities Department conducts research aimed at designing, managing, and advancing industrial, logistics, construction, and mobility complex systems to make them more high-performing, resilient, resource-efficient, circular, and human-centered. To achieve this, it draws on optimization, simulation, artificial intelligence, and decision-support approaches under uncertainty, with the objective of supporting the transformation of these systems in complex, dynamic, and constrained environments. \n• AMEM - The department conducts research on materials, manufacturing processes and energy systems, with a focus on decarbonization and the environmental and industrial transitions. Our work covers the design, modelling and durability of materials, particularly bio-based and geo-based materials, as well as energy generation, conversion, integration and smart management. Applications include buildings and industrial equipement, with a particular focus on energy efficiency, occupant comfort and reliability. We combine experimental and numerical approaches, including multiphysics modelling, optimization methods and artificial intelligence, to improve performance while supporting renewable energy integration and the circular economy. \n \n Supervisor(s): \n OBEROI Kamaldeep Singh , Assistant Professor, CESI Lineact \n PALLARES Gaël , Assistant Professor, CESI Lineact \n \n Bibliography: \n \n[Goascoz26] Alexandre Dargos Le Goascoz, Alice de Joux, Alice Grasset, Samuel Guillemot, Morgane Innocent, et al.. Vélis et mobilités durables. Université de bretagne occidentale; Laboratoire d’Économie et de Gestion de l’Ouest; Laboratoire d’Études et de Recherche en Sociologie. 2026. ⟨hal-05568487⟩ \n[Ortúzar24] de Dios Ortúzar, J., & Willumsen, L. G. (2024). Modelling transport. John wiley & sons. \n[Kermali26] Kermali, A., Abdellaoui, R., Caillard, S., Oberoi, K. S., El Khalfi, Z., Foucras, M., ... & Dupuis, Y. (2026, July). ReuseGraph: Reusable Multi-Modal Urban Transportation Graph from Open Data with Mobility Planning and Prediction Case Studies. In World Conference on Transport Research. \n[Hörl21] Hörl, S., & Balac, M. (2021). Introducing the eqasim pipeline: From raw data to agent-based transport simulation. Procedia Computer Science, 184, 712-719. \n[Taillandier19] Taillandier, P., Gaudou, B., Grignard, A.,Huynh, Q.-N., Marilleau, N., P. Caillou, P., Philippon, D., & Drogoul, A. (2019). Building, composing and experimenting complex spatial models with the GAMA platform. Geoinformatica, (2019), 23 (2), pp. 299-322, [doi:10.1007/s10707-018-00339-6] \n[Sahbani24] Sahbani, B., Benatia, M. A., Pallares, G., & Louis, A. (2024, October). Synthetic Population Generation for Autonomous Vehicle Demand Forecasting. In 2024 IEEE International Smart Cities Conference (ISC2) (pp. 1-6). IEEE. \n[Bru26] Bru, Y., Gaudou, B., & Oberoi, K. S. (2026, November). Plugging Language Models into GAMA Mobility Simulations: Generative Mode Choice Against a Real Household Travel Survey. In GAMA Days 2026. \n \n \n Key-Words : Shared light intermediate vehicles; Multi-agent simulation; Multimodal modeling; Mobility decarbonization \n \n Skills \nScientific and technical skills - M2 or final-year engineering student in Data Science, Applied Mathematics, Computer Science, or Transport Modeling, with strong proficiency in Python (data and GIS libraries) and solid foundations in graph algorithms, agent-based simulation (GAMA, EqaSim), and Open Data formats (OSM, GTFS, INSEE). Familiarity with Deep Learning (Deep RL / RNN) and discrete choice models (Logit) is a strong plus. \nSoft skills - Autonomy, scientific rigor, analytical problem-solving, and strong communication skills to interact effectively with both academic supervisors and industrial partners. \n \n Compétences \nCompétences scientifiques et techniques - Étudiant(e) en Master 2 ou en dernière année d'école d'ingénieur en science des données, mathématiques appliquées, informatique ou modélisation des transports, avec une solide maîtrise de Python (bibliothèques de données et SIG) et de bonnes bases en algorithmes de graphes, en simulation multi-agents (GAMA, EqaSim) et en formats Open Data (OSM, GTFS, INSEE). Une familiarité avec l’apprentissage profond (Deep RL / RNN) et les modèles de choix discrets (Logit) constitue un atout majeur. \nSavoir-être (Soft skills) - Autonomie, rigueur scientifique, esprit d'analyse et de résolution de problèmes, ainsi que d'excellentes qualités de communication pour interagir efficacement avec les encadrants académiques et les partenaires industriels. \n  \n Organisation \nFunding: CESI \nLocation: Toulouse \nStarting date: February 2027 \nDuration: 6 months \n \n \nFind Jobs in France on Arbeitnow Recherche",
+   "posted": "2026-12-25",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 9.1,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +3.0 (digital twin, simulation, modelling, modeling)",
+    "energy data +1.2 (forecast)",
+    "software +0.9 (python)",
+    "skill in title +0.5 (simulation)",
+    "energy domain +2 (decarbon, energy, energy system)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "digital twin",
+    "forecast",
+    "modeling",
+    "modelling",
+    "optimization",
+    "python",
+    "simulation"
+   ],
+   "found": "2026-12-25",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "digital twin",
+     "forecast",
+     "modeling",
+     "modelling",
+     "optimization",
+     "python",
+     "simulation"
+    ],
+    "gaps": [],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:aerodynamics-engineer-all-genders-munich-335229",
    "title": "Aerodynamics Engineer (all genders)",
@@ -4188,224 +4246,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 53,
-   "fetched": 2650,
+   "days": 54,
+   "fetched": 2700,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 53,
-   "fetched": 2603,
+   "days": 54,
+   "fetched": 2649,
    "good": 1,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 53,
-   "fetched": 2650,
+   "days": 54,
+   "fetched": 2700,
    "good": 3,
    "apply": 2,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 53,
-   "fetched": 146,
+   "days": 54,
+   "fetched": 149,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 53,
-   "fetched": 289,
+   "days": 54,
+   "fetched": 294,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 53,
-   "fetched": 214,
+   "days": 54,
+   "fetched": 218,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 53,
-   "fetched": 2379,
+   "days": 54,
+   "fetched": 2425,
    "good": 2,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 53,
-   "fetched": 120,
+   "days": 54,
+   "fetched": 123,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 53,
-   "fetched": 331,
+   "days": 54,
+   "fetched": 337,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 53,
-   "fetched": 2634,
+   "days": 54,
+   "fetched": 2684,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 53,
-   "fetched": 273,
+   "days": 54,
+   "fetched": 277,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 53,
-   "fetched": 1101,
+   "days": 54,
+   "fetched": 1122,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 53,
-   "fetched": 196,
+   "days": 54,
+   "fetched": 200,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 53,
-   "fetched": 2650,
+   "days": 54,
+   "fetched": 2700,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 53,
-   "fetched": 2650,
+   "days": 54,
+   "fetched": 2700,
    "good": 1,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 53,
-   "fetched": 1082,
+   "days": 54,
+   "fetched": 1106,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 53,
-   "fetched": 430,
+   "days": 54,
+   "fetched": 438,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Arbeitnow: latest jobs": {
-   "days": 53,
-   "fetched": 47700,
-   "good": 55,
-   "apply": 23,
+   "days": 54,
+   "fetched": 48600,
+   "good": 57,
+   "apply": 24,
    "last": "2026-12-25"
   },
   "Adzuna: skipped": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: 1KOMMA5°": {
-   "days": 53,
-   "fetched": 18125,
+   "days": 54,
+   "fetched": 18469,
    "good": 8,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: gridX": {
-   "days": 53,
-   "fetched": 53,
+   "days": 54,
+   "fetched": 54,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: TWAICE": {
-   "days": 53,
-   "fetched": 130,
+   "days": 54,
+   "fetched": 132,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: Entrix": {
-   "days": 53,
-   "fetched": 621,
+   "days": 54,
+   "fetched": 633,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: Node Energy": {
-   "days": 53,
-   "fetched": 166,
+   "days": 54,
+   "fetched": 168,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: enspired": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: reLi Energy": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: Enpal": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: Tibber": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: Octopus Energy": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Company: Statkraft": {
-   "days": 53,
-   "fetched": 4524,
+   "days": 54,
+   "fetched": 4613,
    "good": 9,
    "apply": 5,
    "last": "2026-12-25"
   },
   "Company: Modelon": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-25"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 53,
+   "days": 54,
    "fetched": 0,
    "good": 0,
    "apply": 0,
