@@ -1,6 +1,117 @@
 {
- "updated": "2026-12-28T07:50+00:00",
+ "updated": "2026-12-28T18:43+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:software-engineer-python-mid-senior-berlin-hybrid-momox-fashionmid-or-senior-software-75544",
+   "title": "Software Engineer Python (Mid/Senior) (m/f/d) – Berlin, Hybrid | momox fashionMid or Senior Software",
+   "company": "momox",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/momox/software-engineer-python-mid-senior-berlin-hybrid-momox-fashionmid-or-senior-software-75544",
+   "description": "Join Solaris Fashion in Berlin (hybrid) and build the technology behind momox fashion: the services that bring more than a million second-hand items to our shop and to marketplaces across Europe, giving used clothes a new home. We are three engineers and a product owner, own everything between warehouse and customer, ship several times a day and write most of our code with AI coding agents. You are pragmatic, take ownership and work with merchandising, pricing, marketing and accounting. \n\nYour mission \n \n\nBuild and run the event-driven Python services that move every item from our warehouse to the momox fashion shop and external marketplaces, and keep prices, stock and sold-out status in sync within seconds \n\nConnect new marketplaces and sales channels \n\nOwn the order-to-cash flow: orders, payments, invoices, returns and refunds \n\nTake ownership of your services in production: monitoring, alerting, performance, cost and security \n\nShare your expertise in code reviews and knowledge sharing, improve engineering practices and actively contribute to agile ceremonies \n \n\nOur Tech Stack \n \n\nPython, FastAPI, Django \n\nGoogle Cloud: GKE, Pub/Sub, Cloud SQL \n\nPostgreSQL, MySQL, Redis \n\nDocker, Kubernetes, GitLab CI/CD \n\nGrafana, Sentry, OpenTelemetry \n\nShopify, eBay and other marketplace APIs \n\nDDD, pytest, mypy \n\nAI-assisted development and agentic workflows \n \n\nYour profile \n \n\nSeveral years of professional experience with Python and FastAPI or Django \n\nProven experience with distributed, event-driven systems (for example Pub/Sub, Kafka or RabbitMQ) and cloud technologies, preferably GCP \n\nExperience running your own services on Kubernetes, including observability and incident handling \n\nExperience using AI-assisted development tools and coding agents to deliver software efficiently while maintaining high-quality standards \n\nExperience with e-commerce, marketplaces, orders or payments is a plus \n\nFluent in English and great communication skills for discussions and code reviews \n \n\nYou can look forward to \n \n\n Flexible working hours : We follow a hybrid work model with 20 in-office days per quarter to foster important personal interaction while enabling a modern, flexible way of working. The remaining days can be worked from home, and you also have the option to spend up to 6 weeks per year working from countries within EU. You’ll also benefit from flexible working hours to fit your individual needs. \n\n Individual work environment : \nDesign your ergonomic workspace just the way you like it – with height-adjustable desks and the laptop of your choice (MacBook or ThinkPad). If things get a bit noisy in the office, your Bose noise-cancelling headphones ensure uninterrupted focus. If needed, we can also provide you with an ergonomic chair or additional monitors for your home office. \n\n Open work environment : \nWe work together in a bright, open-plan office where even the few existing doors are always open. Our teams are motivated and open to new ideas. Bring your creativity to the table and make things happen! If you need a moment of peace, you can retreat to a cosy corner of the medimops library in the break room, or recharge with a game of foosball, table tennis, or PlayStation. \n\n Sustainability : We love second-hand and incorporate our sustainable business idea into the office routine with simple methods like using eco-friendly supplies, double-sided printing, energy-saving modes on devices, waste separation, etc. In doing so, we take responsibility and integrate sustainability into all our activities. \n\n Training : momox is only as good as you. That's why you will find room and budget for your individual professional development with language classes, internal training, conferences, (online) courses and more. \n\nSport and fitness offers: During the week, you have the opportunity to take part in various sports activities. Whether it's online training, massages, or stretching at your desk – there's something for everyone. You can also get a discounted membership for Urban Sports Club or Wellhub. \n\n Office dogs : \nOur office dogs contribute to a relaxed work atmosphere and are always happy to receive some extra cuddles. \n\n Team events : \nHaving fun at work and celebrating our successes together are core to our values. That’s why we regularly come together at various events to connect, get to know each other better, and strengthen our team spirit. \n \nFind Jobs in Germany on Arbeitnow Software Development",
+   "posted": "2026-12-28",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.9,
+   "verdict": "Worth a look",
+   "reasons": [
+    "energy data +2.0 (postgresql, sql)",
+    "software +1.5 (python, fastapi, pytest, docker)",
+    "skill in title +0.5 (python)",
+    "energy domain +1 (energy, solar)"
+   ],
+   "flags": [
+    "senior title"
+   ],
+   "matched": [
+    "ci/cd",
+    "docker",
+    "fastapi",
+    "kubernetes",
+    "postgresql",
+    "pytest",
+    "python",
+    "sql"
+   ],
+   "found": "2026-12-28",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "ci/cd",
+     "docker",
+     "fastapi",
+     "kubernetes",
+     "postgresql",
+     "pytest",
+     "python",
+     "sql"
+    ],
+    "gaps": [
+     "kubernetes",
+     "gcp",
+     "kafka",
+     "django"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
+  {
+   "id": "arbeitnow:automation-engineer-sps-programmierer-thun-177316",
+   "title": "Automation Engineer / SPS-Programmierer",
+   "company": "Synovolt AG",
+   "location": "Thun",
+   "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
+   "description": "60–100 % · Gwatt bei Thun \n Industrielle Steuerungsplattform für Microgrids \nWir entwickeln die lokale Steuerungs- und Leittechnik für hybride Energiesysteme. \nUnsere Software koordiniert Batteriespeicher, Wechselrichter, Notstromgeneratoren, Photovoltaikanlagen und Ladestationen, verarbeitet Betriebszustände und ermöglicht die zuverlässige Bedienung und Überwachung der Anlage. \nStatt für jede Anlage eine eigene Steuerung zu programmieren, entwickeln wir eine modulare Steuerungsplattform für unterschiedliche Kundenprojekte. Unsere Software muss auch bei Kommunikationsausfällen, Gerätestörungen und wechselnden Betriebszuständen zuverlässig funktionieren. \nAm eigenen Prüfstand kannst du neue Funktionen unter realen Bedingungen entwickeln und testen. \nDeine Aufgaben \n\nSPS-Software, Zustandsautomaten und Ablaufsteuerungen entwickeln. \n\nWechselrichter, Batteriemanagementsysteme (BMS), Generatorsteuerungen und weitere Geräte über industrielle Schnittstellen integrieren, so dass wir Schnittstellen und Bausteine in weiteren Anlagen wiederverwenden können. \n\nAutomatisierte Tests entwickeln und die Software mit Git versionieren. \n\nDas Verhalten unserer Steuerung bei Kommunikationsausfällen, Gerätestörungen und unerwarteten Betriebszuständen systematisch prüfen. \n\nVisualisierung (SCADA), Alarmierung und Anlagendiagnose weiterentwickeln. \n\nFehler am Prüfstand analysieren und Anlagen beim Kunden in Betrieb nehmen. \nDu arbeitest eng mit unseren Elektro- und Systemingenieuren zusammen und gestaltest unsere Softwarearchitektur und Entwicklungsstandards mit. Langfristig kannst du die fachliche Verantwortung für unsere Steuerungsplattform übernehmen. \nWas du mitbringst \n\nDu hast bereits selbstständig industrielle Steuerungssoftware entwickelt und Anlagen in Betrieb genommen. SPS-Programmierung (PLC) nach IEC 61131-3, insbesondere Structured Text (ST), und industrielle Kommunikation sind dir vertraut. Idealerweise hast du Erfahrung mit CODESYS, Modbus, CAN oder EtherCAT. \n\nDu kannst Software strukturiert aufbauen, Fehler systematisch eingrenzen und berücksichtigst auch Betriebszustände ausserhalb des Normalbetriebs. \n\nBesonders interessant ist für uns Erfahrung mit modularen Steuerungsarchitekturen, automatisierten Softwaretests oder der Entwicklung von Steuerungssoftware für eine ganze Produktfamilie. \n\nKenntnisse in Regelungstechnik oder Erfahrung mit Microgrid-Controllern sind hilfreich. Wenn du bisher vor allem Maschinen oder Produktionsanlagen automatisiert hast und dich in die Energietechnik einarbeiten möchtest, passt das ebenfalls. \nÜber Synovolt \n2026 haben wir Synovolt gegründet. Wir wollen die Energiewende auch für Betriebe ermöglichen, die sich keinen Stromausfall leisten können. Unser Team bringt Erfahrung aus der Notstromtechnik, Automation und Systemintegration mit. \nMit der Entwicklung hybrider Energiesysteme für die sichere Stromversorgung leisten wir Pionierarbeit. Wir beschäftigen uns mit Energiesystemen von rund 100 kW bis zu mehreren Megawatt und Batteriespeichern bis in den mehrstelligen Megawattstundenbereich. Viele der nötigen technischen Lösungen und Standards entwickeln wir selbst. \nWas wir dir bieten \n\n Gestaltungsspielraum: Du prägst unsere technischen Lösungen und Standards mit und testest Neues am eigenen Microgrid-Prüfstand. \n\n Flexible Arbeitszeit: Teilzeit und Homeoffice nach Absprache. \n\n Fünf Wochen Ferien: Mehrstunden kompensieren wir grundsätzlich mit Freizeit. \n\n Attraktive Pensionskasse: Kein Koordinationsabzug und überobligatorische Leistungen, auch bei Teilzeit. \n\n Fachliche Entwicklung: Mehr Verantwortung auch ohne Führungsfunktion. Externe Kurse unterstützen wir bei Bedarf. \n\n Internationaler Austausch: Direkte Zusammenarbeit mit unseren Technologiepartnern. \n\n Gwatt bei Thun: Kostenloser Parkplatz und Bushaltestelle direkt beim Gebäude. \nNeugierig auf unsere Arbeit? \nBewirb dich direkt mit deinem Lebenslauf oder deinem LinkedIn-Profil. Ein Motivationsschreiben brauchen wir nicht. \nOder komm zuerst bei mir auf einen Kaffee vorbei. \nPhilipp Wüthrich, Geschäftsführer \nFind Jobs in Switzerland on Arbeitnow Automation Engineering",
+   "posted": "2026-12-28",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.5,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +0.9 (git)",
+    "assets +1.5 (batterie, microgrid)",
+    "energy domain +2 (batterie, energie, energiesystem)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "check location, not recognised"
+   ],
+   "matched": [
+    "batterie",
+    "git",
+    "microgrid"
+   ],
+   "found": "2026-12-28",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "git",
+     "microgrid"
+    ],
+    "gaps": [
+     "scada"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:aerodynamics-engineer-all-genders-munich-335229",
    "title": "Aerodynamics Engineer (all genders)",
@@ -4295,224 +4406,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 67,
-   "fetched": 3350,
+   "days": 68,
+   "fetched": 3400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 67,
-   "fetched": 3256,
+   "days": 68,
+   "fetched": 3302,
    "good": 1,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 67,
-   "fetched": 3350,
+   "days": 68,
+   "fetched": 3400,
    "good": 3,
    "apply": 2,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 67,
-   "fetched": 188,
+   "days": 68,
+   "fetched": 191,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 67,
-   "fetched": 348,
+   "days": 68,
+   "fetched": 352,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 67,
-   "fetched": 270,
+   "days": 68,
+   "fetched": 274,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 67,
-   "fetched": 3023,
+   "days": 68,
+   "fetched": 3069,
    "good": 2,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 67,
-   "fetched": 162,
+   "days": 68,
+   "fetched": 165,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 67,
-   "fetched": 415,
+   "days": 68,
+   "fetched": 421,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 67,
-   "fetched": 3334,
+   "days": 68,
+   "fetched": 3384,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 67,
-   "fetched": 329,
+   "days": 68,
+   "fetched": 333,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 67,
-   "fetched": 1395,
+   "days": 68,
+   "fetched": 1416,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 67,
-   "fetched": 252,
+   "days": 68,
+   "fetched": 256,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 67,
-   "fetched": 3350,
+   "days": 68,
+   "fetched": 3400,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 67,
-   "fetched": 3350,
+   "days": 68,
+   "fetched": 3400,
    "good": 1,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 67,
-   "fetched": 1418,
+   "days": 68,
+   "fetched": 1442,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 67,
-   "fetched": 542,
+   "days": 68,
+   "fetched": 550,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Arbeitnow: latest jobs": {
-   "days": 67,
-   "fetched": 60300,
-   "good": 66,
+   "days": 68,
+   "fetched": 61200,
+   "good": 68,
    "apply": 25,
    "last": "2026-12-28"
   },
   "Adzuna: skipped": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: 1KOMMA5°": {
-   "days": 67,
-   "fetched": 22980,
+   "days": 68,
+   "fetched": 23326,
    "good": 8,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: gridX": {
-   "days": 67,
-   "fetched": 67,
+   "days": 68,
+   "fetched": 68,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: TWAICE": {
-   "days": 67,
-   "fetched": 158,
+   "days": 68,
+   "fetched": 159,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: Entrix": {
-   "days": 67,
-   "fetched": 789,
+   "days": 68,
+   "fetched": 801,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: Node Energy": {
-   "days": 67,
-   "fetched": 194,
+   "days": 68,
+   "fetched": 196,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: enspired": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: reLi Energy": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: Enpal": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: Tibber": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: Octopus Energy": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Company: Statkraft": {
-   "days": 67,
-   "fetched": 5770,
+   "days": 68,
+   "fetched": 5859,
    "good": 9,
    "apply": 5,
    "last": "2026-12-28"
   },
   "Company: Modelon": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-28"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 67,
+   "days": 68,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -4637,7 +4748,7 @@
   {
    "source": "Company",
    "label": "1KOMMA5°",
-   "count": 347,
+   "count": 346,
    "error": null
   },
   {
@@ -4649,7 +4760,7 @@
   {
    "source": "Company",
    "label": "TWAICE",
-   "count": 2,
+   "count": 1,
    "error": null
   },
   {
