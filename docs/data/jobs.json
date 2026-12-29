@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-29T17:46+00:00",
+ "updated": "2026-12-29T23:14+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:backend-engineer-payments-team-amsterdam-26365",
+   "title": "Backend Engineer - Payments Team",
+   "company": "Fastned",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/fastned/backend-engineer-payments-team-amsterdam-26365",
+   "description": "Join a fast-growing, listed company with a purpose! Fastned owns and operates a network of 400+ fast charging stations across 10 European countries, allowing electric vehicle drivers to charge their car with 100% green energy in just 15 minutes. Our goal is a European network of 1000 fast charging stations in prime locations, where all electric vehicles can charge with renewable energy from the sun and wind. We have recently been voted best charging network in the UK, France and the Netherlands. If you want to make a difference and work in an informal, international scale-up environment with future prospects, then read on! \n Your role \n Fastned aims to accelerate the transition towards sustainable mobility by giving fast charging to electric drivers. Part of that mission is making car charging as simple as charging your phone, and paying for it should be just as effortless. As a Backend Engineer in the Payments team, you will help make paying for a charge frictionless, secure and reliable. Drivers can pay through the Fastned app, by QR code or with a contactless card at the charger. \n The team owns Fastned’s payments domain end to end. That covers integrations with payment service providers and payment terminals. It also covers the services behind payment methods, wallets, pre-authorisation and session payments, billing, invoicing and dunning. The stakes are high: Fastned handles 23,000+ charging sessions a day, and every one of those payments goes through our systems. We’re now moving towards real-time payments, where each session is paid instantly instead of invoiced later. As we are growing and adding roaming features as a Mobility Service Provider, there are many scale relevant challenges to solve. \n We have no legacy systems. You’ll work with Kotlin 2.x, Java 21+, and Spring Boot 4 on most services, AWS, Kubernetes, Kafka, SQL (Postgres), Terraform, GitLab CI/CD and REST APIs to build scalable, fault-tolerant services that drivers and our Finance team rely on every day. We encourage responsible AI usage and provide tooling like Claude Code, Codex, Dust .   \n You’ll work closely with the other product teams, alongside fellow Backend Engineers, Data, Design, an Engineering Manager and a Product Manager in a Scrum setup. This role suits an engineer who enjoys a complex domain, cares about getting the details right, and wants to grow by taking real ownership of business-critical systems. \n \n Your overall responsibilities include \n\n Designing, developing, testing and reviewing reusable, maintainable and scalable code \n\n Working AI-first: using AI-augmented engineering, agentic workflows and AI tooling as a natural part of how you design, build, test and review, with judgement for where AI is a multiplier and where humans stay in the loop; \n\n Taking ownership from discovery to post-production; \n\n Taking operational responsibility for what you build, including monitoring, alerting and incident analysis; \n\n Helping improve engineering methodologies and best practices \n \n Who we are looking for \n In order to be successful in this role, you bring a strong sense of ownership and a pragmatic, proactive mindset. You enjoy working in a collaborative scale-up environment where things can change quickly and where taking initiative matters. \n Additionally, you tick the following boxes: \n\n You have 3+ years of professional backend experience, with strong hands-on Kotlin and/or Java experience. \n\n You have previous experience in the payments domain. \n\n You have experience working in agile teams within an international, multicultural environment. \n\n You have experience building and operating microservices in production, using REST APIs, cloud platforms and relational databases. \n\n You are familiar with event-driven architectures and technologies such as Kafka. \n\n You care about reliability, maintainability and the operational impact of the software you build. \n\n You spot opportunities and problems and pick them up yourself instead of waiting for a ticket. \n\n You use AI tooling as part of your engineering workflow, with sound engineering judgement. \n\n You are fluent in English and have an affinity with Fastned’s mission. \n Nice to have \n\n Experience in e-mobility, energy, charging infrastructure or another operationally complex domain. \n Join us in building a better future \n We work hard to change the world, but we don't forget to recognise & celebrate our successes, big and small. We focus on work-life balance, provide genuine work flexibility, and have family-friendly policies in place. \n Electric mobility is new territory for you? Don’t worry! \n As part of your onboarding, you will participate in a series of exciting workshops where you will learn everything about our industry and fast-charging infrastructure. \n Our benefits package includes: \n\n Stock option plan - we believe in shared value creation. \n\n Pension plan (fully covered by Fastned). \n\n A training and development budget of €3,000 per year per employee, because development and training are important to us and our sector offers endless opportunities. \n\n In order to experience and enjoy the EV life, you get access to our fully electric vehicle fleet (all charging expenses covered), which is also for private use. \n\n 29 holidays. Additionally, we give you two mission days you can use to contribute to Fastned’s mission or to support a cause that is important to you. \n\n Going the extra mile for parents: We provide you with personalised coaching support before, during, and after parental leave, facilitated by Foundree. \n\n Understanding women's health is beneficial for all of us, fostering empathy, improving communication, and creating a more inclusive workplace. That's why we teamed up with Flouria, providing you with quick access to a broad range of women's health professionals. \n\n Daily lunches, snacks & drinks are provided at our office locations. \n\n Next to fun events year-round, we throw notorious Christmas parties and organise an amazing yearly trip abroad with all employees. \n\n Other perks include flexible working hours, full travel compensation and the working gear of your choice. \n \n Interested in making an impact? \n We would love to have a conversation with you! \n Apply now, send us your CV and explain in your motivation letter why you’re excited about joining Fastned. \n Here’s the next steps of the hiring process: \n\n Screening call with Recruiter \n\n Codility assignment and technical interview with our Engineers \n\n Culture-fit conversation with the team \n\n Closing Coffee Chat with our Head of Engineering / Director of Product & Engineering \n \nThen, it’s time to welcome you on board to Fastned! \n \n Fastned stands for equity and inclusion. We welcome applications from people of all backgrounds, gender identities, sexual orientations, religions, neurodiversity, disabilities, parental status or any other protected characteristic that makes you unique. \n \n If you have questions or need further information regarding your application, please contact our recruitment team via fastned.nl \nFind more English Speaking Jobs in Netherlands on Arbeitnow Software Engineering",
+   "posted": "2026-12-29",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.2,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +1.2 (sql)",
+    "software +1.5 (kubernetes, ci/cd, rest api, backend)",
+    "assets +0.9 (flexibility)",
+    "skill in title +0.5 (backend)",
+    "energy domain +2 (e-mobility, energy, renewable)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "backend",
+    "ci/cd",
+    "flexibility",
+    "kubernetes",
+    "rest api",
+    "sql"
+   ],
+   "found": "2026-12-29",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "ci/cd",
+     "flexibility",
+     "kubernetes",
+     "rest api",
+     "sql"
+    ],
+    "gaps": [
+     "kubernetes",
+     "aws",
+     "terraform",
+     "kafka",
+     "java"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
    "title": "Praktikant:in für Strategische Projekte & Business Analytics (w/m/d)",
@@ -4580,224 +4641,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 71,
-   "fetched": 3550,
+   "days": 72,
+   "fetched": 3600,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 71,
-   "fetched": 3441,
+   "days": 72,
+   "fetched": 3489,
    "good": 1,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 71,
-   "fetched": 3550,
+   "days": 72,
+   "fetched": 3600,
    "good": 3,
    "apply": 2,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 71,
-   "fetched": 200,
+   "days": 72,
+   "fetched": 203,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 71,
-   "fetched": 365,
+   "days": 72,
+   "fetched": 370,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 71,
-   "fetched": 286,
+   "days": 72,
+   "fetched": 290,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 71,
-   "fetched": 3209,
+   "days": 72,
+   "fetched": 3256,
    "good": 2,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 71,
-   "fetched": 174,
+   "days": 72,
+   "fetched": 177,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 71,
-   "fetched": 439,
+   "days": 72,
+   "fetched": 445,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 71,
-   "fetched": 3534,
+   "days": 72,
+   "fetched": 3584,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 71,
-   "fetched": 343,
+   "days": 72,
+   "fetched": 346,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 71,
-   "fetched": 1479,
+   "days": 72,
+   "fetched": 1500,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 71,
-   "fetched": 268,
+   "days": 72,
+   "fetched": 272,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 71,
-   "fetched": 3550,
+   "days": 72,
+   "fetched": 3600,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 71,
-   "fetched": 3550,
+   "days": 72,
+   "fetched": 3600,
    "good": 1,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 71,
-   "fetched": 1514,
+   "days": 72,
+   "fetched": 1538,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 71,
-   "fetched": 574,
+   "days": 72,
+   "fetched": 582,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Arbeitnow: latest jobs": {
-   "days": 71,
-   "fetched": 63900,
-   "good": 71,
-   "apply": 27,
+   "days": 72,
+   "fetched": 64800,
+   "good": 72,
+   "apply": 28,
    "last": "2026-12-29"
   },
   "Adzuna: skipped": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: 1KOMMA5°": {
-   "days": 71,
-   "fetched": 24367,
+   "days": 72,
+   "fetched": 24714,
    "good": 8,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: gridX": {
-   "days": 71,
-   "fetched": 71,
+   "days": 72,
+   "fetched": 72,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: TWAICE": {
-   "days": 71,
-   "fetched": 162,
+   "days": 72,
+   "fetched": 163,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: Entrix": {
-   "days": 71,
-   "fetched": 837,
+   "days": 72,
+   "fetched": 849,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: Node Energy": {
-   "days": 71,
-   "fetched": 202,
+   "days": 72,
+   "fetched": 204,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: enspired": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: reLi Energy": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: Enpal": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: Tibber": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: Octopus Energy": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Company: Statkraft": {
-   "days": 71,
-   "fetched": 6130,
+   "days": 72,
+   "fetched": 6221,
    "good": 9,
    "apply": 5,
    "last": "2026-12-29"
   },
   "Company: Modelon": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-29"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 71,
+   "days": 72,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -4814,7 +4875,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Energy Optimization",
-   "count": 49,
+   "count": 48,
    "error": null
   },
   {
