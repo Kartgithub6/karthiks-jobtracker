@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-30T03:39+00:00",
+ "updated": "2026-12-30T11:37+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:software-engineer-simulation-platform-munich-53324",
+   "title": "Software Engineer - Simulation Platform",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/software-engineer-simulation-platform-munich-53324",
+   "description": "WHO WE ARE \nProxima Fusion is Europe’s fastest-growing fusion company and the continent’s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over €650M and powered by a growing team across Munich, Zurich, and Oxford, we are developing the hardware and infrastructure needed to deliver the world’s first commercial stellarator fusion power plant. \nOur concept advances the most mature fusion technology out there, the Wendelstein 7-X stellarator, through two next-generation machines: Alpha and Stellaris. Our work combines stellarator optimization, advanced computation, machine learning, and high-temperature superconducting magnets to unlock higher-performance designs that were previously out of reach. \nTurning these designs into a functioning fusion power plant requires excellence and ownership across every discipline, from physics and engineering to software, manufacturing, law, and business functions. \n \n WHY JOIN PROXIMA FUSION \n\nYou will get to work on some of the most complex tech challenges to bring abundant, safe, clean energy to the world \n\nYou'll get to join and learn from an exceptional selection of accomplished and driven individuals \n\nDo your life’s best work and enjoy the journey \n\nGet to show that big things are possible in Europe when you assemble the best talent \n \n YOUR IMPACT \n\n Shape the future of Proxima’s simulation platform : we design and develop the platform; stellarator researchers and engineers use it to mature the design of Alpha and Stellaris; you will imagine and build with us novel solutions for simulation tools that spark joy and reduce time-to-insight \n\n Accelerate Stellarator R&D, at the company at its forefront : we work side by side with researchers and engineers to ensure what we build immediately boosts the speed Proxima Fusion’s Stellarator design program \n \n WHAT YOU WILL DO \nYou will join the Simulation Platform Team, a software platform team that balances development of core products with direct support to researchers, adapting to the Stellarator design program’s strategy and priorities. In your first six months you will e.g. add features to our in-house simulation pipeline automation system and ensure that AI agents can work with it efficiently. \n\nOn the platform engineering side you will design, develop and maintain next-generation software solutions for stellarator simulation and design , targeted to human and agentic use; for example: \n\nPython libraries enabling automation of large-scale simulation workflows \n\ncloud-based data storage that keeps everyone in sync \n\nweb applications that foster cross-domain collaboration and knowledge discovery \n\nintegration of AI tools where they actually provide leverage \n\nYou will also work together with our researchers to apply our tools to specific use cases , working as an internally-deployed Research Software Engineer: you will guide users to make the most of the available simulation tooling and proactively co-develop applications that unblock their R&D program, while gathering precious feedback and ideas for the next platform improvements \n WHO YOU ARE \n\nWe are looking for a software practitioner with a user-first mindset, interested in tackling a diverse mix of challenges: from the optimization of scientific computing workflows to building cloud- and web-based systems for data management, sharing and exploration \n\nProficient in Python \n\nYou enjoy staying up to date with current software development best practices and tools, e.g. agentic development or modern data pipelines and scheduling solutions \n\nYou enjoy diving into new problems with a continuous learning attitude, absorbing relevant domain knowledge in a dynamic start-up environment; no fusion background needed, familiarity with scientific software use cases is a plus \n\nFamiliarity with one or more of the following is desirable but not required: full-stack web development (React, TypeScript, FastAPI), Pydantic, JAX, cloud services and cloud-based applications; data management systems \n\nYou don't need to tick every box. If this role excites you, please apply \n \n INTERVIEW PROCESS \n\nRecruiter Interview (30-60 min) \n\nTechnical Screening (30-45 min) \n\nTechnical Panel (3x60 min) \n\nCEO call (30 min) \n\n*This role sits at \"L2\" of our framework, please inquire during the recruitment process for further information. \n At Proxima Fusion, our mission is bold: making limitless clean energy a reality. To get there, we need a high-performing, diverse team that brings different perspectives, challenges assumptions, and builds together with purpose. We know that diversity of thought and experience leads to better ideas, stronger execution, and a more resilient team. We don’t look at how you identify, what you look like, who you choose to worship or what ethnicity you are. We care about what you can bring to the table. \nFind more English Speaking Jobs in Germany on Arbeitnow Stellarator Architecture Plasma Modelling & Research Numerical Optimization",
+   "posted": "2026-12-30",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 8.5,
+   "verdict": "Apply",
+   "reasons": [
+    "optimisation +1.8 (optimization)",
+    "simulation +3.0 (simulation, modelling)",
+    "energy data +1.2 (machine learning)",
+    "software +1.5 (python, fastapi)",
+    "assets +0.9 (storage)",
+    "skill in title +0.5 (simulation)",
+    "energy domain +1 (energy, power plant)",
+    "no level stated +1"
+   ],
+   "flags": [],
+   "matched": [
+    "fastapi",
+    "machine learning",
+    "modelling",
+    "optimization",
+    "python",
+    "simulation",
+    "storage"
+   ],
+   "found": "2026-12-30",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "fastapi",
+     "machine learning",
+     "modelling",
+     "optimization",
+     "python",
+     "simulation",
+     "storage"
+    ],
+    "gaps": [
+     "spark",
+     "react"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:backend-engineer-payments-team-amsterdam-26365",
    "title": "Backend Engineer - Payments Team",
@@ -4641,224 +4701,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 73,
-   "fetched": 3650,
+   "days": 74,
+   "fetched": 3700,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 73,
-   "fetched": 3537,
+   "days": 74,
+   "fetched": 3585,
    "good": 1,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 73,
-   "fetched": 3650,
+   "days": 74,
+   "fetched": 3700,
    "good": 3,
    "apply": 2,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 73,
-   "fetched": 206,
+   "days": 74,
+   "fetched": 209,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 73,
-   "fetched": 375,
+   "days": 74,
+   "fetched": 380,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 73,
-   "fetched": 294,
+   "days": 74,
+   "fetched": 298,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 73,
-   "fetched": 3303,
+   "days": 74,
+   "fetched": 3350,
    "good": 2,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 73,
-   "fetched": 180,
+   "days": 74,
+   "fetched": 183,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 73,
-   "fetched": 451,
+   "days": 74,
+   "fetched": 457,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 73,
-   "fetched": 3634,
+   "days": 74,
+   "fetched": 3684,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 73,
-   "fetched": 349,
+   "days": 74,
+   "fetched": 352,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 73,
-   "fetched": 1521,
+   "days": 74,
+   "fetched": 1542,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 73,
-   "fetched": 276,
+   "days": 74,
+   "fetched": 280,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 73,
-   "fetched": 3650,
+   "days": 74,
+   "fetched": 3700,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 73,
-   "fetched": 3650,
+   "days": 74,
+   "fetched": 3700,
    "good": 1,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 73,
-   "fetched": 1562,
+   "days": 74,
+   "fetched": 1586,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 73,
-   "fetched": 590,
+   "days": 74,
+   "fetched": 598,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Arbeitnow: latest jobs": {
-   "days": 73,
-   "fetched": 65700,
-   "good": 72,
-   "apply": 28,
+   "days": 74,
+   "fetched": 66600,
+   "good": 73,
+   "apply": 29,
    "last": "2026-12-30"
   },
   "Adzuna: skipped": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: 1KOMMA5°": {
-   "days": 73,
-   "fetched": 25061,
+   "days": 74,
+   "fetched": 25408,
    "good": 8,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: gridX": {
-   "days": 73,
-   "fetched": 73,
+   "days": 74,
+   "fetched": 74,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: TWAICE": {
-   "days": 73,
-   "fetched": 164,
+   "days": 74,
+   "fetched": 165,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: Entrix": {
-   "days": 73,
-   "fetched": 861,
+   "days": 74,
+   "fetched": 873,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: Node Energy": {
-   "days": 73,
-   "fetched": 206,
+   "days": 74,
+   "fetched": 208,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: enspired": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: reLi Energy": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: Enpal": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: Tibber": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: Octopus Energy": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Company: Statkraft": {
-   "days": 73,
-   "fetched": 6312,
+   "days": 74,
+   "fetched": 6406,
    "good": 9,
    "apply": 5,
    "last": "2026-12-30"
   },
   "Company: Modelon": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2026-12-30"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 73,
+   "days": 74,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -5043,7 +5103,7 @@
   {
    "source": "Company",
    "label": "Statkraft",
-   "count": 91,
+   "count": 94,
    "error": null
   },
   {
