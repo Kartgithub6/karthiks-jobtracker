@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-30T19:10+00:00",
+ "updated": "2026-12-31T00:35+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:forward-deployed-hardware-engineer-munich-12062",
+   "title": "Forward Deployed Hardware Engineer",
+   "company": "Furo",
+   "location": "München",
+   "url": "https://www.arbeitnow.com/jobs/companies/furo/forward-deployed-hardware-engineer-munich-12062",
+   "description": "Our software decides every 15 minutes what a battery should do. You own the layer that makes it happen: our EMS, the interface between our optimizer and every battery we connect. Whether we build our own EMS or integrate existing ones is a call you'll help us make. \n\nOwn our EMS integration layer: one clean interface that connects any storage system (inverter, BMS, site controller) to our optimizer \n\nOnboard new vendors over Modbus, MQTT and vendor APIs, so the next battery is a config, not a project \n\nCommission systems on site until the battery follows the plan to the kW \n\nBuild our own edge box on standard hardware (think Raspberry Pi on a DIN rail) \nYou Will Have Fun If You Are \n Builder with agency \n\nGet-shit-done mentality: you'd rather drive to the site than wait for a support ticket \n\nHigh ownership: the EMS interface is yours, from the vendor call to go-live \n Mission-driven \n\nPassionate about energy transition and climate impact \n\nThrive in early-stage chaos (e.g. \"Can you be in Ingolstadt tomorrow at 8?\") \nYou Won't Have Fun If You \n\nLike to follow processes. We don't have any. \n\nWant to work remotely. We're in the office 5 days/week, and regularly on site at customers. \n\nWant to stay on one side of the wall. This is half software, half hardware. \nQualifications \n\nHands-on experience with energy management systems (EMS) for battery storage, PV or C&I sites. Ideally you've built or integrated one yourself, whether at work, in your thesis or during an internship. Similar experience counts too (e.g. battery management systems (BMS), SCADA, EV charging, building automation or industrial controls): a lot of that knowledge transfers directly \n\nSolid Python and embedded Linux (networking, VPN, remote updates) \n\nIndustrial protocols: Modbus TCP/RTU, MQTT, REST \n\nElectrical basics: inverter, BMS, grid connection point. Bonus: PV/battery commissioning \n\nFluent German, because installers and customers speak German \n Fresh out of university? Very welcome. Experience from your thesis, internships or side projects counts just as much as a job title. Don't worry if you don't tick every box: we prefer fast learners over years of experience. \nPerks \n\nSuper small team, super early: you shape the culture \n\nYou own the EMS and the hardware: how we connect batteries and which box we ship is your call \n\nDirect customer access: see your code move a megawatt-hour battery \n\n€70–100K salary + equity as full time · €24/h as working student \nCompensation: €70K – €100K • Offers Equity \n • €70K – €100K • Offers Equity \nFind Jobs in Germany on Arbeitnow Engineering",
+   "posted": "2026-12-30",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "software +0.9 (python)",
+    "assets +1.5 (battery, batterie, storage, pv)",
+    "energy domain +2 (batterie, battery, energy)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "asks for German above B1 ('fluent german')"
+   ],
+   "matched": [
+    "batterie",
+    "battery",
+    "ems",
+    "energy management",
+    "pv",
+    "python",
+    "storage"
+   ],
+   "found": "2026-12-31",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "batterie",
+     "battery",
+     "ems",
+     "energy management",
+     "pv",
+     "python",
+     "storage"
+    ],
+    "gaps": [
+     "go",
+     "scada"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:software-engineer-simulation-platform-munich-53324",
    "title": "Software Engineer - Simulation Platform",
@@ -4701,228 +4759,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 75,
-   "fetched": 3750,
+   "days": 76,
+   "fetched": 3800,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 75,
-   "fetched": 3633,
+   "days": 76,
+   "fetched": 3681,
    "good": 1,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 75,
-   "fetched": 3750,
+   "days": 76,
+   "fetched": 3800,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 75,
+   "days": 76,
+   "fetched": 215,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Energy System Modelling": {
+   "days": 76,
+   "fetched": 390,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Modelica": {
+   "days": 76,
+   "fetched": 306,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Simulation Energie": {
+   "days": 76,
+   "fetched": 3444,
+   "good": 2,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Digital Twin Energie": {
+   "days": 76,
+   "fetched": 189,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Energiemanagement Python": {
+   "days": 76,
+   "fetched": 469,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Energy Data Engineer": {
+   "days": 76,
+   "fetched": 3784,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Data Scientist Energie": {
+   "days": 76,
+   "fetched": 358,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Batteriespeicher Software": {
+   "days": 76,
+   "fetched": 1584,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Prognose Energie": {
+   "days": 76,
+   "fetched": 288,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Operations Research": {
+   "days": 76,
+   "fetched": 3800,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Energy Software Engineer": {
+   "days": 76,
+   "fetched": 3800,
+   "good": 1,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Junior Energie Ingenieur": {
+   "days": 76,
+   "fetched": 1634,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitsagentur: Absolvent Energietechnik": {
+   "days": 76,
+   "fetched": 614,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Arbeitnow: latest jobs": {
+   "days": 76,
+   "fetched": 68400,
+   "good": 74,
+   "apply": 29,
+   "last": "2026-12-31"
+  },
+  "Adzuna: skipped": {
+   "days": 76,
+   "fetched": 0,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Company: 1KOMMA5°": {
+   "days": 76,
+   "fetched": 26104,
+   "good": 8,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Company: gridX": {
+   "days": 76,
+   "fetched": 76,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Company: TWAICE": {
+   "days": 76,
+   "fetched": 167,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Company: Entrix": {
+   "days": 76,
+   "fetched": 897,
+   "good": 0,
+   "apply": 0,
+   "last": "2026-12-31"
+  },
+  "Company: Node Energy": {
+   "days": 76,
    "fetched": 212,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Energy System Modelling": {
-   "days": 75,
-   "fetched": 385,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Modelica": {
-   "days": 75,
-   "fetched": 302,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Simulation Energie": {
-   "days": 75,
-   "fetched": 3397,
-   "good": 2,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Digital Twin Energie": {
-   "days": 75,
-   "fetched": 186,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Energiemanagement Python": {
-   "days": 75,
-   "fetched": 463,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Energy Data Engineer": {
-   "days": 75,
-   "fetched": 3734,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Data Scientist Energie": {
-   "days": 75,
-   "fetched": 355,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 75,
-   "fetched": 1563,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Prognose Energie": {
-   "days": 75,
-   "fetched": 284,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Operations Research": {
-   "days": 75,
-   "fetched": 3750,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Energy Software Engineer": {
-   "days": 75,
-   "fetched": 3750,
-   "good": 1,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 75,
-   "fetched": 1610,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 75,
-   "fetched": 606,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Arbeitnow: latest jobs": {
-   "days": 75,
-   "fetched": 67500,
-   "good": 73,
-   "apply": 29,
-   "last": "2026-12-30"
-  },
-  "Adzuna: skipped": {
-   "days": 75,
-   "fetched": 0,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Company: 1KOMMA5°": {
-   "days": 75,
-   "fetched": 25756,
-   "good": 8,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Company: gridX": {
-   "days": 75,
-   "fetched": 75,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Company: TWAICE": {
-   "days": 75,
-   "fetched": 166,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Company: Entrix": {
-   "days": 75,
-   "fetched": 885,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
-  },
-  "Company: Node Energy": {
-   "days": 75,
-   "fetched": 210,
-   "good": 0,
-   "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Company: enspired": {
-   "days": 75,
+   "days": 76,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Company: reLi Energy": {
-   "days": 75,
+   "days": 76,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Company: Enpal": {
-   "days": 75,
+   "days": 76,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Company: Tibber": {
-   "days": 75,
+   "days": 76,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Company: Octopus Energy": {
-   "days": 75,
+   "days": 76,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Company: Statkraft": {
-   "days": 75,
-   "fetched": 6499,
+   "days": 76,
+   "fetched": 6592,
    "good": 9,
    "apply": 5,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Company: Modelon": {
-   "days": 75,
+   "days": 76,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 75,
+   "days": 76,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   }
  },
  "health": [
