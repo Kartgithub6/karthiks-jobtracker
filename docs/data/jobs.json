@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-31T21:49+00:00",
+ "updated": "2027-01-01T02:31+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:medior-software-engineer-amsterdam-225386",
+   "title": "Medior Software Engineer",
+   "company": "Spectral",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/spectral/medior-software-engineer-amsterdam-225386",
+   "description": "Job Title \nMedior Software Engineer \n Introduction \n\nSoftware that controls real energy assets has to work. That sounds obvious. It is not. \nData arrives late. Integrations behave differently in production. Requirements change as the energy market changes. A useful fix might touch an API, a database, an alert, a Vue.js screen, or the computer in the cabinet. \nIf that makes you want to open your editor and start tracing the system, keep reading. \n About you \n\nYou will probably like it here if: \nYou like turning a fuzzy problem into working software, and asking good questions along the way. \nYou care about the boring parts: failure handling, logs, tests and recovery. \nYou see customer support as real engineering work, not an interruption. \nYou enjoy fixing a class of problems instead of closing the same ticket again. \nYou want direct feedback, and you are growing towards giving it too. \nYou prefer a small team where your work is visible over a narrow role in a large machine. \nThe energy transition is a problem you genuinely want to work on. \nYou will probably not like it here if: \nYou need every task fully specified before you can start. \nYou see production support as somebody else's job. \nYou want to stay strictly inside the backend, or strictly in the cloud. \nYou want autonomy without reviews, standards or shared process. We run critical infrastructure under ISO 27001. \nYou prefer your scope to be fixed and predictable. \nThat is not a value judgement. It is an honest description of the role. \n Your profile \n\nYou might be a good fit if: \nYou have around 3 to 6 years of professional software engineering, or comparable experience gained another way. \nYou have shipped backend code that runs in production, and you have helped keep it running. \nYou can design a well-scoped feature, including its API, data model and tests, and explain your choices. \nSome front-end experience, ideally Vue.js or a similar framework. \nYou communicate clearly in writing: tickets, pull requests and messages that others can act on. \nYou already use AI in your day-to-day development, and you can show where it helps, where it gets things wrong, and how you verify the result before it ships. \nEnergy-sector, embedded or exact stack experience is useful, not required. Willingness to learn it is required. \nFluent English. Dutch at B2 or above is welcome, but not required. \nOur stack: Python, .NET and Go · PostgreSQL, TimescaleDB, RabbitMQ · REST, gRPC and Protobuf · Vue.js · Google Cloud, Kubernetes, Docker and GitLab CI/CD. Nobody is expected to know all of it before joining. \n About the role \n\nYou will help build STELLAR, Spectral's platform for monitoring, controlling, and bringing solar, wind, and battery assets to market. STELLAR connects over 600 sites, more than 4 GW of renewable generation and over 600 MWh of batteries. \nYou join a small software team of about seven engineers, with a Team Lead and a Tech Lead. Most of the work is in services, APIs, integrations and data, with regular front-end work where the job needs it. You own well-scoped pieces of work from design to reliable operation in production, and you pair with more experienced engineers on the bigger ones. \nWhat you will do: \nBuild and run backend services, APIs and third-party integrations. \nBuild and improve STELLAR's Vue.js front end when a feature needs it. \nWrite tests, add observability, and follow your work through to production. \nReview teammates' code, and learn from their reviews of yours. \nJoin the shared support and on-call rotation, and help customers with the problems behind their problems. \nTurn repeated support work into code, tooling or a better process. \nWork on the embedded computer in the cabinet when a fault lives there, with support from the team. \nLeave systems easier to understand than you found them. \nWe care about getting things done, and about whether they keep working. Speed that creates next month's incident is not speed. \n Why us? \n\nSpectral builds the IT backbone of the energy transition. We are an Amsterdam energy-tech company, not a corporate. Your work is visible, and you cannot disappear into a job title. You will grow fast here, because your work matters. \n Hours: 40 hours per week \n Location: Amsterdam, with at least 2 days per week in the office \n Relocation: We cannot provide relocation support \n Work authorisation: Visa sponsorship may be available under the Dutch Highly Skilled Migrant scheme \n Apply for the job \n\nOur process: \nAn introductory call \nA practical pairing session on a realistic STELLAR problem \nA short design discussion: how you would build and run a small feature \nA conversation with the team \nAn offer \nNo theatre. We want to see how you think and what it is like to work together. You should get enough signal to judge us too. \nYou do not need to match every technology or bullet. You do need to want this kind of job. \nFind Jobs in Netherlands on Arbeitnow ",
+   "posted": "2026-12-31",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 7.3,
+   "verdict": "Apply",
+   "reasons": [
+    "energy data +1.2 (postgresql)",
+    "software +1.5 (python, docker, kubernetes, ci/cd)",
+    "assets +1.5 (battery, batterie)",
+    "energy domain +2 (batterie, battery, energy)",
+    "no level stated +1"
+   ],
+   "flags": [
+    "UK/Europe, not Central Europe",
+    "mentions visa or relocation support"
+   ],
+   "matched": [
+    "backend",
+    "batterie",
+    "battery",
+    "ci/cd",
+    "docker",
+    "kubernetes",
+    "postgresql",
+    "python"
+   ],
+   "found": "2027-01-01",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "backend",
+     "batterie",
+     "battery",
+     "ci/cd",
+     "docker",
+     "kubernetes",
+     "postgresql",
+     "python"
+    ],
+    "gaps": [
+     "kubernetes",
+     "go",
+     "timescaledb"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:senior-power-systems-engineer-munich-58024",
    "title": "Senior Power Systems Engineer",
@@ -4909,228 +4972,228 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 79,
-   "fetched": 3950,
+   "days": 80,
+   "fetched": 4000,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 79,
-   "fetched": 3825,
+   "days": 80,
+   "fetched": 3873,
    "good": 1,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 79,
-   "fetched": 3950,
+   "days": 80,
+   "fetched": 4000,
    "good": 3,
    "apply": 2,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 79,
-   "fetched": 224,
+   "days": 80,
+   "fetched": 227,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 79,
-   "fetched": 405,
+   "days": 80,
+   "fetched": 410,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 79,
-   "fetched": 318,
+   "days": 80,
+   "fetched": 322,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 79,
-   "fetched": 3587,
+   "days": 80,
+   "fetched": 3634,
    "good": 2,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 79,
-   "fetched": 198,
+   "days": 80,
+   "fetched": 201,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 79,
-   "fetched": 487,
+   "days": 80,
+   "fetched": 493,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 79,
-   "fetched": 3934,
+   "days": 80,
+   "fetched": 3984,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 79,
-   "fetched": 370,
+   "days": 80,
+   "fetched": 374,
    "good": 1,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 79,
-   "fetched": 1647,
+   "days": 80,
+   "fetched": 1668,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 79,
-   "fetched": 300,
+   "days": 80,
+   "fetched": 304,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 79,
-   "fetched": 3950,
+   "days": 80,
+   "fetched": 4000,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 79,
-   "fetched": 3950,
+   "days": 80,
+   "fetched": 4000,
    "good": 1,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 79,
-   "fetched": 1706,
+   "days": 80,
+   "fetched": 1730,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 79,
-   "fetched": 638,
+   "days": 80,
+   "fetched": 646,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Arbeitnow: latest jobs": {
-   "days": 79,
-   "fetched": 71088,
-   "good": 76,
-   "apply": 29,
-   "last": "2026-12-31"
+   "days": 80,
+   "fetched": 71988,
+   "good": 77,
+   "apply": 30,
+   "last": "2027-01-01"
   },
   "Adzuna: skipped": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: 1KOMMA5°": {
-   "days": 79,
-   "fetched": 27148,
+   "days": 80,
+   "fetched": 27496,
    "good": 8,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: gridX": {
-   "days": 79,
-   "fetched": 79,
+   "days": 80,
+   "fetched": 80,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: TWAICE": {
-   "days": 79,
-   "fetched": 170,
+   "days": 80,
+   "fetched": 171,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: Entrix": {
-   "days": 79,
-   "fetched": 933,
+   "days": 80,
+   "fetched": 945,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: Node Energy": {
-   "days": 79,
-   "fetched": 218,
+   "days": 80,
+   "fetched": 220,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: enspired": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: reLi Energy": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: Enpal": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: Tibber": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: Octopus Energy": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: Statkraft": {
-   "days": 79,
-   "fetched": 6871,
+   "days": 80,
+   "fetched": 6964,
    "good": 9,
    "apply": 5,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Company: Modelon": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 79,
+   "days": 80,
    "fetched": 0,
    "good": 0,
    "apply": 0,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   }
  },
  "health": [
@@ -5173,7 +5236,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Simulation Energie",
-   "count": 48,
+   "count": 47,
    "error": null
   },
   {
