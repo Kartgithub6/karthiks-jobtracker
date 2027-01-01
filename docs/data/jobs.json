@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T18:06+00:00",
+ "updated": "2027-01-01T23:58+00:00",
  "jobs": [
+  {
+   "id": "arbeitnow:senior-research-scientist-london-79345",
+   "title": "Senior Research Scientist",
+   "company": "Physicsx",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/physicsx/senior-research-scientist-london-79345",
+   "description": "<div class=\"content-intro\"><h2>About us</h2>\n<div><strong>Re-architecting Engineering for the Age of Intelligence<br></strong><br>PhysicsX is the physics AI company for industrials. The company’s mission is to accelerate hardware innovation by overhauling what industrial engineering and manufacturing look like today. PhysicsX is building a new simulation software stack to deliver deep physics AI enablement across the entire engineering lifecycle. The company partners with leading organisations in aerospace &amp; defence, automotive, semiconductors, materials, and energy &amp; renewables, supporting them on some of their most critical and complex challenges. PhysicsX is headquartered in the United Kingdom, with offices in London, New York, and Singapore and an expanding presence in the Bay Area.</div></div><h2>The role</h2>\n<p>The Large Physics Model team builds pre-trained multi-physics models: models trained across many types of physics and simulation that learn shared representations of geometry and physical behaviour, and adapt quickly to new geometries, operating conditions and customer data.</p>\n<p>You will help define how these models represent geometry and physics, how they are pre-trained, and how they are evaluated. The work sits at the intersection of operator learning, representation learning and meta-learning, and it is tested against real engineering data at scale.</p>\n<h2>What you'll do</h2>\n<ul>\n<li>Drive research on physics foundation models that generalise across geometries and conditions, within a team workstream, from framing problems to running and analysing experiments.</li>\n<li>Design and train models that operate on large meshes, across large and varied simulation datasets.</li>\n<li>Develop pre-training strategies for geometry and physics representations, such as self-supervised learning (contrastive and JEPA-style objectives) and meta-learning.</li>\n<li>Run rigorous, reproducible experiments against demanding evaluation criteria, using agents to speed up iteration, and validate results against production numerical solvers and experimental data.</li>\n<li>Write clearly and critically: research proposals, internal technical memos and papers that sharpen how the team thinks.</li>\n<li>Work with ML engineers, simulation engineers and customers to turn engineering problems into well-posed learning problems.</li>\n<li>Advocate for promising research directions, share knowledge across the team and publish for academic and industry audiences.</li>\n</ul>\n<h2>What you'll bring</h2>\n<p><strong>Required</strong></p>\n<ul>\n<li>A PhD in computer science, machine learning, mathematics, physics, engineering or a related field.</li>\n<li>Deep expertise in at least one of the following:\n<ol>\n<li>Neural operators or machine-learning surrogates for PDEs, particularly on large meshes or point clouds.</li>\n<li>Self-supervised or contrastive representation learning for 3D geometry or scientific data, including JEPA-style objectives and pre-trained geometry encoders.</li>\n<li>Meta-learning, including transformer-based meta-learners and tabular foundation models.</li>\n</ol>\n</li>\n<li>A track record of careful empirical work on large datasets with non-trivial evaluation: you know how to design an experiment, read a result sceptically and decide what to try next.</li>\n<li>Industry or research-group experience building models and pipelines in PyTorch and CUDA, working on 3D data problems, iterating on architectures and running reproducible experiments.</li>\n<li>The ability to scope and deliver research projects, strong problem-solving skills, and enthusiasm for deep learning and probabilistic methods in science and engineering.</li>\n<li>Excellent technical writing and critical thinking, from detailed analyses to high-level research arguments.</li>\n<li>Publications at leading venues such as NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV or SIGGRAPH, or in journals such as JMLR, TPAMI or TOG.</li>\n</ul>\n<p><strong>Desirable</strong></p>\n<ul>\n<li>Experience with computational fluid dynamics, aerodynamics or other engineering simulation data.</li>\n<li>Probabilistic methods for PDEs.</li>\n<li>Vision-language models applied to engineering or scientific data.</li>\n<li>Geometric deep learning, including attention or sparse convolution on irregular 3D data.</li>\n<li>Experience running research workflows with AI agents, and a clear view of where they help and where they do not.</li>\n</ul>\n<h2><strong>What we offer</strong></h2>\n<p><strong>Build what actually matters</strong></p>\n<p>Help shape an AI-native engineering company at a formative stage, tackling problems that genuinely matter for industry and society. This is work with real-world impact - and something you can be proud to stand behind.</p>\n<p><strong>Learn alongside exceptional people</strong></p>\n<p>Work with a high-caliber, collaborative team of engineers, scientists, and operators who care deeply about doing great work, and about helping each other get better. We come from diverse backgrounds, but we share a commitment to operating at the highest level and addressing some of the most complex challenges out there. If you’re ambitious, thoughtful, and driven by impact, you’ll feel at home.</p>\n<p><strong>Influence over hierarchy</strong></p>\n<p>We operate with a flat structure: good ideas win&nbsp;- wherever they come from. Questioning assumptions and challenging the status quo isn’t just welcomed, it’s expected.</p>\n<p><strong>Sustainable pace, long-term ambition</strong></p>\n<p>Building meaningful technology is a marathon, not a sprint. We believe in balancing focused, ambitious work with a life beyond it. Our hybrid model blends time together in our Shoreditch office with work-from-home days, giving you the flexibility to work sustainably while staying connected in person.</p>\n<p><strong>And it doesn’t stop there …</strong></p>\n<p>🚀&nbsp;<strong>Equity options</strong>&nbsp;- share meaningfully in the company you’re helping to build.</p>\n<p>🏦&nbsp;<strong>10% employer pension contribution</strong>&nbsp;- because investing in future matters.</p>\n<p>🍽️&nbsp;<strong>Free office lunches</strong>&nbsp;- to keep you energised and focused.</p>\n<p>👶&nbsp;<strong>Enhanced parental leave</strong>&nbsp;- 3 months full pay paternity and 6 months full pay maternity leave, to provide extra flexibility during the moments that matter most.</p>\n<p>🍼&nbsp;<strong>YellowNest nursery scheme</strong>&nbsp;- to help working parents manage childcare costs.</p>\n<p><strong>☀️&nbsp;25 days of Annual Leave (+ Public Holidays)</strong><span class=\"Apple-converted-space\">&nbsp;</span>- because taking time to rest matters.</p>\n<p>🏥&nbsp;<strong>Private medical insurance</strong>&nbsp;- 100% employee cover, giving you complete peace of mind.</p>\n<p>💪&nbsp;<strong>Wellhub Subscription</strong><span class=\"Apple-converted-space\">&nbsp;</span>- gain access to thousands of gyms, classes and wellness apps, supporting both physical and mental wellbeing.</p>\n<p>👀&nbsp;<strong>Eye tests</strong>&nbsp;- because good work depends on good health.</p>\n<p>📈&nbsp;<strong>Personal development</strong>&nbsp;- dedicated support for learning, development, and leveling up over time.</p>\n<p>💛&nbsp;<strong>Employee Assistance Programme (EAP)</strong>&nbsp;- confidential wellbeing support, available whenever you need it.</p>\n<p>🚲&nbsp;<strong>Bike2Work scheme and</strong><span class=\"Apple-converted-space\">&nbsp;</span>🚆&nbsp;<strong>Season ticket loan</strong>&nbsp;- to make getting to work easier and greener.</p>\n<p>🚗&nbsp;<strong>Octopus EV salary sacrifice</strong>&nbsp;- for a simpler, more sustainable way to drive electric.</p>\n<p><em>🔎&nbsp;Watch this space, we’re continuing to build this as we grow…</em></p><div class=\"content-conclusion\"><div>&nbsp;</div>\n<div>We value diversity and are committed to equal employment opportunity regardless of sex, race, religion, ethnicity, nationality, disability, age, sexual orientation or gender identity. We strongly encourage individuals from groups traditionally underrepresented in tech to apply. To help make a change, we sponsor bright women from disadvantaged backgrounds through their university degrees in science and mathematics.&nbsp;</div>\n<div>&nbsp;</div>\n<div>We collect diversity and inclusion data solely for the purpose of monitoring the effectiveness of our equal opportunities policies and ensuring compliance with employment and equality legislation. This information is confidential, used only in aggregate form, and will not influence the outcome of your application.&nbsp;</div>\n<div>\n<div class=\"body body__secondary\">\n<div id=\"question_7460024101-description\" class=\"question-description\"></div>\n</div>\n</div>\n<div>\n<div class=\"select\">&nbsp;</div>\n</div></div>\nFind more English Speaking Jobs in United Kingdom on Arbeitnow Research",
+   "posted": "2027-01-01",
+   "source": "Arbeitnow",
+   "query": "latest jobs",
+   "score": 5.4,
+   "verdict": "Worth a look",
+   "reasons": [
+    "simulation +1.8 (simulation)",
+    "energy data +1.2 (machine learning)",
+    "assets +0.9 (flexibility)",
+    "energy domain +1 (energy, renewable)"
+   ],
+   "flags": [
+    "senior title",
+    "UK/Europe, not Central Europe"
+   ],
+   "matched": [
+    "flexibility",
+    "machine learning",
+    "simulation"
+   ],
+   "found": "2027-01-01",
+   "queries": [
+    "Arbeitnow: latest jobs"
+   ],
+   "cv": {
+    "mirror": [
+     "flexibility",
+     "machine learning",
+     "simulation"
+    ],
+    "gaps": [
+     "pytorch"
+    ],
+    "checklist": [
+     "Use the posting's own job title in your CV tagline, if it is honest",
+     "Put the top three matched terms in your first HEXOS or thesis bullets",
+     "Every bullet has a named tool and an outcome you measured",
+     "Spell out each acronym once, for example mixed-integer linear programming (MILP)",
+     "German B1 stated plainly. Work authorisation goes in the cover letter",
+     "Two pages, single column, dates as MM/YYYY"
+    ]
+   }
+  },
   {
    "id": "arbeitnow:medior-software-engineer-amsterdam-225386",
    "title": "Medior Software Engineer",
@@ -4972,224 +5022,224 @@
  ],
  "keywords": {
   "Arbeitsagentur: Energieoptimierung": {
-   "days": 82,
-   "fetched": 4100,
+   "days": 83,
+   "fetched": 4150,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy Optimization": {
-   "days": 82,
-   "fetched": 3969,
+   "days": 83,
+   "fetched": 4017,
    "good": 1,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Optimierung Energiesysteme": {
-   "days": 82,
-   "fetched": 4100,
+   "days": 83,
+   "fetched": 4150,
    "good": 3,
    "apply": 2,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Energiesystemmodellierung": {
-   "days": 82,
-   "fetched": 233,
+   "days": 83,
+   "fetched": 236,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy System Modelling": {
-   "days": 82,
-   "fetched": 420,
+   "days": 83,
+   "fetched": 425,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Modelica": {
-   "days": 82,
-   "fetched": 330,
+   "days": 83,
+   "fetched": 334,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Simulation Energie": {
-   "days": 82,
-   "fetched": 3728,
+   "days": 83,
+   "fetched": 3775,
    "good": 2,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Digital Twin Energie": {
-   "days": 82,
-   "fetched": 207,
+   "days": 83,
+   "fetched": 209,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Energiemanagement Python": {
-   "days": 82,
-   "fetched": 505,
+   "days": 83,
+   "fetched": 511,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy Data Engineer": {
-   "days": 82,
-   "fetched": 4084,
+   "days": 83,
+   "fetched": 4134,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Data Scientist Energie": {
-   "days": 82,
-   "fetched": 382,
+   "days": 83,
+   "fetched": 386,
    "good": 1,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Batteriespeicher Software": {
-   "days": 82,
-   "fetched": 1710,
+   "days": 83,
+   "fetched": 1731,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Prognose Energie": {
-   "days": 82,
-   "fetched": 312,
+   "days": 83,
+   "fetched": 316,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Operations Research": {
-   "days": 82,
-   "fetched": 4100,
+   "days": 83,
+   "fetched": 4150,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Energy Software Engineer": {
-   "days": 82,
-   "fetched": 4100,
+   "days": 83,
+   "fetched": 4150,
    "good": 1,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Junior Energie Ingenieur": {
-   "days": 82,
-   "fetched": 1778,
+   "days": 83,
+   "fetched": 1802,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitsagentur: Absolvent Energietechnik": {
-   "days": 82,
-   "fetched": 662,
+   "days": 83,
+   "fetched": 670,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Arbeitnow: latest jobs": {
-   "days": 82,
-   "fetched": 73787,
-   "good": 77,
+   "days": 83,
+   "fetched": 74687,
+   "good": 78,
    "apply": 30,
    "last": "2027-01-01"
   },
   "Adzuna: skipped": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: 1KOMMA5°": {
-   "days": 82,
-   "fetched": 28192,
+   "days": 83,
+   "fetched": 28540,
    "good": 8,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: gridX": {
-   "days": 82,
-   "fetched": 82,
+   "days": 83,
+   "fetched": 83,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: TWAICE": {
-   "days": 82,
-   "fetched": 173,
+   "days": 83,
+   "fetched": 174,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: Entrix": {
-   "days": 82,
-   "fetched": 969,
+   "days": 83,
+   "fetched": 981,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: Node Energy": {
-   "days": 82,
-   "fetched": 224,
+   "days": 83,
+   "fetched": 226,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: enspired": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: reLi Energy": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: Enpal": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: Tibber": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: Octopus Energy": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Company: Statkraft": {
-   "days": 82,
-   "fetched": 7150,
+   "days": 83,
+   "fetched": 7243,
    "good": 9,
    "apply": 5,
    "last": "2027-01-01"
   },
   "Company: Modelon": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
    "last": "2027-01-01"
   },
   "Watchlist: Salesforce AI Builder": {
-   "days": 82,
+   "days": 83,
    "fetched": 0,
    "good": 0,
    "apply": 0,
@@ -5242,7 +5292,7 @@
   {
    "source": "Arbeitsagentur",
    "label": "Digital Twin Energie",
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -5302,7 +5352,7 @@
   {
    "source": "Arbeitnow",
    "label": "latest jobs",
-   "count": 899,
+   "count": 900,
    "error": null
   },
   {
